@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Bon début de semaine GEI v2</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0A1496;--blue:#1F5BE0;--green:#6B8E23;--lime:#D4E021}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Montserrat,sans-serif;background:#ccc}
+  .s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--navy);color:#fff}
+  /* photo plein cadre, assombrie à gauche et en bas comme la référence */
+  .photo{position:absolute;inset:0 0 300px 0;background:url(../presentation/img/villa-adiake.jpg) 70% 40%/cover;filter:saturate(1.1)}
+  .photo:after{content:"";position:absolute;inset:0;background:
+    linear-gradient(90deg,rgba(10,20,150,.75) 0%,rgba(10,20,150,.35) 45%,rgba(10,20,150,0) 75%),
+    linear-gradient(180deg,rgba(10,20,150,.1) 0%,rgba(10,20,150,0) 35%,rgba(10,20,150,.7) 70%,var(--navy) 100%)}
+  /* halo chaud en haut à droite, rappel du soleil de la référence */
+  .sun{position:absolute;top:-180px;right:-160px;width:620px;height:620px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,196,80,.55) 0%,rgba(255,170,60,.2) 40%,rgba(255,170,60,0) 70%)}
+  /* texture tricotée en bas */
+  .knit{position:absolute;left:0;right:0;top:780px;bottom:0;
+    background:linear-gradient(180deg,rgba(10,20,150,0) 0,var(--navy) 120px,#0B1FB0 70%,var(--blue) 100%)}
+  .knit:after{content:"";position:absolute;inset:120px 0 0 0;opacity:.12;
+    background:repeating-linear-gradient(165deg,#fff 0 2px,transparent 2px 9px),repeating-linear-gradient(15deg,rgba(255,255,255,.5) 0 1px,transparent 1px 9px)}
+  .logo{position:absolute;top:56px;left:70px;background:#fff;border-radius:16px;padding:8px 12px;z-index:5}
+  .logo img{height:84px;display:block}
+  .wave{position:absolute;left:0;top:470px;width:1080px;height:260px;z-index:3}
+  .title{position:absolute;left:70px;top:560px;z-index:4;font-weight:900;line-height:.9;letter-spacing:-.02em}
+  .title .w{display:block;font-size:150px;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.25)}
+  .title .y{display:block;font-size:172px;color:var(--lime);text-shadow:0 6px 30px rgba(0,0,0,.25)}
+  .msg{position:absolute;left:190px;right:90px;top:1090px;z-index:4;font-size:30px;line-height:1.38;font-weight:500;color:#EEF1FB}
+  .msg em{font-style:normal;color:var(--lime);font-weight:700}
+  .contacts{position:absolute;left:190px;top:1268px;z-index:4;font-size:23px;font-weight:600;letter-spacing:.02em;color:#fff}
+  .contacts b{color:var(--lime);margin:0 14px;font-weight:800}
+</style>
+</head>
+<body>
+<section class="s" data-name="bon-debut-de-semaine-v2-1080x1350">
+  <div class="photo"></div>
+  <div class="sun"></div>
+  <div class="knit"></div>
+  <div class="logo"><img src="../presentation/img/logo-gei.png" alt="Global Empire Immobilier Sarl"></div>
+
+  <svg class="wave" viewBox="0 0 1080 260" fill="none">
+    <path d="M-20 70 C 200 20, 420 40, 640 120 S 940 200, 1100 110" stroke="#D4E021" stroke-width="4"/>
+  </svg>
+
+  <div class="title">
+    <span class="w">Bon</span>
+    <span class="w">Début de</span>
+    <span class="y">Semaine</span>
+  </div>
+
+  <p class="msg">Chaque lundi est une nouvelle page. Fixez-vous un objectif, avancez pas à pas… et pourquoi pas celui de devenir <em>propriétaire</em> ?</p>
+  <div class="contacts">WhatsApp +225 07 04 75 53 06<b>||</b>geisarl.com</div>
+</section>
+</body>
+</html>
