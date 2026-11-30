@@ -13,6 +13,7 @@
 ## Contacts
 - 7CREATIVE : WhatsApp (+225) 07 08 49 69 01 · contact.sevencreative@gmail.com (numéro réservé aux documents 7CREATIVE).
 - GEI : Cocody, Cité des Arts, Abidjan · site **geisarl.com** (nouveau site ; ancien : gei-sarl.ci) · téléphones de leur affiche : (+225) 07 10 29 67 20 · 01 51 75 72 00 · 07 09 71 85 30 · 01 42 51 85 90 · 07 08 62 30 38 · 07 04 75 53 06. **Numéro officiel de GEI (confirmé par l'utilisateur le 28/11/2026) : (+225) 07 04 75 53 06** — à utiliser dans tous les visuels, vidéos, formulaires et messages. Tous les livrables ont été mis à jour avec ce numéro le 28/11/2026, sauf la proposition commerciale déjà signée.
+- Numéros secondaires à afficher (demande du 30/11/2026) : 07 09 71 85 30 · 07 08 62 30 38. E-mail de GEI : **globalempireimmobilier01@gmail.com**.
 - Les sites geisarl.com et la page Facebook ne sont pas accessibles depuis les sessions cloud (réseau).
 
 ## Charte graphique (d'après le logo et les affiches)
@@ -29,7 +30,7 @@
 - Ne pas citer de concurrents dans les documents client.
 
 ## Offres connues
-- **Cité Les Rives de l'Opulence, Adiaké** : villa, prix d'acquisition 45 M FCFA, apport initial 15 M, frais de dossier 300 000 FCFA, paiement progressif, habitation immédiate. Le solde (30 M) suit un échéancier à confirmer par GEI (nombre d'échéances, durée).
+- **Cité Les Rives de l'Opulence, Adiaké** : villa. **Prix mis à jour le 30/11/2026 : 40 M FCFA en vente directe · 45 M FCFA en location-vente sur 5 ans** (l'utilisateur a écrit « Locatrice 5 ans », interprété comme location-vente : à confirmer). Apport initial 15 M et frais de dossier 300 000 FCFA (à confirmer : s'appliquent-ils aux deux formules ?), paiement progressif, habitation immédiate. Visuel à jour : `presentation/img/affiche-rives-opulence-v2.png`. Les anciens livrables (visuels et scripts de décembre/janvier, carrousel paiement progressif) mentionnent encore « 45 M » seul et « solde 30 M ».
 - **Deuxième programme** : inconnu — gabarits avec champs entre crochets en attente de la fiche GEI.
 - Photo disponible : `presentation/img/villa-adiake.jpg` (recadrée depuis leur affiche, basse définition) — remplacer par les photos HD du tournage.
 
