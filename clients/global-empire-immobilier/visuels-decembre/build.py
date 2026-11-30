@@ -107,7 +107,7 @@ out.append(sec("01_07dec_carrousel-qui-est-gei_3", head() + f'''
   <h1 style="font-size:80px;margin-bottom:56px">Du terrain<br>à la <em>villa</em>.</h1>
   <div style="display:grid;gap:26px">
     <div class="card"><b style="font-size:38px;font-weight:900;color:#fff">Terrains</b><p class="t" style="font-size:27px;margin-top:8px">Des lots dans des zones d'avenir pour bâtir ou investir.</p></div>
-    <div class="card"><b style="font-size:38px;font-weight:900;color:#fff">Villas</b><p class="t" style="font-size:27px;margin-top:8px">Des maisons prêtes à habiter, comme à la Cité Les Rives de l'Opulence, à Adiaké.</p></div>
+    <div class="card"><b style="font-size:38px;font-weight:900;color:#fff">Villas</b><p class="t" style="font-size:27px;margin-top:8px">Des villas construites dès votre souscription, comme à la Cité Les Rives de l'Opulence, à Adiaké.</p></div>
   </div>
 </div>{dots(2,n)}''', "blue"))
 out.append(sec("01_07dec_carrousel-qui-est-gei_4", head() + f'''
@@ -138,18 +138,18 @@ def affiche(name, tag, small, title, cta_t="Réservez votre visite"):
   <h1 style="font-size:68px;color:#fff">{title}</h1>
 </div>
 <div style="position:absolute;top:820px;left:0;right:0;bottom:140px;padding:30px 56px 0" class="blue">
-  <div style="font-size:28px;font-weight:800;letter-spacing:.06em;margin-bottom:24px">📍 ADIAKÉ · CÔTE D'IVOIRE</div>
-  <div style="display:grid;grid-template-columns:1.05fr 1fr;gap:26px">
-    <div class="price"><span>PRIX D'ACQUISITION</span><b>45 M</b><span style="letter-spacing:.06em;font-size:24px">FCFA</span></div>
-    <div style="display:flex;flex-direction:column;gap:14px">
-      <div class="fact"><span>APPORT INITIAL</span><b>15 000 000 FCFA</b></div>
-      <div class="fact"><span>FRAIS DE DOSSIER</span><b>300 000 FCFA</b></div>
-    </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px">
+    <div class="price" style="padding:18px 26px"><span>ACHAT DIRECT</span><b style="font-size:72px">40 M</b><span style="letter-spacing:.06em;font-size:22px">FCFA</span></div>
+    <div class="price" style="padding:18px 26px;background:transparent;border:3px solid var(--lime);color:#fff"><span style="color:var(--lime)">LOCATION-VENTE · 5 ANS</span><b style="font-size:72px">45 M</b><span style="letter-spacing:.06em;font-size:22px;color:#fff">FCFA</span></div>
   </div>
-  <div style="margin-top:22px;font-size:25px;font-weight:700">✓ Paiement progressif &nbsp;&nbsp; ✓ Habitation immédiate</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:16px">
+    <div class="fact" style="padding:10px 20px"><span>APPORT INITIAL</span><b style="font-size:27px">15 000 000 FCFA</b></div>
+    <div class="fact" style="padding:10px 20px"><span>FRAIS DE DOSSIER</span><b style="font-size:27px">300 000 FCFA</b></div>
+  </div>
+  <div style="margin-top:16px;font-size:23px;font-weight:700">✓ Paiement progressif &nbsp;&nbsp; ✓ Construction dès la souscription</div>
 </div>{cta(cta_t)}''')
 
-out.append(affiche("02_09dec_affiche-rives-opulence", "VILLA EN VENTE", "Cité Les Rives de l'Opulence", "Devenez propriétaire<br>de votre villa"))
+out.append(affiche("02_09dec_affiche-rives-opulence", "VILLA EN VENTE", "Cité Les Rives de l'Opulence · Adiaké", "Devenez propriétaire<br>de votre villa"))
 
 # ---------- 03 · Ven 11 déc · Couverture vidéo 1
 def cover(name, dur, kick, title, sub, photo=True):
@@ -249,7 +249,7 @@ pay = [
     ("Étape 1", "Les frais de dossier", "300 000 FCFA", "Pour ouvrir votre dossier d'acquisition."),
     ("Étape 2", "L'apport initial", "15 000 000 FCFA", "Votre premier versement sur le prix de la villa."),
     ("Étape 3", "Le solde", "30 000 000 FCFA", "Réglé progressivement, selon l'échéancier convenu avec votre conseiller GEI."),
-    ("Le +", "Habitation immédiate", "Prête à habiter", "La villa est déjà construite. Votre conseiller vous détaille toutes les conditions."),
+    ("Le +", "Une villa construite pour vous", "Dès la souscription", "La construction de votre villa démarre après votre souscription. Votre conseiller vous détaille le calendrier."),
 ]
 for i, (k, t, v, d) in enumerate(pay, start=1):
     out.append(sec(f"09_21dec_carrousel-paiement-progressif_{i+1}", head() + f'''
@@ -317,7 +317,7 @@ out.append(sec("13_28dec_carrousel-vrai-cout_6", head() + f'''
 </div>{cta("Demandez le détail")}''', "blue"))
 
 # ---------- 14 · Mer 30 déc · Affiche fin d'année
-out.append(affiche("14_30dec_affiche-commencez-2027-proprietaire", "VILLA EN VENTE", "Cité Les Rives de l'Opulence",
+out.append(affiche("14_30dec_affiche-commencez-2027-proprietaire", "VILLA EN VENTE", "Cité Les Rives de l'Opulence · Adiaké",
                    "Commencez 2027<br><em>propriétaire</em>", "Réservez votre visite"))
 
 # ---------- 15 · Ven 1er janv · Bonne année

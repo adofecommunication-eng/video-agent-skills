@@ -53,7 +53,7 @@ VIDEOS = [
    ("0:09", "0:16", "Motion design plein écran", "Étape 1 : une icône de dossier qui s'ouvre.", "Étape un : les frais de dossier, trois cent mille francs CFA, pour ouvrir votre dossier d'acquisition.", "① FRAIS DE DOSSIER · 300 000 FCFA", "Son de validation."),
    ("0:16", "0:23", "Motion design plein écran", "Étape 2 : une barre de progression qui se remplit au tiers.", "Étape deux : l'apport initial, quinze millions, votre premier versement sur le prix de la villa.", "② APPORT INITIAL · 15 M FCFA", "Barre remplie à 33 %."),
    ("0:23", "0:32", "Motion design plein écran", "Étape 3 : la barre se remplit par petits paliers jusqu'à 100 %.", "Étape trois : le solde, trente millions, réglé en plusieurs échéances, selon l'échéancier convenu avec votre conseiller.", "③ SOLDE · 30 M EN ÉCHÉANCES", "Paliers animés, la maison se dessine à côté de la barre."),
-   ("0:32", "0:40", "Retour plan serré", "Le conseiller, sourire.", "Et la villa est déjà construite : l'habitation est immédiate. Chaque échéancier est personnalisé : on l'établit ensemble.", "✓ HABITATION IMMÉDIATE", ""),
+   ("0:32", "0:40", "Retour plan serré", "Le conseiller, sourire.", "Dès votre souscription, la construction de votre villa est lancée. Chaque échéancier est personnalisé : on l'établit ensemble.", "✓ CONSTRUCTION DÈS LA SOUSCRIPTION", ""),
    ("0:40", "0:45", "Écran de fin", "Logo GEI, bandeau vert, WhatsApp.", "Demandez votre échéancier personnalisé sur WhatsApp.", "DEMANDEZ VOTRE ÉCHÉANCIER · (+225) 07 04 75 53 06", "Fondu sur le logo."),
   ],
   accroches=["« 45 millions pour une villa… vous vous dites que c'est impossible ? Attendez. » (version principale)",
