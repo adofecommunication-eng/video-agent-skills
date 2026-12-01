@@ -56,7 +56,17 @@
 | `scripts-videos-decembre/` | Scripts de production des 4 vidéos de décembre + SRT |
 | `scripts-videos-janvier/` | Scripts de production des 4 vidéos de janvier + SRT |
 | `machine-a-prospects/` | Guide de mise en place (PDF) + tableau de suivi Excel des prospects |
+| `campagne-meta-rives/` | Guide pas à pas de la campagne Meta (Prospects) : ensembles entrepreneurs/cadres CI et diaspora Europe, formulaire filtrant, mesures anti faux comptes |
+| `presentation/img/affiche-rives-opulence-v2.png` | Affiche de vente à jour : 40 M vente directe / 45 M location-vente 5 ans, « Construction dès la souscription », e-mail et 3 numéros |
+| `visuels-recurrents/` | Bon début de semaine (3 variantes, dont v3 avec l'équipe), Bon mois de décembre, bannière 2000×762, panneau 12 m² (`impression/` : JPEG 8000×6000 + PDF), fond bleu rayé 4K (horizontal et vertical) |
+| `evenement-26-decembre/` | Kakémono A « Devenez propriétaire » (3 programmes) et kakémono B « Votre projet de A à Z » (BTP), 85×200 cm ; flyer A5 recto-verso (500 ex.) avec fond perdu 3 mm ; aperçus + fichiers d'impression |
 
 ## Prochaines étapes envisagées
 - Visuels des publications de janvier, scripts et visuels de février.
-- Mise à jour des visuels dès réception des photos HD et de la fiche du deuxième programme.
+- Compléter Djorogobité et Bingerville (photos, type de biens, prix) sur les kakémonos et le flyer ; identifier le 4e programme évoqué.
+- Confirmer « depuis 2014 », le nom et le lieu de l'événement du 26 décembre.
+- Harmoniser les prix 40 M / 45 M sur le panneau 12 m² (affiche encore 45 M en prix d'acquisition) ; remplacer les rendus 3D par leurs versions HD.
+- Délai de construction après souscription à demander à GEI.
+
+## Outils de la session
+- Transcription des vocaux WhatsApp : `faster-whisper` (modèle « small », français) après conversion en WAV avec ffmpeg ; nécessite l'accès réseau à Hugging Face (autorisé dans l'environnement « Mon Studio IA » le 01/12/2026) et `HF_HUB_DISABLE_XET=1`.
