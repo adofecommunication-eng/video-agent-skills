@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Panneau 12 m² Rives de l'Opulence</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0A1496;--blue:#1F5BE0;--green:#6B8E23;--lime:#D4E021}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:2000px;height:1500px;font-family:Montserrat,sans-serif}
+  .s{width:2000px;height:1500px;position:relative;overflow:hidden;color:#fff;background:var(--navy)}
+  .hero{position:absolute;left:0;top:0;width:2000px;height:740px;background:url(../presentation/img/renders/rives-vue-aerienne.jpg) center 35%/cover}
+  .hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 50% at 50% 42%,rgba(10,20,150,.55) 0%,rgba(10,20,150,0) 100%),linear-gradient(180deg,rgba(10,20,150,.35) 0%,rgba(10,20,150,.1) 25%,rgba(10,20,150,.3) 50%,rgba(10,20,150,.85) 80%,var(--navy) 100%)}
+  .low{position:absolute;left:0;right:0;top:690px;bottom:0;background:linear-gradient(180deg,var(--navy) 0%,#0B1FB0 60%,var(--blue) 100%)}
+  .low:after{content:"";position:absolute;inset:0;opacity:.06;background:repeating-linear-gradient(135deg,#fff 0 2px,transparent 2px 16px)}
+
+  .logo{position:absolute;top:44px;left:56px;background:#fff;border-radius:24px;padding:14px 18px;z-index:6;box-shadow:0 14px 40px rgba(0,0,0,.3)}
+  .logo img{height:170px;display:block}
+  .pin{position:absolute;top:56px;right:60px;z-index:6;display:flex;align-items:center;gap:14px;background:#fff;color:var(--navy);border-radius:60px;padding:16px 34px 16px 22px;box-shadow:0 14px 40px rgba(0,0,0,.3)}
+  .pin svg{width:58px;height:58px}
+  .pin b{font-size:62px;font-weight:900;letter-spacing:-.01em}
+
+  .title{position:absolute;left:0;right:0;top:120px;text-align:center;z-index:5}
+  .title .tag{display:inline-block;background:var(--lime);color:var(--navy);font-weight:900;font-size:40px;letter-spacing:.3em;padding:10px 30px 10px 42px;border-radius:10px}
+  .title h1{font-size:124px;font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:-.02em;margin-top:18px;text-shadow:0 10px 40px rgba(0,0,0,.45)}
+  .title h1 em{font-style:normal;color:var(--lime)}
+  .title .band{display:inline-block;margin-top:20px;background:var(--green);font-size:48px;font-weight:900;padding:14px 44px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+  .title .sub{margin-top:20px;font-size:40px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 4px 20px rgba(0,0,0,.5)}
+
+  /* bas : 3 colonnes */
+  .col{position:absolute;z-index:5}
+  .card{background:#fff;color:var(--navy);border-radius:24px;padding:26px 34px;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+  .card .k{display:block;font-size:26px;font-weight:900;letter-spacing:.18em;color:var(--green);text-transform:uppercase}
+  .card .n{font-size:150px;font-weight:900;line-height:.85;letter-spacing:-.04em;display:block;margin-top:10px}
+  .card .u{font-size:32px;font-weight:900;letter-spacing:.04em}
+  .card.alt{background:transparent;border:5px solid var(--lime);color:#fff}
+  .card.alt .k{color:var(--lime)}
+  .fee{margin-top:20px;border:3px solid rgba(255,255,255,.35);border-radius:18px;padding:16px 26px}
+  .fee span{display:block;font-size:22px;font-weight:800;letter-spacing:.16em;color:#C9D3F5;text-transform:uppercase}
+  .fee b{font-size:46px;font-weight:900}
+  .script{white-space:nowrap;font-family:'Great Vibes',cursive;font-size:62px;color:var(--lime);margin-top:18px;transform:rotate(-4deg);display:inline-block}
+
+  .photos{display:flex;gap:26px}
+  .ph{background:#fff;padding:10px;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.3)}
+  .ph img{display:block;width:412px;height:240px;object-fit:cover;border-radius:10px}
+  .ph:nth-child(1){transform:rotate(-2deg)} .ph:nth-child(2){transform:rotate(2deg)}
+  .benefits{list-style:none;margin-top:30px;margin-left:30px}
+  .benefits li{font-size:33px;font-weight:800;padding-left:62px;position:relative;margin-bottom:14px;line-height:1.2}
+  .benefits li:before{content:"✓";position:absolute;left:0;top:2px;width:44px;height:44px;border-radius:50%;background:var(--lime);color:var(--navy);display:grid;place-items:center;font-size:26px;font-weight:900}
+  .loan{display:inline-block;margin-top:10px;background:var(--lime);color:var(--navy);font-size:42px;font-weight:900;padding:12px 34px;border-radius:14px;text-transform:uppercase;letter-spacing:.02em}
+
+  .phones{margin-top:24px;background:var(--green);border-radius:22px;padding:22px 24px;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+  .phones .k{display:block;font-size:22px;font-weight:900;letter-spacing:.18em;color:var(--lime);margin-bottom:8px}
+  .phones .grid{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;row-gap:6px}
+  .phones b{display:block;font-size:28px;font-weight:900;line-height:1.45;letter-spacing:.01em;white-space:nowrap}
+  .phones b.main{color:var(--lime)}
+
+  .foot{position:absolute;left:0;right:0;bottom:0;height:78px;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;gap:40px;z-index:6;font-size:28px;font-weight:800;white-space:nowrap}
+  .foot i{width:3px;height:36px;background:var(--green)}
+  .foot em{font-style:normal;color:var(--green)}
+  .illu{position:absolute;right:24px;top:670px;z-index:6;font-size:16px;font-weight:600;color:rgba(255,255,255,.7)}
+</style>
+</head>
+<body>
+<section class="s" data-name="panneau-rives-opulence-12m2">
+  <div class="hero"></div>
+  <div class="low"></div>
+
+  <div class="logo"><img src="../presentation/img/logo-gei.png" alt="Global Empire Immobilier Sarl"></div>
+  <div class="pin"><svg viewBox="0 0 24 24" fill="#C62828"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><b>Adiaké</b></div>
+
+  <div class="title">
+    <span class="tag">CITÉ</span>
+    <h1>Les Rives de<br><em>l'Opulence</em></h1>
+    <div class="band">Devenez propriétaire dès maintenant</div>
+    <div class="sub">Villas basses de 4 pièces</div>
+  </div>
+  <div class="illu">Images d'illustration</div>
+
+  <!-- gauche : prix -->
+  <div class="col" style="left:56px;top:710px;width:470px">
+    <div class="card"><span class="k">Prix d'acquisition</span><span class="n">45</span><span class="u">MILLIONS DE FCFA</span></div>
+    <div class="fee"><span>Frais de dossier</span><b>300 000 FCFA</b></div>
+    <div class="script">Saisissez l'opportunité</div>
+  </div>
+
+  <!-- centre : photos + avantages -->
+  <div class="col" style="left:565px;top:720px;width:870px">
+    <div class="photos">
+      <div class="ph"><img src="../presentation/img/renders/rives-facade.jpg" alt=""></div>
+      <div class="ph"><img src="../presentation/img/renders/rives-rue.jpg" alt=""></div>
+    </div>
+    <ul class="benefits">
+      <li>Solution adaptée aux salariés et aux entrepreneurs</li>
+      <li>Vous habitez dès la remise des clés</li>
+      <li>Contrat clair et sécurisé</li>
+      <li>Paiement progressif</li>
+    </ul>
+    <div style="text-align:center"><span class="loan">Possibilité de prêt bancaire</span></div>
+  </div>
+
+  <!-- droite : apport + téléphones -->
+  <div class="col" style="right:56px;top:710px;width:470px">
+    <div class="card alt"><span class="k">Apport initial</span><span class="n">15</span><span class="u">MILLIONS DE FCFA</span></div>
+    <div class="phones"><span class="k">APPELEZ-NOUS</span><div class="grid">
+      <b class="main">07 04 75 53 06</b><b>07 09 71 85 30</b><b>07 08 62 30 38</b><b>07 10 29 67 20</b><b>01 42 51 85 90</b><b>01 51 75 72 00</b></div></div>
+  </div>
+
+  <div class="foot"><span>Achetez en toute <em>sécurité</em></span><i></i><span>geisarl.com</span><i></i><span>globalempireimmobilier01@gmail.com</span></div>
+</section>
+</body>
+</html>
