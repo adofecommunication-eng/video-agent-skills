@@ -34,6 +34,12 @@
 - **Deuxième programme** : inconnu — gabarits avec champs entre crochets en attente de la fiche GEI.
 - Photo disponible : `presentation/img/villa-adiake.jpg` (recadrée depuis leur affiche, basse définition) — remplacer par les photos HD du tournage.
 
+## Informations des vocaux du 01/12/2026 (transcription automatique, à confirmer)
+- GEI = promoteur immobilier **et entreprise de bâtiment & génie civil** : études, plans, devis, construction du début jusqu'à la remise des clés (service phare). **Depuis 2014** (« créé en 2014 » compris dans le vocal).
+- **3 programmes** : Adiaké (Cité Les Rives de l'Opulence), **Djorogobité** (Abidjan), **Bingerville**. Le premier vocal évoquait 4 programmes (un 4e nom inaudible). Pas encore d'infos ni de photos pour Djorogobité et Bingerville.
+- GEI sponsorise un **événement le 26 décembre 2026** (nom et lieu mal compris dans le vocal : à confirmer). Supports : 2 kakémonos + **500 flyers** dans `evenement-26-decembre/`.
+- Nouvelles photos : `presentation/img/villa-construction-adiake.jpg` (villa en construction), `presentation/img/equipe-villa-joie.jpg`.
+
 ## À faire valider par GEI (rappel)
 - Services annoncés : visite du samedi, visite vidéo en direct pour la diaspora, présentation de la situation juridique avant signature.
 - Contenus juridiques (ACD, coûts d'achat), conditions du solde, budget publicitaire réel.
