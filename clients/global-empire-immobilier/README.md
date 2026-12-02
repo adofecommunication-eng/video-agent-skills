@@ -38,6 +38,7 @@
 - GEI = promoteur immobilier **et entreprise de bâtiment & génie civil** : études, plans, devis, construction du début jusqu'à la remise des clés (service phare). **Depuis 2014** (« créé en 2014 » compris dans le vocal).
 - **3 programmes** : Adiaké (Cité Les Rives de l'Opulence), **Djorogobité** (Abidjan), **Bingerville**. Le premier vocal évoquait 4 programmes (un 4e nom inaudible). Pas encore d'infos ni de photos pour Djorogobité et Bingerville.
 - GEI sponsorise un **événement le 26 décembre 2026** (nom et lieu mal compris dans le vocal : à confirmer). Supports : 2 kakémonos + **500 flyers** dans `evenement-26-decembre/`.
+- **Bingerville (vidéo « Visite chantier », 02/12/2026)** : Cité Les Opulences de Bingerville, **12 villas duplex** d'environ **200 m²**, prix d'acquisition **75 M FCFA en gros œuvre**, **95 M FCFA tout fini**. Fondations en cours. Le DG suit le chantier sur place (vidéo pédagogique : équerrage des premières briques, cordon, niveau, briques industrielles).
 - Nouvelles photos : `presentation/img/villa-construction-adiake.jpg` (villa en construction), `presentation/img/equipe-villa-joie.jpg`.
 
 ## À faire valider par GEI (rappel)
