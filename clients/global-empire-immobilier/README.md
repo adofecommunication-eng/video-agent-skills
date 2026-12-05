@@ -22,7 +22,8 @@
 ## Charte graphique (d'après le logo et les affiches)
 - Bleu Empire `#0A1496` (dominant) · Bleu Horizon `#1F5BE0` (dégradés) · Vert Terre `#6B8E23` (bandeaux, appels à l'action) · Jaune Lumière `#D4E021` (accents, prix, texte sur fond bleu) · Blanc.
 - Typo : Montserrat — titres Black en majuscules, textes Regular/SemiBold.
-- Logo `presentation/img/logo-gei.png` : toujours sur fond blanc (carte arrondie sur fond foncé), jamais déformé.
+- **Logo à utiliser : `logo/logo-gei-lisible.png`** (textes redessinés et nets, 2136×1600 ; version `logo-gei-lisible-transparent.png` pour fonds clairs). Le logo doit toujours être **bien lisible** (demande de l'utilisateur) : grand, sur fond blanc (carte ou cercle blanc sur fond foncé), jamais déformé. `presentation/img/logo-gei.png` = ancienne version agrandie ; `logo-gei-original.png` = source.
+- Deux fonds récurrents : **bleu rayé** (`visuels-recurrents/png/fond-bleu-raye-gei-4k-*.png`) et **dégradé bleu → blanc** du visuel « Maison à louer » (`visuels-recurrents/fonds/`).
 - Bandeau vert en bas des visuels avec « Réservez votre visite » + WhatsApp. Pastilles ✓ jaunes uniquement pour des faits vérifiés.
 - CSS partagé : `plan-communication/gei.css`. Rendu PDF/PNG avec Playwright (voir les `build.py` / `render.js`).
 
@@ -63,6 +64,8 @@
 | `campagne-meta-rives/` | Guide pas à pas de la campagne Meta (Prospects) : ensembles entrepreneurs/cadres CI et diaspora Europe, formulaire filtrant, mesures anti faux comptes |
 | `presentation/img/affiche-rives-opulence-v2.png` | Affiche de vente à jour : 40 M vente directe / 45 M location-vente 5 ans, « Construction dès la souscription », e-mail et 3 numéros |
 | `visuels-recurrents/` | Bon début de semaine (3 variantes, dont v3 avec l'équipe), Bon mois de décembre, bannière 2000×762, panneau 12 m² (`impression/` : JPEG 8000×6000 + PDF), fond bleu rayé 4K (horizontal et vertical) |
+| `visuels-recurrents/` (suite) | « Bon week-end » (villa au crépuscule), « Maison à louer » 1080×1350 et 1080×1080 sur fond dégradé, fonds dégradés 4 formats |
+| `logo/` | Logo amélioré et lisible (fond blanc + transparent) |
 | `evenement-26-decembre/` | Kakémono A « Devenez propriétaire » (3 programmes) et kakémono B « Votre projet de A à Z » (BTP), 85×200 cm ; flyer A5 recto-verso (500 ex.) avec fond perdu 3 mm ; aperçus + fichiers d'impression |
 
 ## Prochaines étapes envisagées

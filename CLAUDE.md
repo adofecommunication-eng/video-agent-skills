@@ -6,4 +6,4 @@
 
 ## Clients 7CREATIVE
 
-- **Global Empire Immobilier (GEI Sarl)** (terrains et villas, Cocody / Adiaké) : client de l'agence **7CREATIVE** (offre Croissance, 450 000 FCFA/mois depuis décembre 2026). Lire `clients/global-empire-immobilier/README.md` avant toute création : contrat, charte graphique, offres, contacts, livrables déjà produits et points à faire valider. Les documents pour GEI sont signés 7CREATIVE, jamais ADOFE Communication.
+- **Global Empire Immobilier (GEI Sarl)** (terrains et villas, Cocody / Adiaké) : client de l'agence **7CREATIVE** (offre Croissance, 450 000 FCFA/mois depuis décembre 2026). Lire `clients/global-empire-immobilier/README.md` avant toute création : contrat, charte graphique, offres, contacts, livrables déjà produits et points à faire valider. Les documents pour GEI sont signés 7CREATIVE, jamais ADOFE Communication. Sur tout visuel GEI : bloc contact « 💬 WhatsApp : (+225) 07 04 75 53 06 · 📞 07 09 71 85 30 · 07 08 62 30 38 », logo `clients/global-empire-immobilier/logo/logo-gei-lisible.png` bien lisible, et jamais « habitation immédiate » (les villas sont construites après la souscription).
