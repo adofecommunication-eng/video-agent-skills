@@ -72,7 +72,7 @@ def head(blue=False):
 
 def cta(title="Réservez votre visite", sub=f"{ADDR} · {SITE}"):
     return (f'<div class="cta"><div class="l"><b>{title}</b><span>{sub}</span></div>'
-            f'<div class="r">{WA_SVG}{WA}</div></div>')
+            f'<div class="r" style="flex-direction:column;align-items:flex-end;gap:2px"><span style="display:flex;align-items:center;gap:12px">{WA_SVG}{WA}</span><span style="font-size:21px;font-weight:700">📞 07 09 71 85 30 · 07 08 62 30 38</span></div></div>')
 
 
 def dots(i, n):
