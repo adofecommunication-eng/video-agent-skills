@@ -49,7 +49,7 @@
 | 3,4 – 5,0 s | Voix : « Achetez en toute sécurité, » | ACHETEZ / EN TOUTE SÉCURITÉ. |
 | 5,0 – 7,3 s | Voix : « devenez propriétaire en toute sérénité. » | DEVENEZ PROPRIÉTAIRE / EN TOUTE SÉRÉNITÉ. puis la photo de la villa |
 | 7,1 s | Whoosh « end » | Le bandeau vert monte |
-| 7,7 – 14,2 s | Voix : « Écrivez-nous sur WhatsApp au +225 07 04 75 53 06. » | Contacts affichés ; le numéro WhatsApp pulse deux fois pendant qu'il est dicté |
+| 7,7 – 14,2 s | Voix : « Écrivez-nous sur WhatsApp au +225 07 04 75 53 06. » | Grande carte blanche sur la photo : « Écrivez-nous sur WhatsApp » + **07 04 75 53 06** en très grand ; le numéro pulse deux fois pendant qu’il est dicté |
 | 15,0 – 15,5 s | Fin du son | Fondu au noir |
 
 Mixage : voix normalisée à −16 LUFS (standard réseaux sociaux), effets à environ −10 dB sous la voix. Rendu : `render.js` (images) puis `mix.sh` (son).
