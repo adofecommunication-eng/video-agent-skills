@@ -1,6 +1,6 @@
 # Générique de fin GEI — script
 
-**Format :** vertical 1080 × 1920 (Reels, TikTok, stories, YouTube Shorts) · **Durée :** 8 secondes · **30 images/s**
+**Format :** vertical 1080 × 1920 (Reels, TikTok, stories, YouTube Shorts) · **Durée :** 15,5 secondes (version avec voix off) · **30 images/s**
 **Usage :** à coller à la fin de chaque vidéo GEI (visites de chantier, présentations de programmes, témoignages).
 **Charte :** fond Bleu Empire `#0A1496` → `#1F5BE0`, accents Jaune Lumière `#D4E021`, bandeau Vert Terre `#6B8E23`, Montserrat Black, logo lisible dans sa carte blanche.
 
@@ -38,3 +38,18 @@
 
 - Numéros mis à jour : WhatsApp **07 04 75 53 06** + **07 09 71 85 30 · 07 08 62 30 38**.
 - Logo remplacé par la version lisible (`logo/logo-gei-lisible.png`).
+
+## Version 2 — avec la voix off et les effets sonores de 7CREATIVE (15,5 s)
+
+| Temps | Son | À l'image |
+|---|---|---|
+| 0,35 s | Whoosh « flutter » | Le logo apparaît |
+| 0,4 – 3,2 s | Voix : « Avec Global Empire Immobilier Sarl. » | Logo seul à l'écran |
+| 2,8 s | Whoosh « take flight » | Chevrons « ‹‹ » |
+| 3,4 – 5,0 s | Voix : « Achetez en toute sécurité, » | ACHETEZ / EN TOUTE SÉCURITÉ. |
+| 5,0 – 7,3 s | Voix : « devenez propriétaire en toute sérénité. » | DEVENEZ PROPRIÉTAIRE / EN TOUTE SÉRÉNITÉ. puis la photo de la villa |
+| 7,1 s | Whoosh « end » | Le bandeau vert monte |
+| 7,7 – 14,2 s | Voix : « Écrivez-nous sur WhatsApp au +225 07 04 75 53 06. » | Contacts affichés ; le numéro WhatsApp pulse deux fois pendant qu'il est dicté |
+| 15,0 – 15,5 s | Fin du son | Fondu au noir |
+
+Mixage : voix normalisée à −16 LUFS (standard réseaux sociaux), effets à environ −10 dB sous la voix. Rendu : `render.js` (images) puis `mix.sh` (son).
