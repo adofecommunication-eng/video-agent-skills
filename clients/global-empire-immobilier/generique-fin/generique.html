@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Générique de fin GEI</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0A1496;--blue:#1F5BE0;--green:#6B8E23;--lime:#D4E021}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;font-family:Montserrat,sans-serif;background:#000}
+  #s{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;background:linear-gradient(180deg,#120FA8 0%,var(--navy) 45%,#1A2AC8 100%)}
+  #s:after{content:"";position:absolute;inset:0;opacity:.05;background:repeating-linear-gradient(135deg,#fff 0 3px,transparent 3px 22px);pointer-events:none}
+  .photo{position:absolute;left:0;right:0;top:1000px;height:780px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 32%);mask-image:linear-gradient(180deg,transparent 0,#000 32%)}
+  .photo i{position:absolute;inset:-20px;background:url(../presentation/img/villa-adiake.jpg) center 40%/cover;transform-origin:50% 60%}
+  .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0A1496 0%,rgba(10,20,150,.55) 30%,rgba(10,20,150,.35) 70%,rgba(10,20,150,.5) 100%)}
+  .logo{position:absolute;left:50%;top:220px;width:250px;margin-left:-125px;background:#fff;border-radius:26px;padding:12px;box-shadow:0 14px 40px rgba(0,0,0,.3);z-index:3}
+  .logo img{width:100%;display:block}
+  .chev{position:absolute;left:52px;top:505px;z-index:2;display:flex}
+  .chev b{width:150px;height:185px;background:#2C3FB0;clip-path:polygon(100% 0,40% 50%,100% 100%,60% 100%,0 50%,60% 0);margin-right:-30px}
+  .line{position:absolute;left:0;right:0;text-align:center;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:1;z-index:3;overflow:hidden}
+  .line span{display:inline-block}
+  .line em{font-style:normal;color:var(--lime)}
+  .rule{position:absolute;left:50%;top:836px;width:120px;margin-left:-60px;height:8px;border-radius:4px;background:var(--lime);z-index:3}
+  .band{position:absolute;left:0;right:0;bottom:0;height:200px;background:var(--green);z-index:4;display:flex;align-items:center;justify-content:space-between;padding:0 44px}
+  .band .l b{display:block;font-size:31px;font-weight:900;text-transform:uppercase}
+  .band .l small{display:block;font-size:21px;font-weight:600;margin-top:4px}
+  .band .r{text-align:right}
+  .band .r b{display:flex;align-items:center;justify-content:flex-end;gap:10px;font-size:34px;font-weight:900}
+  .band .r small{display:block;font-size:23px;font-weight:700;margin-top:6px}
+  .band svg{width:34px;height:34px}
+</style>
+</head>
+<body>
+<div id="s">
+  <div class="photo" id="photo"><i id="zoom"></i></div>
+  <div class="logo" id="logo"><img src="../logo/logo-gei-lisible.png" alt=""></div>
+  <div class="chev" id="chev"><b></b><b></b></div>
+  <div class="line" style="top:620px;font-size:82px;padding-left:250px;text-align:left"><span id="l1">Achetez</span></div>
+  <div class="line" style="top:712px;font-size:88px"><span id="l2">En toute <em>sécurité</em>.</span></div>
+  <div class="rule" id="rule"></div>
+  <div class="line" style="top:895px;font-size:78px"><span id="l3">Devenez propriétaire</span></div>
+  <div class="line" style="top:970px;font-size:78px"><span id="l4">En toute <em>sérénité</em>.</span></div>
+  <div class="band" id="band">
+    <div class="l" id="bl"><b>Posez votre question</b><small>Cocody, Cité des Arts · geisarl.com</small></div>
+    <div class="r" id="br"><b><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>(+225) 07 04 75 53 06</b><small>📞 07 09 71 85 30 · 07 08 62 30 38</small></div>
+  </div>
+</div>
+<script>
+  // Toutes les animations sont créées en pause ; le rendu fixe le temps image par image (window.seek).
+  const E='cubic-bezier(.2,.8,.2,1)', B='cubic-bezier(.34,1.56,.64,1)';
+  const A=(id,kf,delay,dur,easing=E)=>document.getElementById(id).animate(kf,{delay:delay*1000,duration:dur*1000,easing,fill:'both'});
+  const up=[{transform:'translateY(110%)'},{transform:'translateY(0)'}];
+  const anims=[
+    A('s',[{opacity:0},{opacity:1}],0,0.6,'linear'),
+    A('logo',[{opacity:0,transform:'scale(.8)'},{opacity:1,transform:'scale(1)'}],0.3,0.9,B),
+    A('chev',[{opacity:0,transform:'translateX(-260px)'},{opacity:1,transform:'translateX(0)'}],1.0,0.6),
+    A('l1',up,1.3,0.6), A('l2',up,1.45,0.7),
+    A('rule',[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],2.3,0.4),
+    A('l3',up,2.6,0.6), A('l4',up,2.75,0.7),
+    A('photo',[{opacity:0,transform:'translateY(80px)'},{opacity:1,transform:'translateY(0)'}],3.2,1.2),
+    A('zoom',[{transform:'scale(1)'},{transform:'scale(1.06)'}],3.2,4.8,'linear'),
+    A('band',[{transform:'translateY(100%)'},{transform:'translateY(0)'}],4.4,0.6),
+    A('bl',[{opacity:0,transform:'translateX(-30px)'},{opacity:1,transform:'none'}],4.8,0.5),
+    A('br',[{opacity:0,transform:'translateX(30px)'},{opacity:1,transform:'none'}],5.0,0.6),
+  ];
+  anims.forEach(a=>a.pause());
+  window.seek=t=>anims.forEach(a=>a.currentTime=t*1000);
+  window.seek(0);
+</script>
+</body>
+</html>

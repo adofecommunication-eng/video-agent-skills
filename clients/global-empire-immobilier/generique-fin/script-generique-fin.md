@@ -1,0 +1,40 @@
+# Générique de fin GEI — script
+
+**Format :** vertical 1080 × 1920 (Reels, TikTok, stories, YouTube Shorts) · **Durée :** 8 secondes · **30 images/s**
+**Usage :** à coller à la fin de chaque vidéo GEI (visites de chantier, présentations de programmes, témoignages).
+**Charte :** fond Bleu Empire `#0A1496` → `#1F5BE0`, accents Jaune Lumière `#D4E021`, bandeau Vert Terre `#6B8E23`, Montserrat Black, logo lisible dans sa carte blanche.
+
+## Déroulé plan par plan
+
+| Temps | À l'image | Animation |
+|---|---|---|
+| 0,0 – 0,8 s | Fond bleu dégradé seul, fines rayures en diagonale | Fondu d'entrée depuis la vidéo précédente |
+| 0,3 – 1,2 s | **Logo GEI** dans sa carte blanche, centré en haut | Apparition avec zoom léger (80 % → 100 %) et petit rebond |
+| 1,0 – 1,6 s | Double **chevron « ‹‹ »** bleu clair à gauche | Glisse de la gauche vers sa place |
+| 1,3 – 2,2 s | **ACHETEZ / EN TOUTE SÉCURITÉ.** (« SÉCURITÉ » en jaune) | Chaque ligne monte depuis un masque, 0,15 s d'écart |
+| 2,3 – 2,7 s | **Trait jaune** centré | Se dessine du centre vers les côtés |
+| 2,6 – 3,5 s | **DEVENEZ PROPRIÉTAIRE / EN TOUTE SÉRÉNITÉ.** (« SÉRÉNITÉ » en jaune) | Même animation que la première phrase |
+| 3,2 – 4,4 s | **Photo de la villa** au crépuscule, fondue dans le bleu, en bas de l'écran | Monte de 80 px en fondu, puis zoom lent continu (100 % → 106 %) jusqu'à la fin |
+| 4,4 – 5,0 s | **Bandeau vert** en bas | Glisse depuis le bas |
+| 4,8 – 5,6 s | Dans le bandeau : **POSEZ VOTRE QUESTION** · Cocody, Cité des Arts · geisarl.com — à droite : **WhatsApp (+225) 07 04 75 53 06** et **📞 07 09 71 85 30 · 07 08 62 30 38** | Textes en fondu, de gauche à droite |
+| 5,6 – 8,0 s | Image complète tenue | Seul le zoom lent de la photo continue ; dernière seconde : léger fondu au blanc facultatif |
+
+## Textes à l'écran (exacts)
+
+- ACHETEZ EN TOUTE **SÉCURITÉ**.
+- DEVENEZ PROPRIÉTAIRE EN TOUTE **SÉRÉNITÉ**.
+- POSEZ VOTRE QUESTION
+- Cocody, Cité des Arts · geisarl.com
+- WhatsApp : (+225) 07 04 75 53 06
+- 📞 07 09 71 85 30 · 07 08 62 30 38
+
+## Son
+
+- **Musique :** reprise de la fin de la musique de la vidéo, ou un court « logo sting » (note tenue + léger « whoosh » à 1,3 s et à 4,4 s). Musique sous licence commerciale.
+- **Voix off (facultative, voix féminine posée, environ 7 s) :**
+  « Global Empire Immobilier. Achetez en toute sécurité, devenez propriétaire en toute sérénité. Écrivez-nous sur WhatsApp. »
+
+## Changements par rapport au visuel d'origine
+
+- Numéros mis à jour : WhatsApp **07 04 75 53 06** + **07 09 71 85 30 · 07 08 62 30 38**.
+- Logo remplacé par la version lisible (`logo/logo-gei-lisible.png`).
