@@ -29,7 +29,7 @@ WHITE = (255, 255, 255)
 GOLD_STOPS = [(0.0, (255, 236, 168)), (0.45, (232, 186, 80)), (0.75, (176, 126, 34)), (1.0, (246, 214, 128))]
 THEMES = {
     "solo": {"label": "SOLO", "prix": "35.000", "band": "gold", "accent": (176, 126, 34)},
-    "couple": {"label": "COUPLE", "prix": "50.000", "band": "red", "accent": (150, 14, 22)},
+    "couple": {"label": "COUPLE", "prix": "50.000", "band": "black", "accent": (22, 20, 18)},
 }
 
 A = R.anton
@@ -99,6 +99,9 @@ def pill(size, r, kind):
         base.alpha_composite(hl)
     else:
         base = grad(size, [(0, (178, 22, 30)), (1, (110, 6, 14))])
+    if kind == "black":
+        base = grad(size, [(0, (44, 40, 36)), (1, (10, 9, 8))])
+        ImageDraw.Draw(base).rounded_rectangle((3, 3, w - 4, h - 4), radius=r, outline=(214, 170, 70, 255), width=5)
     base.putalpha(m)
     sh = Image.new("RGBA", (w + 60, h + 60), (0, 0, 0, 0))
     sh.paste(Image.new("RGBA", size, (0, 0, 0, 110)), (34, 40), m)
@@ -152,11 +155,42 @@ def main_background(theme):
     if theme["band"] == "gold":
         band = grad((mw, H - band_top), [(0, (232, 190, 92)), (1, (250, 222, 140))])
     else:
-        band = grad((mw, H - band_top), [(0, (140, 10, 18)), (1, (96, 4, 10))])
+        band = grad((mw, H - band_top), [(0, (22, 20, 18)), (1, (6, 6, 6))])
     fade = np.clip(np.linspace(0, 1, H - band_top) / 0.28, 0, 1) ** 1.2
     band.putalpha(Image.fromarray(np.repeat((fade[:, None] * 255).astype(np.uint8), mw, 1), "L"))
     c.alpha_composite(band, (0, band_top))
+    if theme["band"] != "gold":
+        # confettis au-dessus des infos (bas de la photo + haut du bandeau), pas derrière les textes : lisibilité
+        confetti(c, 760, band_top + 90, seed=7, n=230)
+        for xa, xb in [(0, 40), (mw - 40, mw)]:
+            confetti(c, band_top + 90, H, seed=xa + 3, n=25, x0=xa, x1=xb)
     return c
+
+
+def confetti(c, y0, y1, seed=1, n=200, x0=0, x1=None):
+    """Confettis festifs (or, blanc, rouge, champagne) et serpentins dorés, sur fond noir."""
+    r = np.random.default_rng(seed)
+    x1 = x1 or c.width
+    lay = Image.new("RGBA", c.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    cols = [(240, 196, 92), (255, 226, 150), (255, 255, 255), (214, 40, 48), (196, 150, 60), (250, 240, 210)]
+    for _ in range(n):
+        x, y = r.uniform(x0, x1), r.uniform(y0, y1)
+        col = cols[int(r.integers(0, len(cols)))] + (int(r.uniform(150, 235)),)
+        kind = r.random()
+        if kind < 0.55:                          # rectangle qui tourne
+            w, h, a = r.uniform(8, 18), r.uniform(18, 34), r.uniform(0, np.pi)
+            pts = [(-w / 2, -h / 2), (w / 2, -h / 2), (w / 2, h / 2), (-w / 2, h / 2)]
+            d.polygon([(x + px * np.cos(a) - py * np.sin(a), y + px * np.sin(a) + py * np.cos(a)) for px, py in pts],
+                      fill=col)
+        elif kind < 0.85:                        # rond
+            rr = r.uniform(4, 9)
+            d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=col)
+        else:                                    # serpentin
+            amp, ln, ph = r.uniform(6, 12), r.uniform(60, 120), r.uniform(0, 6)
+            pts = [(x + t, y + amp * np.sin(ph + t / 10)) for t in np.linspace(0, ln, 20)]
+            d.line(pts, fill=(232, 186, 80, 220), width=5)
+    c.alpha_composite(lay)
 
 
 def title_block():
@@ -173,7 +207,7 @@ def build(kind):
     c = Image.new("RGBA", (W, H), CREAM + (255,))
 
     # ---------------- souche
-    p = pill((780, 160), 46, "gold" if gold_band else "red")
+    p = pill((780, 160), 46, "gold" if gold_band else "black")
     put(c, p, STUB / 2, 170)
     put(c, text("SOUCHE", A(112), fill=INK if gold_band else WHITE, tracking=4), STUB / 2, 168)
     put(c, text("SOIRÉE DE LA", HB(40), fill=th["accent"], tracking=10), STUB / 2, 330)
@@ -203,7 +237,7 @@ def build(kind):
     put(m, t2, cx, 400)
     put(m, t3, cx, 690)
     # pastille du pass
-    pp = pill((840, 160), 24, "gold" if not gold_band else "red")
+    pp = pill((840, 160), 24, "red" if gold_band else "gold")
     put(m, pp, 470, 1262)
     put(m, text(f"PASS {th['label']} : {th['prix']}F", A(90), fill=INK if not gold_band else WHITE, tracking=2),
         470, 1258)
