@@ -8,7 +8,7 @@ const path = require('path'), fs = require('fs'), {execFileSync} = require('chil
   const p = await b.newPage({viewport: {width: 1080, height: 1920}});
   await p.goto('file://' + path.join(dir, 'intro-prix.html'), {waitUntil: 'networkidle'});
   await p.evaluate(() => document.fonts.ready);
-  const FPS = 30, DUR = 4;
+  const FPS = 30, DUR = 4.8;
   for (let i = 0; i < FPS * DUR; i++) {
     await p.evaluate(t => window.seek(t), i / FPS);
     await p.screenshot({path: path.join(frames, String(i).padStart(4, '0') + '.png')});

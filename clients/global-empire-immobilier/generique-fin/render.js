@@ -6,7 +6,7 @@ const path = require('path'), fs = require('fs'), {execFileSync} = require('chil
   fs.rmSync(frames, {recursive: true, force: true}); fs.mkdirSync(frames);
   const b = await chromium.launch();
   const p = await b.newPage({viewport: {width: 1080, height: 1920}});
-  await p.goto('file://' + path.join(dir, 'generique.html'), {waitUntil: 'networkidle'});
+  await p.goto('file://' + path.join(dir, 'generique.html') + (process.env.NOIN ? '#noin' : ''), {waitUntil: 'networkidle'});
   await p.evaluate(() => document.fonts.ready);
   const FPS = 30, DUR = 15.5;
   for (let i = 0; i < FPS * DUR; i++) {

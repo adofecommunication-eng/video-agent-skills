@@ -58,13 +58,13 @@
 <script>
   // Toutes les animations sont créées en pause ; le rendu fixe le temps image par image (window.seek).
   const E='cubic-bezier(.2,.8,.2,1)', B='cubic-bezier(.34,1.56,.64,1)';
-  const A=(id,kf,delay,dur,easing=E)=>document.getElementById(id).animate(kf,{delay:delay*1000,duration:dur*1000,easing,fill:'both'});
+  const A=(id,kf,delay,dur,easing=E,fill='both')=>document.getElementById(id).animate(kf,{delay:delay*1000,duration:dur*1000,easing,fill});
   const up=[{transform:'translateY(110%)'},{transform:'translateY(0)'}];
   // Calage sur la voix off (démarre à 0,4 s) : « Global Empire Immobilier » 0,4 s · « Achetez… » 3,4 s ·
   // « devenez propriétaire… » 5,0 s · « Écrivez-nous sur WhatsApp… » 7,7 s · numéro 9,3 – 14,1 s
   const anims=[
-    A('s',[{opacity:0},{opacity:1}],0,0.4,'linear'),
-    A('logo',[{opacity:0,transform:'scale(.75)'},{opacity:1,transform:'scale(1)'}],0.45,0.9,B),
+    A('s',[{opacity:location.hash=='#noin'?1:0},{opacity:1}],0,0.4,'linear'),
+    A('logo',location.hash=='#noin'?[{opacity:1},{opacity:1}]:[{opacity:0,transform:'scale(.75)'},{opacity:1,transform:'scale(1)'}],0.45,0.9,B),
     A('chev',[{opacity:0,transform:'translateX(-260px)'},{opacity:1,transform:'translateX(0)'}],3.2,0.6),
     A('l1',up,3.4,0.6), A('l2',up,3.6,0.7),
     A('rule',[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],4.6,0.4),
@@ -76,7 +76,7 @@
     A('br',[{opacity:0,transform:'translateX(30px)'},{opacity:1,transform:'none'}],8.0,0.6),
     A('bigwa',[{opacity:0,transform:'translateY(60px) scale(.9)'},{opacity:1,transform:'translateY(0) scale(1)'}],7.7,0.7,B),
     A('bign',[{transform:'scale(1)'},{transform:'scale(1.07)'},{transform:'scale(1)'},{transform:'scale(1.07)'},{transform:'scale(1)'}],9.3,4.8,'ease-in-out'),
-    A('s',[{opacity:1},{opacity:0}],15.0,0.5,'linear'),
+    A('s',[{opacity:1},{opacity:0}],15.0,0.5,'linear','forwards'),
   ];
   anims.forEach(a=>a.pause());
   window.seek=t=>anims.forEach(a=>a.currentTime=t*1000);

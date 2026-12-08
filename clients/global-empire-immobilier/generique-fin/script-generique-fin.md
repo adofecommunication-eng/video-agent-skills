@@ -54,13 +54,21 @@
 
 Mixage : voix normalisée à −16 LUFS (standard réseaux sociaux), effets à environ −10 dB sous la voix. Rendu : `render.js` (images) puis `mix.sh` (son).
 
-## Version 3 — avec les prix en ouverture (19,5 s) · `generique-fin-gei-avec-prix-1080x1920.mp4`
+## Version 3 — avec les prix et la voix off « avec prix » (20,3 s) · `generique-fin-gei-avec-prix-1080x1920.mp4`
 
-| Temps | Son | À l'image |
+Voix off : `sons/voix-off-fin-avec-prix.mp3` (19,5 s). Séquence prix de 4,8 s, puis le générique de la version 2 décalé d'autant.
+
+| Temps | Voix off | À l'image |
 |---|---|---|
-| 0 – 0,6 s | Whoosh « take flight » | Fond bleu, logo, étiquette jaune **PRIX D'ACQUISITION** |
-| 0,6 – 1,9 s | Whoosh « flutter » | Carte blanche **GROS ŒUVRE · 75 MILLIONS FCFA**, puis « — OU — » et carte jaune **TOUT FINI · 95 MILLIONS FCFA** |
-| 2,0 – 3,3 s | — | Les deux cartes pulsent l'une après l'autre |
-| 3,5 – 4,0 s | — | Fondu vers le générique (version 2, inchangée) |
+| 0 – 0,7 s | « Prix d'acquisition » | Logo + étiquette **PRIX D'ACQUISITION** (whoosh « take flight ») |
+| 0,8 – 2,6 s | « gros œuvre, 75 millions » | Carte blanche **GROS ŒUVRE · 75 MILLIONS FCFA** (whoosh « flutter »), puis pulsation |
+| 2,6 – 4,4 s | « et tout fini, 95 millions » | « — OU — » puis carte jaune **TOUT FINI · 95 MILLIONS FCFA**, pulsation |
+| 4,4 – 4,8 s | « avec… » | Les prix s'effacent, le logo reste |
+| 4,8 – 7,7 s | « Global Empire Immobilier Sarl » | Logo seul |
+| 8,2 – 9,8 s | « Achetez en toute sécurité » | Chevrons + ACHETEZ / EN TOUTE SÉCURITÉ. (whoosh « take flight » à 7,6 s) |
+| 9,9 – 12,2 s | « devenez propriétaire en toute sérénité » | DEVENEZ PROPRIÉTAIRE / EN TOUTE SÉRÉNITÉ. puis la villa |
+| 12,2 – 12,8 s | « Écrivez-nous sur WhatsApp » | Bandeau vert (whoosh « end » à 11,9 s) puis grande carte WhatsApp |
+| 14,7 – 19,1 s | « +225 07 04 75 53 06 » | Le numéro pulse deux fois |
+| 19,8 – 20,3 s | — | Fondu au noir |
 
-Prix du programme de Bingerville (Cité Les Opulences, duplex ~200 m²). Rendu : `render-intro.js` puis assemblage ffmpeg avec `generique-fin-gei-sans-prix-1080x1920.mp4`.
+Rendu : `render-intro.js` + `NOIN=1 node render.js` puis `mix-avec-prix.sh`.
