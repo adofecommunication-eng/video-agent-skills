@@ -53,3 +53,14 @@
 | 15,0 – 15,5 s | Fin du son | Fondu au noir |
 
 Mixage : voix normalisée à −16 LUFS (standard réseaux sociaux), effets à environ −10 dB sous la voix. Rendu : `render.js` (images) puis `mix.sh` (son).
+
+## Version 3 — avec les prix en ouverture (19,5 s) · `generique-fin-gei-avec-prix-1080x1920.mp4`
+
+| Temps | Son | À l'image |
+|---|---|---|
+| 0 – 0,6 s | Whoosh « take flight » | Fond bleu, logo, étiquette jaune **PRIX D'ACQUISITION** |
+| 0,6 – 1,9 s | Whoosh « flutter » | Carte blanche **GROS ŒUVRE · 75 MILLIONS FCFA**, puis « — OU — » et carte jaune **TOUT FINI · 95 MILLIONS FCFA** |
+| 2,0 – 3,3 s | — | Les deux cartes pulsent l'une après l'autre |
+| 3,5 – 4,0 s | — | Fondu vers le générique (version 2, inchangée) |
+
+Prix du programme de Bingerville (Cité Les Opulences, duplex ~200 m²). Rendu : `render-intro.js` puis assemblage ffmpeg avec `generique-fin-gei-sans-prix-1080x1920.mp4`.
