@@ -72,3 +72,24 @@ Voix off : `sons/voix-off-fin-avec-prix.mp3` (19,5 s). Séquence prix de 4,8 s, 
 | 19,8 – 20,3 s | — | Fondu au noir |
 
 Rendu : `render-intro.js` + `NOIN=1 node render.js` puis `mix-avec-prix.sh`.
+
+## Version 4 — sound design complet · `generique-fin-gei-avec-prix-sfx-1080x1920.mp4`
+
+Même image que la version 3. Chaque whoosh est calé sur son **pic** (pas sur son début), spatialisé selon le sens du mouvement, et légèrement baissé quand la voix parle (side-chain). Script : `mix_sfx.py`.
+
+| Pic à | Son | Effet visuel |
+|---|---|---|
+| 0,25 s | whoosh dragon | pop du logo |
+| 0,55 s | flutter (léger, à droite) | étiquette PRIX D'ACQUISITION |
+| 1,00 s | take flight (à gauche) + impact grave | carte 75 M qui arrive par la gauche |
+| 2,75 s | flutter discret | « — OU — » |
+| 3,20 s | short realistic (à droite) + impact grave | carte 95 M qui arrive par la droite |
+| 4,0 – 4,8 s | whoosh end **inversé** (aspiration) | transition prix → générique |
+| 8,30 s | whoosh dragon (à gauche) | chevrons ‹‹ |
+| 9,60 s | flutter discret | trait jaune |
+| 10,90 s | whoosh end | la villa monte |
+| 12,50 s | take flight | bandeau vert |
+| 12,95 s | whoosh dragon + impact grave | pop de la carte WhatsApp |
+| 19,85 s | whoosh end | sortie |
+
+Mixage final : −15,7 LUFS, crête −1,9 dBFS.
