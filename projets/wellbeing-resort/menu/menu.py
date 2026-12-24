@@ -164,7 +164,7 @@ def main():
     out = HERE / "rendu"
     out.mkdir(exist_ok=True)
     img.save(out / "menu-wbr-a3.jpg", quality=95, subsampling=0, dpi=(300, 300))
-    img.save(out / "menu-wbr-a3.pdf", resolution=300.0)
+    img.save(out / "menu-wbr-a3.pdf", resolution=300.0, quality=95, subsampling=0)
     print("ok", img.size, "dernière ligne à", last)
 
 
