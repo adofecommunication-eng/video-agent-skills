@@ -6,7 +6,7 @@
 Le reste de l'image (titres, pastilles, photos, bouteilles, contacts) est conservé au pixel près.
 
 Lancer depuis ce dossier : python3 menu.py
-Sorties : rendu/menu-wbr-a3.pdf (A3 paysage, 300 dpi) et rendu/menu-wbr-a3.jpg
+Sorties : rendu/menu-wbr-a3.pdf (A3 paysage, 300 dpi, 2 pages : boissons + plats) et rendu/menu-wbr-a3.jpg
 """
 import subprocess
 import tempfile
@@ -83,7 +83,7 @@ def dots(d, x0, x1, base):
     y = base - 9.5
     x = x0
     while x <= x1:
-        d.ellipse((x - 2.6, y - 2.6, x + 2.6, y + 2.6), fill=DOT)
+        d.ellipse((x - 2.2, y - 2.0, x + 2.2, y + 2.0), fill=DOT)
         x += 11.3
 
 
@@ -141,7 +141,33 @@ def move(img, orig, src, dy, keep=None):
     img.paste(ImageChops.lighter(img.crop(dst), strip), dst[:2])
 
 
+# (nom, prix) ; deux sous-colonnes de 5 lignes, lues colonne par colonne
+BIERES = tri([
+    ("Heineken", 1000), ("Guinness", 1500),                    # Guinness 1.000 -> 1.500
+    ("Malta", 1000), ("Desperados", 1000), ("Doppel", 1000),
+    ("Bock", 1000), ("Chill", 1000), ("Beaufort", 1000), ("Racine", 1000),
+    ("Budweiser", 1500),                                       # nouveau
+])
+BEER_FONT = ImageFont.truetype(FB, 35.4)       # taille mesurée dans « Nos Boissons »
+BEER_PRICE = ImageFont.truetype(FR, 35.4)
+BEER_COLS = [(1787, 2430), (2531, 3175)]       # (début du nom, droite du prix)
+BEER_BASES = [520, 587, 655, 722, 789]
+
+
+def bieres(img):
+    d = ImageDraw.Draw(img)
+    d.rectangle((1770, 478, 3200, 808), fill=(0, 0, 0))
+    for i, (name, price) in enumerate(BIERES):
+        x0, xr = BEER_COLS[i // 5]
+        base = BEER_BASES[i % 5]
+        p = fcfa(price)
+        d.text((x0, base), name, font=BEER_FONT, fill=WHITE, anchor="ls")
+        d.text((xr, base), p, font=BEER_PRICE, fill=WHITE, anchor="rs")
+        dots(d, x0 + d.textlength(name, font=BEER_FONT) + 14, xr - d.textlength(p, font=BEER_PRICE) - 16, base)
+
+
 def middle_column(img, orig):
+    bieres(img)
     d = ImageDraw.Draw(img)
     # JUS : « Pressa (le verre) » 1.000F passe avant « Jus nature » 500F
     d.rectangle((1770, 1458, 3200, 1640), fill=(0, 0, 0))
@@ -164,7 +190,14 @@ def main():
     out = HERE / "rendu"
     out.mkdir(exist_ok=True)
     img.save(out / "menu-wbr-a3.jpg", quality=95, subsampling=0, dpi=(300, 300))
-    img.save(out / "menu-wbr-a3.pdf", resolution=300.0, quality=95, subsampling=0)
+    # PDF d'impression : verso (boissons) + recto (plats, page 2 du menu final du client)
+    with tempfile.TemporaryDirectory() as t:
+        subprocess.run(["pdfimages", "-f", "2", "-l", "2", "-j", str(HERE / "sources" / "menu-wbr-final-2-pages.pdf"),
+                        f"{t}/r"], check=True)
+        plats = Image.open(sorted(Path(t).glob("r-*.jpg"))[0]).convert("RGB")
+        plats.load()
+    img.save(out / "menu-wbr-a3.pdf", resolution=300.0, quality=95, subsampling=0,
+             save_all=True, append_images=[plats])
     print("ok", img.size, "dernière ligne à", last)
 
 

@@ -9,4 +9,5 @@
 
 Changements : Mouton Cadet 20.000F (nouveau) ; Moët & Chandon Impérial 60.000F, Nectar Impérial
 65.000F ; Trouillard 80.000F, Veuve Clicquot 60.000F, Laurent-Perrier 60.000F (nouveaux) ;
-Jack Daniel tournée 3.500F ; Black Label 4.000F / 40.000F. Red Label et Pierre Grandet : prix inchangés.
+Jack Daniel tournée 3.500F ; Black Label 4.000F / 40.000F ; Guinness 1.500F ; Budweiser 1.500F (nouveau).
+Red Label et Pierre Grandet : prix inchangés. Le PDF a 2 pages : boissons + plats (`sources/menu-wbr-final-2-pages.pdf`).
