@@ -16,7 +16,7 @@
 - **Bloc contact officiel à utiliser désormais sur TOUS les visuels et supports (demande du 05/12/2026)** :
   💬 WhatsApp : (+225) 07 04 75 53 06
   📞 07 09 71 85 30 · 07 08 62 30 38
-  Ne plus afficher les autres numéros (07 10 29 67 20, 07 89 57 27 40, 01 42 51 85 90, 01 51 75 72 00). E-mail de GEI : **globalempireimmobilier01@gmail.com**.
+  Ne plus afficher les autres numéros (07 10 29 67 20, 07 89 57 27 40, 01 42 51 85 90, 01 51 75 72 00). E-mail de GEI : **globalempireimmobilier01@gmail.com** (confirmé le 25/12/2026 : à utiliser sur tous les supports, y compris le catalogue, à la place de contact@gei-sarl.ci affiché sur le site).
 - Les sites geisarl.com et la page Facebook ne sont pas accessibles depuis les sessions cloud (réseau).
 
 ## Charte graphique (d'après le logo et les affiches)
