@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Catalogue GEI 2026-2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1496;--blue:#1F5BE0;--green:#6B8E23;--lime:#D4E021;--ink:#141B3D;--muted:#55607A;--cream:#F1F4FC;--line:#D9E0F2}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:Montserrat,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+.pad{padding:20mm 16mm 18mm}
+.blue{background:linear-gradient(180deg,var(--navy) 0%,#0B1FB0 60%,var(--blue) 100%);color:#fff}
+.stripes:after{content:"";position:absolute;inset:0;opacity:.06;pointer-events:none;background:repeating-linear-gradient(135deg,#fff 0 1.2px,transparent 1.2px 9px)}
+.bar{position:absolute;top:0;left:0;right:0;height:3.5mm;background:linear-gradient(90deg,var(--navy) 0 62%,var(--blue) 62% 80%,var(--green) 80%)}
+.logo-top{position:absolute;top:8mm;right:14mm;height:16mm}
+.k{font-size:7.6pt;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--green);margin-bottom:3mm}
+.blue .k{color:var(--lime)}
+h1,h2,h3{font-weight:900;line-height:1.06;letter-spacing:-.01em}
+h2{font-size:25pt;text-transform:uppercase;color:var(--navy);margin-bottom:5mm}
+.blue h2{color:#fff}
+h2 em,h1 em{font-style:normal;color:var(--green)}
+.blue h2 em,.blue h1 em{color:var(--lime)}
+h3{font-size:12.5pt;color:var(--navy);margin-bottom:1.5mm}
+p{font-size:9.6pt;line-height:1.6}
+.lead{font-size:11pt;line-height:1.6;color:var(--muted);margin-bottom:6mm}
+.blue .lead,.blue p{color:#E3E8F7}
+.foot{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;align-items:center;font-size:7pt;letter-spacing:.12em;color:var(--muted);border-top:1px solid var(--line);padding-top:2.5mm;text-transform:uppercase}
+.blue .foot{color:#C9D3F5;border-top-color:rgba(255,255,255,.2)}
+.foot img{height:5.5mm;margin-right:2mm;vertical-align:middle}
+.ph{background-size:cover;background-position:center;border-radius:2.5mm}
+.card{background:var(--cream);border-radius:3mm;padding:5mm;border-top:1.2mm solid var(--green)}
+.blue .card{background:rgba(255,255,255,.08);border-top-color:var(--lime)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+ul.ck{list-style:none}
+ul.ck li{font-size:9pt;line-height:1.45;padding-left:5.5mm;position:relative;margin-bottom:1.6mm}
+ul.ck li:before{content:"";position:absolute;left:0;top:1.4mm;width:2.4mm;height:2.4mm;border-radius:.5mm;background:var(--green)}
+.blue ul.ck li:before{background:var(--lime)}
+.logo-card{background:#fff;border-radius:4mm;padding:3mm;display:inline-block;box-shadow:0 2mm 6mm rgba(0,0,0,.25)}
+.logo-card img{display:block}
+/* fiche technique */
+.specs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:4mm 0}
+.specs div{padding:2.6mm 2mm;text-align:center;border-right:1px solid var(--line)}
+.specs div:last-child{border-right:0}
+.specs b{display:block;font-size:10.5pt;font-weight:900;color:var(--navy)}
+.specs span{font-size:6.4pt;letter-spacing:.14em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.formules{background:var(--navy);color:#fff;border-radius:3mm;padding:4.5mm 6mm;margin-top:4mm}
+.formules .k{color:var(--lime);margin-bottom:2mm}
+.formules .row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(255,255,255,.15);padding:2mm 0;font-size:9.6pt;font-weight:600}
+.formules .row:last-of-type{border-bottom:0}
+.formules .row b{font-size:17pt;font-weight:900;color:var(--lime)}
+.formules .row b small{font-size:8pt;color:#fff;margin-left:1mm}
+.formules .note{font-size:7.8pt;color:#C9D3F5;margin-top:1.5mm}
+.status{display:inline-block;background:var(--lime);color:var(--navy);font-size:7.2pt;font-weight:900;letter-spacing:.14em;padding:1.4mm 3.2mm;border-radius:1.5mm;text-transform:uppercase}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-top:4mm}
+.trio div{height:42mm;position:relative}
+.trio div span{position:absolute;left:2mm;bottom:2mm;font-size:6.4pt;font-weight:800;letter-spacing:.12em;background:rgba(10,20,150,.85);color:#fff;padding:.8mm 2mm;border-radius:1mm;text-transform:uppercase}
+/* programme header */
+.proghead{position:relative;height:108mm;color:#fff}
+.proghead .ph{position:absolute;inset:0;border-radius:0}
+.proghead:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,150,.35) 0%,rgba(10,20,150,0) 35%,rgba(10,20,150,.85) 88%,var(--navy) 100%)}
+.proghead .t{position:absolute;left:16mm;right:16mm;bottom:8mm;z-index:2}
+.proghead .num{font-size:46pt;font-weight:900;color:var(--lime);line-height:.9}
+.proghead h1{font-size:25pt;text-transform:uppercase;margin:1mm 0 2.5mm}
+.proghead .loc{font-size:8pt;font-weight:800;letter-spacing:.2em;color:var(--lime);text-transform:uppercase}
+/* références */
+.refs{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.ref{background:var(--cream);border-radius:3mm;overflow:hidden;display:grid;grid-template-rows:52mm auto}
+.ref .ph{border-radius:0;position:relative}
+.ref .ph i{position:absolute;top:2mm;left:2mm;font-style:normal;font-size:6.4pt;font-weight:900;letter-spacing:.14em;text-transform:uppercase;background:var(--lime);color:var(--navy);padding:.8mm 2.2mm;border-radius:1mm}
+.ref .tx{padding:3mm 3.6mm 3.4mm}
+.ref h3{font-size:10pt;margin:0}
+.ref .pl{font-size:7.2pt;font-weight:800;letter-spacing:.1em;color:var(--green);text-transform:uppercase;margin:.8mm 0 1.2mm}
+.ref p{font-size:8pt;line-height:1.45;color:var(--muted)}
+.social .ref{grid-template-rows:88mm auto}
+.refs.first .ref{grid-template-rows:42mm auto}
+.new{display:inline-block;margin-left:1.5mm;font-size:6pt;font-weight:900;letter-spacing:.1em;color:#fff;background:var(--green);padding:.4mm 1.6mm;border-radius:1mm;vertical-align:middle}
+/* timeline */
+.tl{position:relative;padding-left:9mm}
+.tl:before{content:"";position:absolute;left:2.6mm;top:1mm;bottom:1mm;width:.6mm;background:var(--lime)}
+.tl .it{position:relative;margin-bottom:4.2mm}
+.tl .it:before{content:"";position:absolute;left:-8.2mm;top:.8mm;width:3.6mm;height:3.6mm;border-radius:50%;background:var(--navy);border:.9mm solid var(--lime)}
+.tl .d{font-size:7.2pt;font-weight:900;letter-spacing:.18em;color:var(--lime);text-transform:uppercase}
+.tl b{display:block;font-size:10pt;font-weight:800;color:#fff;margin:.6mm 0 .4mm}
+.tl span{font-size:8.4pt;color:#C9D3F5}
+.chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm;margin:6mm 0}
+.chiffres div{background:var(--navy);color:#fff;border-radius:3mm;padding:5mm 3mm;text-align:center}
+.chiffres b{display:block;font-size:22pt;font-weight:900;color:var(--lime)}
+.chiffres span{font-size:6.6pt;letter-spacing:.14em;font-weight:800;text-transform:uppercase}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:6mm}
+.contact-row div{border-top:1px solid rgba(255,255,255,.25);padding-top:3mm}
+.contact-row span{display:block;font-size:6.8pt;letter-spacing:.18em;color:var(--lime);font-weight:800;text-transform:uppercase}
+.contact-row b{display:block;font-size:13pt;font-weight:900;margin-top:1mm}
+.contact-row small{font-size:8.4pt;color:#C9D3F5}
+</style>
+</head>
+<body>
+
+<!-- 1 COUVERTURE -->
+<section class="page blue stripes">
+  <div class="ph" style="position:absolute;left:0;right:0;top:0;height:190mm;border-radius:0;background-image:url(img/pdf/p-001-000.jpg)"></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:190mm;background:linear-gradient(180deg,rgba(10,20,150,.7) 0%,rgba(10,20,150,.1) 30%,rgba(10,20,150,.2) 60%,#0A1496 100%)"></div>
+  <div style="position:absolute;left:16mm;top:14mm;z-index:3"><div class="logo-card"><img src="../logo/logo-gei-lisible.png" style="height:32mm"></div></div>
+  <div style="position:absolute;right:16mm;top:20mm;text-align:right;z-index:3"><div class="k" style="margin:0">Catalogue</div><div style="font-size:20pt;font-weight:900">2026 — 2027</div></div>
+  <div style="position:absolute;left:16mm;right:16mm;top:168mm;z-index:3">
+    <div class="k">Villas, cités résidentielles &amp; réalisations</div>
+    <h1 style="font-size:46pt;text-transform:uppercase;line-height:.98">L'art de bâtir<br><em>votre avenir.</em></h1>
+    <p style="font-size:11pt;margin-top:6mm;max-width:150mm">Promoteur et constructeur en Côte d'Ivoire depuis 2014 : quatre programmes de villas, et plus de vingt chantiers livrés, de la villa basse à l'immeuble.</p>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:24mm;background:var(--green);display:flex;align-items:center;justify-content:space-between;padding:0 16mm;z-index:3">
+    <div style="font-size:8.5pt;font-weight:900;letter-spacing:.2em">ADIAKÉ · DJOROBITÉ · BINGERVILLE · ABENGOUROU</div>
+    <div style="font-size:9pt;font-weight:800">Votre confiance, <span style="color:var(--lime)">notre engagement</span></div>
+  </div>
+</section>
+
+<!-- 2 SOMMAIRE -->
+<section class="page pad">
+  <div class="bar"></div><img class="logo-top" src="../logo/logo-gei-lisible.png">
+  <div style="display:grid;grid-template-columns:62mm 1fr;gap:9mm;margin-top:6mm">
+    <div class="ph" style="height:230mm;background-image:url(img/pdf/p-002-003.jpg)"></div>
+    <div>
+      <div class="k">Sommaire</div>
+      <h2>Bienvenue<br><em>chez vous.</em></h2>
+      <div style="margin-top:6mm">
+        <div class="som"></div>
+      </div>
+      <script>
+        const S=[["03","Le mot du Directeur général",""],["04","Qui sommes-nous","Nos chiffres et nos forces"],["05","Notre histoire","De 2014 à aujourd'hui"],["06","Nos programmes","Adiaké · Djorobité · Bingerville · Abengourou"],["11","Nos réalisations","Korhogo · Adiaké · Djorobité"],["13","Nos chantiers de référence","Immeubles, villas, commerces, finitions"],["16","Engagement social & autres réalisations",""],["17","Nos services",""],["18","Notre méthode & acquérir votre villa",""],["19","Parlons de votre projet",""]];
+        document.currentScript.previousElementSibling.querySelector('.som').innerHTML=S.map(([n,t,s])=>`<div style="display:grid;grid-template-columns:12mm 1fr;border-bottom:1px solid var(--line);padding:3mm 0"><b style="font-size:11pt;color:var(--green);font-weight:900">${n}</b><div><b style="font-size:10pt;color:var(--navy);font-weight:800;text-transform:uppercase;letter-spacing:.04em">${t}</b>${s?`<div style="font-size:8pt;color:var(--muted);margin-top:.6mm">${s}</div>`:''}</div></div>`).join('');
+      </script>
+      <p style="margin-top:8mm;font-size:12pt;font-weight:800;color:var(--navy);line-height:1.4">« Nous ne construisons pas que des maisons, <span style="color:var(--green)">nous tenons parole.</span> »</p>
+      <p style="font-size:7.6pt;letter-spacing:.16em;color:var(--muted);font-weight:700;margin-top:2mm">ANGAMAN LAURENT FABRICE · DIRECTEUR GÉNÉRAL</p>
+    </div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Global Empire Immobilier Sarl</span><span>02</span></div>
+</section>
+
+<!-- 3 MOT DU DG -->
+<section class="page">
+  <div class="blue stripes" style="position:absolute;left:0;right:0;top:0;height:96mm"></div>
+  <div class="ph" style="position:absolute;left:16mm;top:18mm;width:62mm;height:84mm;background-image:url(img/pdf/p-003-004.jpg);background-position:center 20%;box-shadow:0 3mm 10mm rgba(0,0,0,.3);border:1.5mm solid #fff"></div>
+  <div style="position:absolute;left:88mm;right:16mm;top:24mm;color:#fff">
+    <div class="k" style="color:var(--lime)">Le mot du Directeur général</div>
+    <h2 style="color:#fff;font-size:22pt">Nous ne construisons pas que des maisons, <em>nous tenons parole.</em></h2>
+  </div>
+  <div style="position:absolute;left:16mm;right:16mm;top:112mm;columns:2;column-gap:9mm">
+    <p style="margin-bottom:3mm"><b>Chère cliente, cher client,</b></p>
+    <p style="margin-bottom:3mm">Depuis 2014, d'abord avec Ivoirbatgroup puis sous le nom de Global Empire Immobilier, nous construisons avec une seule conviction : une maison n'est pas un simple bâtiment, c'est l'avenir d'une famille. C'est pourquoi chaque projet suit un cahier des charges fondé sur la rigueur, la qualité du travail et la sincérité.</p>
+    <p style="margin-bottom:3mm">Chez GEI, rien n'est laissé au hasard. Nous calculons les charges, nous dimensionnons chaque poteau, nous soignons les fondations comme les finitions. Nos plans sont conçus sur mesure, pour que chaque pièce profite de la lumière du jour et d'une bonne aération.</p>
+    <p style="margin-bottom:3mm">Pour respecter nos délais de livraison, nous préfinançons nos chantiers. C'est ainsi qu'à Korhogo, nous avons remis une villa de vingt-cinq pièces en six mois, et qu'à Adiaké, nos premiers propriétaires ont reçu leurs clés en octobre 2026.</p>
+    <p style="margin-bottom:3mm">Ce catalogue vous présente nos programmes, nos services et nos réalisations, d'Abidjan à Yamoussoukro, de Gagnoa à Ouragahio. Je vous invite à venir les visiter : nos équipes vous accueilleront avec plaisir, et nous serons fiers de bâtir, avec vous, la maison qui vous ressemble.</p>
+    <p style="font-family:'Great Vibes',cursive;font-size:26pt;color:var(--navy);margin-top:4mm">Angaman Laurent Fabrice</p>
+    <p style="font-size:7.6pt;letter-spacing:.16em;color:var(--muted);font-weight:700">DIRECTEUR GÉNÉRAL · GEI SARL</p>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Le mot du Directeur général</span><span>03</span></div>
+</section>
+
+<!-- 4 QUI SOMMES-NOUS -->
+<section class="page pad">
+  <div class="bar"></div><img class="logo-top" src="../logo/logo-gei-lisible.png">
+  <div class="ph" style="height:88mm;margin-top:6mm;background-image:url(img/pdf/p-004-007.jpg);background-position:center 30%"></div>
+  <div class="grid2" style="margin-top:7mm;gap:8mm">
+    <div><div class="k">Qui sommes-nous · Une entreprise ivoirienne</div><h2>Rigueur, qualité <em>&amp; sincérité.</em></h2></div>
+    <div><p style="margin-bottom:3mm">À l'origine Ivoirbatgroup, entreprise de génie civil fondée en 2014, la société devient une SARL le 7 janvier 2023 et prend le nom de Global Empire Immobilier.</p>
+      <p>Dirigée par M. Angaman Laurent Fabrice, GEI intervient sur tout projet immobilier : étude technique, conception de plans 2D et 3D, construction, expertise, conseil et préfinancement, à Abidjan comme à l'intérieur du pays.</p></div>
+  </div>
+  <div class="chiffres"><div><b>2014</b><span>Année de création</span></div><div><b>300+</b><span>Collaborateurs</span></div><div><b>4</b><span>Programmes en cours</span></div><div><b>20+</b><span>Chantiers livrés</span></div></div>
+  <div class="grid3">
+    <div class="card"><h3>Surface financière</h3><p style="font-size:8.6pt">Nous préfinançons nos chantiers pour tenir les délais de livraison.</p></div>
+    <div class="card"><h3>Technicité</h3><p style="font-size:8.6pt">Études techniques, plans 2D et 3D, modélisation des bâtiments par notre bureau d'études.</p></div>
+    <div class="card"><h3>Expertise</h3><p style="font-size:8.6pt">Conseils techniques, vérification des ouvrages et des matériaux.</p></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Qui sommes-nous</span><span>04</span></div>
+</section>
+
+<!-- 5 HISTOIRE -->
+<section class="page blue stripes pad">
+  <div class="ph" style="position:absolute;right:0;top:0;width:78mm;height:297mm;border-radius:0;background-image:url(img/pdf/p-005-008.jpg)"></div>
+  <div style="position:absolute;right:0;top:0;width:78mm;height:297mm;background:linear-gradient(90deg,#0A1496 0%,rgba(10,20,150,.25) 40%,rgba(10,20,150,0) 100%)"></div>
+  <div style="position:relative;z-index:2;width:110mm">
+    <div class="k" style="margin-top:4mm">Notre histoire</div>
+    <h2>De 2014 <em>à aujourd'hui.</em></h2>
+    <div class="tl" style="margin-top:6mm">
+      <div class="it"><div class="d">2014</div><b>Naissance d'Ivoirbatgroup</b><span>L'aventure commence avec une entreprise de génie civil.</span></div>
+      <div class="it"><div class="d">7 janvier 2023</div><b>Global Empire Immobilier SARL</b><span>La société devient une SARL et prend son nom actuel.</span></div>
+      <div class="it"><div class="d">2 avril 2023</div><b>Appartements Lucy &amp; Agnibilékrou</b><span>Remise des clés des appartements Lucy, déploiement à Agnibilékrou.</span></div>
+      <div class="it"><div class="d">2024 — 2025</div><b>Cités des Opulences 1 &amp; 2 · Djorobité</b><span>Premiers programmes de villas duplex de standing, livrés.</span></div>
+      <div class="it"><div class="d">2023 — 2026</div><b>Chantiers partout en Côte d'Ivoire</b><span>Immeubles à Yamoussoukro, Angré et 8e Tranche, magasins à Abidjan Mall, villas à Bingerville, Gagnoa, Ouragahio…</span></div>
+      <div class="it"><div class="d">Décembre 2025</div><b>Première pierre à Adiaké</b><span>Lancement de la Cité Les Rives de l'Opulence.</span></div>
+      <div class="it"><div class="d">2026</div><b>Djorobité · Bingerville · Abengourou</b><span>Cité des Opulences 3, Cité des Opulences 1 à Bingerville, villas économiques d'Abengourou.</span></div>
+      <div class="it"><div class="d">4 septembre 2026</div><b>Korhogo : 25 pièces en 6 mois</b><span>Remise officielle des clés d'une villa duplex de 25 pièces.</span></div>
+      <div class="it"><div class="d">10 octobre 2026</div><b>Premières clés à Adiaké</b><span>Les premiers propriétaires des Rives de l'Opulence reçoivent leurs clés.</span></div>
+    </div>
+  </div>
+  <div class="foot" style="right:90mm"><span>Notre histoire</span><span>05</span></div>
+</section>
+
+<!-- 6 NOS PROGRAMMES -->
+<section class="page pad">
+  <div class="bar"></div><img class="logo-top" src="../logo/logo-gei-lisible.png">
+  <div class="k" style="margin-top:6mm">Nos programmes</div>
+  <h2>Quatre adresses, <em>une même exigence.</em></h2>
+  <p class="lead">Des villas pensées pour votre famille, avec ACD et permis de construire.</p>
+  <div style="display:grid;gap:4.5mm">
+    <script>
+      const P=[["01","Adiaké","Cité Les Rives de l'Opulence","Villas basses · 4 pièces · 300 m²","40 M","p-007-010.jpg"],["02","Djorobité","Cité des Opulences 3","Villas duplex · 5 pièces · 150 m²","75 M","p-009-014.jpg"],["03","Bingerville","Cité des Opulences 1","Villas duplex · 6 pièces · 200 m²","75 M","p-011-018.jpg"],["04","Abengourou","Villas économiques","Villas · 3 ou 4 pièces","10 M","p-013-024.jpg"]];
+      document.write(P.map(([n,v,c,d,p,img])=>`<div style="display:grid;grid-template-columns:44mm 1fr 40mm;background:var(--cream);border-radius:3mm;overflow:hidden;height:46mm"><div class="ph" style="border-radius:0;background-image:url(img/pdf/${img})"></div><div style="padding:5mm 6mm"><div style="font-size:24pt;font-weight:900;color:var(--green);line-height:.9">${n}</div><div class="k" style="margin:2mm 0 1mm">📍 ${v}</div><h3 style="font-size:13pt;text-transform:uppercase">${c}</h3><p style="font-size:8.6pt;color:var(--muted)">${d}</p></div><div style="background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center"><span style="font-size:6.6pt;letter-spacing:.16em;font-weight:800;color:var(--lime)">À PARTIR DE</span><b style="font-size:24pt;font-weight:900">${p}</b><span style="font-size:8pt;font-weight:800">FCFA</span></div></div>`).join(''));
+    </script>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Nos programmes</span><span>06</span></div>
+</section>
+
+<!-- 7 ADIAKÉ -->
+<section class="page">
+  <div class="proghead"><div class="ph" style="background-image:url(img/pdf/p-007-010.jpg)"></div>
+    <div style="position:absolute;top:10mm;right:14mm;z-index:2"><div class="logo-card" style="padding:2mm"><img src="../logo/logo-gei-lisible.png" style="height:14mm"></div></div>
+    <div class="t"><div class="num">01</div><div class="loc">Adiaké · Sud-Comoé</div><h1>Cité Les Rives de <em>l'Opulence</em></h1><span class="status">Clés remises · Disponible</span></div></div>
+  <div style="padding:7mm 16mm 0">
+    <h3 style="font-size:15pt;text-transform:uppercase">Le calme, <span style="color:var(--green)">à deux heures d'Abidjan.</span></h3>
+    <p style="margin-top:2mm">Des villas basses de quatre pièces sur 300 m², aux finitions modernes : faux plafonds lumineux et carrelage grand format. Les travaux ont démarré en avril 2026 ; le 10 octobre 2026, nos premiers clients ont reçu leurs clés. Chaque nouvelle villa est construite dès la souscription de son propriétaire.</p>
+    <div class="specs"><div><b>Villa basse</b><span>Type</span></div><div><b>4 pièces</b><span>Pièces</span></div><div><b>300 m²</b><span>Superficie</span></div><div><b>ACD &amp; permis</b><span>Documents</span></div><div><b>Clés remises</b><span>Statut</span></div></div>
+    <div class="grid2" style="gap:6mm">
+      <ul class="ck"><li>Finitions modernes, faux plafonds lumineux</li><li>Carrelage grand format, salles d'eau équipées</li><li>ACD et permis de construire</li><li>À moins de 2 h d'Abidjan</li></ul>
+      <div class="formules" style="margin-top:0"><div class="k">Nos formules</div><div class="row">Achat direct<b>40 M<small>FCFA</small></b></div><div class="row">Location-vente (5 ans)<b>45 M<small>FCFA</small></b></div><div class="row">Apport initial<b>15 M<small>FCFA</small></b></div><div class="note">Frais de dossier : 300 000 FCFA. Construction lancée dès la souscription.</div></div>
+    </div>
+    <div class="trio"><div class="ph" style="background-image:url(img/pdf/p-008-011.jpg)"><span>Le séjour</span></div><div class="ph" style="background-image:url(img/pdf/p-008-012.jpg)"><span>Une chambre</span></div><div class="ph" style="background-image:url(img/pdf/p-008-013.jpg)"><span>La salle d'eau</span></div></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Programme 01 · Adiaké</span><span>07</span></div>
+</section>
+
+<!-- 8 DJOROBITÉ -->
+<section class="page">
+  <div class="proghead"><div class="ph" style="background-image:url(img/pdf/p-010-015.jpg)"></div>
+    <div style="position:absolute;top:10mm;right:14mm;z-index:2"><div class="logo-card" style="padding:2mm"><img src="../logo/logo-gei-lisible.png" style="height:14mm"></div></div>
+    <div class="t"><div class="num">02</div><div class="loc">Djorobité · Cocody</div><h1>Cité des <em>Opulences 3</em></h1><span class="status">En construction</span></div></div>
+  <div style="padding:7mm 16mm 0">
+    <h3 style="font-size:15pt;text-transform:uppercase">Le duplex, <span style="color:var(--green)">conçu sur mesure.</span></h3>
+    <p style="margin-top:2mm">Chaque année, GEI acquiert un terrain à Djorobité pour y bâtir quatre villas duplex de cinq pièces, avec parking et garage. Salon aéré, cuisine élégante, chambres avec salle de bain et lumière du jour dans chaque pièce. Rien n'est laissé au hasard : descente de charges calculée, ferraillage en HA12, poteaux dimensionnés, fosse septique sur longrines.</p>
+    <div class="specs"><div><b>Duplex</b><span>Type</span></div><div><b>5 pièces</b><span>Pièces</span></div><div><b>150 m²</b><span>Superficie</span></div><div><b>ACD &amp; permis</b><span>Documents</span></div><div><b>En chantier</b><span>Statut</span></div></div>
+    <div class="grid2" style="gap:6mm">
+      <ul class="ck"><li>Parking et garage</li><li>Chambres avec salle de bain</li><li>Gros œuvre en 4 mois</li><li>Finition en 5 mois</li></ul>
+      <div class="formules" style="margin-top:0"><div class="k">Nos formules</div><div class="row">Au gros œuvre<b>75 M<small>FCFA</small></b></div><div class="row">Clé en main · tout fini<b>95 M<small>FCFA</small></b></div><div class="note">Vous choisissez le niveau d'avancement selon votre budget.</div></div>
+    </div>
+    <div class="trio"><div class="ph" style="background-image:url(img/pdf/p-009-014.jpg)"><span>Les villas</span></div><div class="ph" style="background-image:url(img/pdf/p-010-016.jpg)"><span>Escalier &amp; marbre</span></div><div class="ph" style="background-image:url(img/pdf/p-010-017.jpg)"><span>Ferraillage HA12</span></div></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Programme 02 · Djorobité</span><span>08</span></div>
+</section>
+
+<!-- 9 BINGERVILLE -->
+<section class="page">
+  <div class="proghead"><div class="ph" style="background-image:url(img/pdf/p-011-018.jpg)"></div>
+    <div style="position:absolute;top:10mm;right:14mm;z-index:2"><div class="logo-card" style="padding:2mm"><img src="../logo/logo-gei-lisible.png" style="height:14mm"></div></div>
+    <div class="t"><div class="num">03</div><div class="loc">Bingerville</div><h1>Cité des <em>Opulences 1</em></h1><span class="status">En finitions</span></div></div>
+  <div style="padding:7mm 16mm 0">
+    <h3 style="font-size:15pt;text-transform:uppercase">Lumière et espace, <span style="color:var(--green)">aux portes d'Abidjan.</span></h3>
+    <p style="margin-top:2mm">Des villas duplex de six pièces sur 200 m², avec grandes baies vitrées, balcons et toit-terrasse à la vue dégagée. À l'intérieur, des finitions soignées, du carrelage aux faux plafonds, jusqu'aux salles d'eau et à la cuisine avec plan en granit.</p>
+    <div class="specs"><div><b>Duplex</b><span>Type</span></div><div><b>6 pièces</b><span>Pièces</span></div><div><b>200 m²</b><span>Superficie</span></div><div><b>ACD &amp; permis</b><span>Documents</span></div><div><b>Finitions</b><span>Statut</span></div></div>
+    <div class="grid2" style="gap:6mm">
+      <ul class="ck"><li>Grandes baies vitrées et balcons</li><li>Toit-terrasse</li><li>Faux plafonds, cuisine avec plan en granit</li><li>ACD et permis de construire</li></ul>
+      <div class="formules" style="margin-top:0"><div class="k">Nos formules</div><div class="row">Au gros œuvre<b>75 M<small>FCFA</small></b></div><div class="row">Clé en main · tout fini<b>95 M<small>FCFA</small></b></div><div class="note">Un cadre de vie moderne, aux portes d'Abidjan.</div></div>
+    </div>
+    <div class="trio"><div class="ph" style="background-image:url(img/pdf/p-012-021.jpg)"><span>La cuisine</span></div><div class="ph" style="background-image:url(img/pdf/p-012-022.jpg)"><span>L'escalier</span></div><div class="ph" style="background-image:url(img/pdf/p-012-023.jpg)"><span>La salle d'eau</span></div></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Programme 03 · Bingerville</span><span>09</span></div>
+</section>
+
+<!-- 10 ABENGOUROU -->
+<section class="page">
+  <div class="proghead"><div class="ph" style="background-image:url(img/pdf/p-014-027.jpg)"></div>
+    <div style="position:absolute;top:10mm;right:14mm;z-index:2"><div class="logo-card" style="padding:2mm"><img src="../logo/logo-gei-lisible.png" style="height:14mm"></div></div>
+    <div class="t"><div class="num">04</div><div class="loc">Abengourou · Indénié-Djuablin</div><h1>Villas <em>économiques</em></h1><span class="status">Nouveau · Réservations ouvertes</span></div></div>
+  <div style="padding:7mm 16mm 0">
+    <h3 style="font-size:15pt;text-transform:uppercase">Un toit pour chacun, <span style="color:var(--green)">à moindre coût.</span></h3>
+    <p style="margin-top:2mm">À Abengourou, Global Empire Immobilier a posé officiellement la première pierre de son programme de villas économiques, lors d'une journée de fête qui a aussi mis à l'honneur l'excellence scolaire. Notre mission : permettre à chaque famille d'avoir un toit, en allant à la rencontre de toutes les régions de la Côte d'Ivoire.</p>
+    <div class="specs"><div><b>Villa</b><span>Type</span></div><div><b>3 ou 4 p.</b><span>Pièces</span></div><div><b>200 m²</b><span>Superficie (3 p.)</span></div><div><b>ACD &amp; permis</b><span>Documents</span></div><div><b>Nouveau</b><span>Statut</span></div></div>
+    <div class="grid2" style="gap:6mm">
+      <ul class="ck"><li>Villas de 3 pièces sur 200 m²</li><li>Villas basses de 4 pièces</li><li>Prix accessibles, première pierre posée</li><li>Construit par nos équipes, accompagnement de A à Z</li></ul>
+      <div class="formules" style="margin-top:0"><div class="k">Nos formules</div><div class="row">Villa 3 pièces<b>10 M<small>FCFA</small></b></div><div class="row">Villa basse 4 pièces<b>12 M<small>FCFA</small></b></div><div class="note">Réservez dès maintenant votre villa à Abengourou.</div></div>
+    </div>
+    <div class="trio"><div class="ph" style="background-image:url(img/pdf/p-013-024.jpg);background-position:center 30%"><span>La première pierre</span></div><div class="ph" style="background-image:url(img/pdf/p-013-025.jpg)"><span>La cérémonie</span></div><div class="ph" style="background-image:url(img/pdf/p-014-028.jpg)"><span>Nos équipes</span></div></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Programme 04 · Abengourou</span><span>10</span></div>
+</section>
+
+<!-- 11 KORHOGO -->
+<section class="page">
+  <div class="proghead" style="height:128mm"><div class="ph" style="background-image:url(img/site/slide-korhogo.jpg)"></div>
+    <div style="position:absolute;top:10mm;right:14mm;z-index:2"><div class="logo-card" style="padding:2mm"><img src="../logo/logo-gei-lisible.png" style="height:14mm"></div></div>
+    <div class="t"><div class="loc">Nos réalisations · Korhogo · Livrée le 4 septembre 2026</div><h1 style="font-size:32pt">25 pièces <em>en 6 mois.</em></h1></div></div>
+  <div style="padding:7mm 16mm 0">
+    <div class="grid2" style="gap:8mm">
+      <div><h3 style="font-size:15pt;text-transform:uppercase">La parole donnée, <span style="color:var(--green)">tenue.</span></h3>
+        <p style="margin-top:2mm">À Korhogo, GEI a réalisé une villa duplex de vingt-cinq pièces et une cour entière comprenant trois studios, trois magasins et une cuisine africaine, du terrassement jusqu'aux finitions.</p>
+        <p style="margin-top:2mm">Du premier coup de pioche le 18 mars à la remise officielle des clés le 4 septembre 2026 : six mois. Un chantier qui illustre notre force : le préfinancement, l'organisation et le respect des délais.</p></div>
+      <div class="chiffres" style="grid-template-columns:1fr 1fr;margin:0"><div><b>25</b><span>Pièces</span></div><div><b>6</b><span>Mois de chantier</span></div><div><b>3</b><span>Studios</span></div><div><b>3</b><span>Magasins</span></div></div>
+    </div>
+    <div class="trio"><div class="ph" style="height:52mm;background-image:url(img/site/korhogo-villa.jpg)"><span>La villa</span></div><div class="ph" style="height:52mm;background-image:url(img/site/korhogo-salon.jpg)"><span>Le salon</span></div><div class="ph" style="height:52mm;background-image:url(img/site/korhogo-remise.jpg);background-position:center 30%"><span>La remise des clés</span></div></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Nos réalisations</span><span>11</span></div>
+</section>
+
+<!-- 12 ADIAKÉ CLÉS + DJOROBITÉ 1&2 -->
+<section class="page pad">
+  <div class="bar"></div><img class="logo-top" src="../logo/logo-gei-lisible.png">
+  <div class="k" style="margin-top:6mm">Nos réalisations · Adiaké · 10 octobre 2026</div>
+  <h2>Les premières <em>clés.</em></h2>
+  <div class="grid2" style="gap:6mm">
+    <div class="ph" style="height:78mm;background-image:url(img/site/remise-cles.jpg);background-position:center 35%"></div>
+    <div><h3>Six mois après le premier coup de pioche</h3><p>Lancés en avril 2026, les travaux de la Cité Les Rives de l'Opulence ont abouti le 10 octobre 2026 à la remise des clés aux premiers propriétaires. Chaque remise de clés est pour nous la plus belle des récompenses.</p>
+      <div class="grid2" style="gap:3mm;margin-top:4mm"><div class="ph" style="height:34mm;background-image:url(img/pdf/p-016-033.jpg)"></div><div class="ph" style="height:34mm;background-image:url(img/pdf/p-016-034.jpg)"></div></div></div>
+  </div>
+  <div class="grid2" style="gap:6mm;margin-top:9mm">
+    <div class="card" style="display:grid;grid-template-columns:30mm 1fr;gap:4mm;align-items:center"><div class="ph" style="height:40mm;background-image:url(img/site/djorobite-1.jpg)"></div><div><div class="k" style="margin-bottom:1mm">Djorobité · 2024 — 2025</div><h3>Cités des Opulences 1 et 2</h3><p style="font-size:8.6pt">Nos premiers programmes de villas duplex de standing, livrés à leurs propriétaires.</p></div></div>
+    <div class="card" style="display:grid;grid-template-columns:30mm 1fr;gap:4mm;align-items:center"><div class="ph" style="height:40mm;background-image:url(img/pdf/p-016-032.jpg)"></div><div><div class="k" style="margin-bottom:1mm">Abidjan · 2 avril 2023</div><h3>Appartements Lucy</h3><p style="font-size:8.6pt">Cérémonie officielle de remise des clés d'un nouveau bâtiment de logements.</p></div></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Nos réalisations</span><span>12</span></div>
+</section>
+
+<!-- 13-16 CHANTIERS DE RÉFÉRENCE (générés) -->
+<div id="refs"></div>
+
+<!-- 17 SOCIAL + AUTRES -->
+<section class="page pad">
+  <div class="bar"></div><img class="logo-top" src="../logo/logo-gei-lisible.png">
+  <div class="k" style="margin-top:6mm">Engagement social</div>
+  <h2>Bâtir aussi <em>pour les autres.</em></h2>
+  <div class="grid3 social" style="margin-bottom:9mm">
+    <div class="ref"><div class="ph" style="background-image:url(img/site/social-villa-1.jpg)"><i>Action sociale</i></div><div class="tx"><h3>Villa basse de quatre pièces</h3><p>Construite dans le cadre de nos actions sociales.</p></div></div>
+    <div class="ref"><div class="ph" style="background-image:url(img/site/social-eglise-1.jpg)"><i>Action sociale</i></div><div class="tx"><h3>Finition d'une église</h3><p>Sol, autel et façade d'un lieu de culte.</p></div></div>
+    <div class="ref"><div class="ph" style="background-image:url(img/site/social-dons-1.jpg)"><i>Action sociale</i></div><div class="tx"><h3>Distribution de dons</h3><p>Nos équipes à la rencontre des populations.</p></div></div>
+  </div>
+  <div class="k">Autres réalisations</div>
+  <h2 style="font-size:20pt">Partout en <em>Côte d'Ivoire.</em></h2>
+  <table style="width:100%;border-collapse:collapse;font-size:9pt">
+    <script>
+      const O=[["Bingerville","Villa triplex « Opulence »","Huit pièces, garage privé, piscine, double cuisine européenne et africaine, salle de jeux et salle de sport.","En cours"],["Bingerville","Immeuble de 4 appartements","Un immeuble de quatre appartements réalisé par nos équipes.","Réalisé"],["Abidjan · Cocody","Villa duplex très haut standing","Une villa duplex de très haut standing à Cocody.","Réalisé"],["Gagnoa","Villa basse cubique","Une villa basse au design cubique contemporain.","Réalisé"]];
+      document.write(O.map(([l,t,d,s])=>`<tr style="border-bottom:1px solid var(--line)"><td style="padding:3mm 2mm;width:34mm;font-size:7.4pt;font-weight:800;letter-spacing:.12em;color:var(--green);text-transform:uppercase">${l}</td><td style="padding:3mm 2mm"><b style="color:var(--navy);font-size:10pt">${t}</b><span class="new">NOUVEAU</span><div style="font-size:8.2pt;color:var(--muted);margin-top:.6mm">${d}</div></td><td style="padding:3mm 2mm;text-align:right"><span class="status" style="font-size:6.4pt">${s}</span></td></tr>`).join(''));
+    </script>
+  </table>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Engagement social &amp; autres réalisations</span><span>16</span></div>
+</section>
+
+<!-- 18 SERVICES -->
+<section class="page pad">
+  <div class="bar"></div><img class="logo-top" src="../logo/logo-gei-lisible.png">
+  <div class="k" style="margin-top:6mm">Nos services</div>
+  <h2>Un seul interlocuteur, <em>de l'idée aux clés.</em></h2>
+  <p class="lead">Construction, génie civil, expertise et solutions de financement : GEI vous accompagne à chaque étape, pour des clients publics et privés, partout en Côte d'Ivoire.</p>
+  <div style="display:grid;grid-template-columns:1fr 58mm;gap:7mm">
+    <div style="display:grid;gap:4mm">
+      <div class="card"><h3>01 · Construction &amp; réhabilitation</h3><p style="font-size:8.8pt">De l'étude technique (métré, plans, devis quantitatif estimatif, cahier des charges) à la construction neuve : résidentiel, bureaux, commerces. Nous rénovons et réhabilitons aussi les bâtiments existants.</p></div>
+      <div class="card"><h3>02 · Génie civil &amp; expertise</h3><p style="font-size:8.8pt">Concepteur-constructeur, GEI conjugue savoir-faire et modélisation 3D. Nous vérifions pour les particuliers les documents techniques, les ouvrages, les matériaux, les fondations et les dalles.</p></div>
+      <div class="card"><h3>Notre bureau d'études</h3><p style="font-size:8.8pt">Plans de masse et plans d'exécution de cités résidentielles : implantation des bâtiments, appartements, escaliers et parkings (planche ci-contre).</p></div>
+      <div class="card"><h3>03 · Préfinancement &amp; bail</h3><p style="font-size:8.8pt">Préfinancement jusqu'à 60 % d'un projet, à un taux de 0 à 10 %. Crédit-bail : vous avez un terrain ? Nous finançons à 100 % la construction d'un bâtiment à usage commercial.</p><p style="font-size:7.4pt;color:var(--muted);margin-top:1.5mm">Préfinancement réservé aux bâtiments à but commercial ; pour une maison personnelle, possible avec d'autres biens en garantie. Conditions sur demande.</p></div>
+    </div>
+    <div style="display:grid;gap:4mm;grid-template-rows:70mm 60mm 60mm"><div class="ph" style="background-image:url(img/site/etude-plans-1.jpg);background-color:#fff;background-size:contain;background-repeat:no-repeat;border:1px solid var(--line)"></div><div class="ph" style="background-image:url(img/site/immeuble-yamoussoukro-3.jpg)"></div><div class="ph" style="background-image:url(img/pdf/p-017-035.jpg)"></div></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Nos services</span><span>17</span></div>
+</section>
+
+<!-- 19 MÉTHODE -->
+<section class="page pad">
+  <div class="bar"></div><img class="logo-top" src="../logo/logo-gei-lisible.png">
+  <div class="k" style="margin-top:6mm">Notre méthode</div>
+  <h2>En cinq étapes, <em>en toute sérénité.</em></h2>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3mm;margin:6mm 0 9mm">
+    <script>
+      const M=[["Écoute","Nous étudions votre besoin, votre terrain et votre budget."],["Conception","Plans 2D et 3D, devis et cahier des charges."],["Construction","Nos équipes bâtissent, de la fondation à la finition."],["Contrôle","Chaque étape est vérifiée sur place avant la suivante."],["Livraison","Votre bien vous est remis dans les délais, clés en main."]];
+      document.write(M.map(([t,d],i)=>`<div style="background:var(--cream);border-radius:3mm;padding:4mm 3mm;text-align:center"><div style="width:11mm;height:11mm;border-radius:50%;background:var(--navy);color:var(--lime);font-weight:900;font-size:13pt;display:grid;place-items:center;margin:0 auto 2mm">${i+1}</div><b style="font-size:9pt;color:var(--navy);text-transform:uppercase">${t}</b><p style="font-size:7.8pt;color:var(--muted);line-height:1.4;margin-top:1mm">${d}</p></div>`).join(''));
+    </script>
+  </div>
+  <div style="display:grid;grid-template-columns:72mm 1fr;gap:7mm">
+    <div class="ph" style="height:96mm;background-image:url(img/pdf/p-018-036.jpg)"></div>
+    <div><div class="k">Acquérir votre villa</div><h3 style="font-size:15pt;text-transform:uppercase">Simple, clair, <span style="color:var(--green)">sécurisé.</span></h3>
+      <ul class="ck" style="margin-top:3mm"><li><b>Visite gratuite</b> : sur place, sans engagement.</li><li><b>Choix de la formule</b> : achat direct, location-vente, gros œuvre ou clé en main, selon le programme.</li><li><b>Réservation</b> : signature et dossier ; chaque programme dispose de son ACD et de son permis de construire.</li><li><b>Construction et remise des clés</b> : votre maison est bâtie puis livrée dans les délais.</li></ul>
+      <div class="formules"><div class="k">Vous vivez à l'étranger ?</div><p style="font-size:8.8pt;color:#E3E8F7">Échangez avec un conseiller sur WhatsApp, recevez les photos et vidéos du programme qui vous intéresse, suivez votre chantier à distance et organisez votre visite lors de votre prochain séjour.</p></div></div>
+  </div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Notre méthode</span><span>18</span></div>
+</section>
+
+<!-- 20 CONTACT -->
+<section class="page blue stripes">
+  <div class="ph" style="position:absolute;left:0;right:0;top:0;height:120mm;border-radius:0;background-image:url(img/pdf/p-019-037.jpg)"></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:120mm;background:linear-gradient(180deg,rgba(10,20,150,.2) 0%,rgba(10,20,150,.3) 60%,#0A1496 100%)"></div>
+  <div style="position:absolute;left:16mm;right:16mm;top:110mm;z-index:2">
+    <div class="k">Contactez-nous</div>
+    <h2 style="font-size:28pt">Parlons de votre <em>future maison.</em></h2>
+    <div class="contact-row">
+      <div><span>💬 WhatsApp</span><b>(+225) 07 04 75 53 06</b></div>
+      <div><span>📞 Téléphones</span><b>07 09 71 85 30 · 07 08 62 30 38</b></div>
+      <div><span>E-mail</span><b style="font-size:11pt">globalempireimmobilier01@gmail.com</b></div>
+      <div><span>Site internet</span><b>geisarl.com</b></div>
+      <div><span>Adresse</span><b style="font-size:11pt">Cocody, Cité des Arts</b><small>Derrière la banque NSIA · Abidjan</small></div>
+      <div><span>Horaires</span><b style="font-size:11pt">Lundi au vendredi</b><small>8 h — 16 h 30</small></div>
+    </div>
+    <div style="margin-top:8mm;background:var(--green);border-radius:3mm;padding:5mm 6mm;display:flex;justify-content:space-between;align-items:center"><b style="font-size:11pt">Rendez-vous gratuit et sans engagement.</b><span class="status">Réserver une visite</span></div>
+  </div>
+  <div class="foot"><span>Contact</span><span>19</span></div>
+</section>
+
+<!-- 21 4e DE COUVERTURE -->
+<section class="page blue stripes">
+  <div style="position:absolute;inset:14mm;border:1px solid rgba(212,224,33,.5)"></div>
+  <div style="position:absolute;left:0;right:0;top:86mm;text-align:center;z-index:2">
+    <div class="logo-card" style="padding:5mm"><img src="../logo/logo-gei-lisible.png" style="height:44mm"></div>
+    <p style="font-size:15pt;font-weight:800;margin-top:12mm;color:#fff">Votre confiance, <span style="color:var(--lime)">notre engagement.</span></p>
+    <p style="font-size:9pt;letter-spacing:.22em;font-weight:700;margin-top:3mm;color:#C9D3F5">ACHETEZ EN TOUTE SÉCURITÉ · DEVENEZ PROPRIÉTAIRE EN TOUTE SÉRÉNITÉ</p>
+  </div>
+  <div style="position:absolute;left:20mm;right:20mm;bottom:28mm;text-align:center;z-index:2;font-size:8.6pt;line-height:1.8;color:#E3E8F7">
+    <b style="color:#fff">Global Empire Immobilier SARL</b> · Cocody, Cité des Arts (derrière la banque NSIA), Abidjan<br>
+    💬 WhatsApp (+225) 07 04 75 53 06 · 📞 07 09 71 85 30 · 07 08 62 30 38<br>
+    globalempireimmobilier01@gmail.com · geisarl.com
+    <p style="font-size:6.8pt;color:#9AA6C8;margin-top:5mm">Prix indicatifs en francs CFA, valables à la date d'édition (décembre 2026) et susceptibles d'évolution. Photos, vues 3D et visuels non contractuels. Document non contractuel.</p>
+  </div>
+</section>
+
+<script>
+// Chantiers de référence (source : geisarl.com/realisations.html), 6 par page
+const R=[
+ ["Construction","Immeuble R+3","Yamoussoukro","De la maquette 3D au chantier : fondations, élévation et suivi quotidien par nos équipes.","immeuble-yamoussoukro-1"],
+ ["Construction","Résidence de villas duplex","","Conception 3D et construction d'une résidence de villas duplex.","residence-duplex-1"],
+ ["Construction","Six villas duplex","","Étude 3D, implantation et terrassement d'un ensemble de six villas duplex avec parking.","six-villas-duplex-1"],
+ ["Finitions","Immeuble R+2","Angré, Abidjan","Finitions d'un immeuble résidentiel : façades en pierre, balcons et garde-corps.","immeuble-angre-1"],
+ ["Construction","Villa sur trois niveaux","Bingerville","Construction d'une villa sur trois niveaux, du gros œuvre aux façades.","villa-bingerville-1"],
+ ["Construction","Magasins avec mezzanine","Abidjan Mall","Fondations, voiles en béton armé et mezzanine pour des boutiques aujourd'hui en activité.","magasins-abidjan-mall-1"],
+ ["Construction","Villa duplex","Saint-Viateur","Plans 3D et construction d'une villa duplex moderne.","villa-saint-viateur-1"],
+ ["Construction","Villa duplex contemporaine","","De la vue 3D à la livraison du gros œuvre.","villa-cnps-1"],
+ ["Construction","Villa basse avec toit-terrasse","Ouragahio","Conception 3D et construction d'une villa basse avec toit-terrasse.","villa-ouragahio-1"],
+ ["Construction","Immeuble de logements R+1","","Du chaînage à la peinture des façades.","immeuble-r1-1"],
+ ["Finitions","Finitions d'immeuble","Cité CIR","Accès, escaliers et finitions extérieures d'un immeuble résidentiel.","finition-cite-cir-1"],
+ ["Construction","Deux villas duplex avec piscine","","Conception 3D et construction, avec piscine et toit-terrasse.","deux-villas-piscine-1"],
+ ["Construction","Immeuble R+2","8e Tranche, Abidjan","Immeuble avec balcons et garde-corps, jusqu'aux façades peintes.","immeuble-8e-tranche-1"],
+ ["Construction","Quatre appartements de trois pièces","","Étude 3D et construction d'un immeuble de quatre appartements avec parking.","quatre-appartements-1"],
+ ["Construction","Villa duplex pour la diaspora","Client installé en France","Chantier suivi à distance en photos et en vidéo jusqu'aux finitions.","villa-diaspora-1"],
+ ["Construction","Logements en bande","Mille Carreaux","Élévation, enduits et pose des menuiseries d'une cour de logements.","logements-en-bande-1"],
+ ["Finitions","Réhabilitation et extension","Cité Oribat 2","Réhabilitation d'une villa basse existante et construction d'une extension.","rehabilitation-villa-1"],
+ ["Construction","Villa basse","Gagnoa","Fondations et élévation des murs d'une villa basse.","villa-gagnoa-1"],
+];
+const per=6, pages=Math.ceil(R.length/per), start=13;
+let h='';
+for(let p=0;p<pages;p++){
+  const items=R.slice(p*per,(p+1)*per);
+  h+=`<section class="page pad"><div class="bar"></div><img class="logo-top" src="../logo/logo-gei-lisible.png">
+  <div class="k" style="margin-top:6mm">Nos chantiers de référence · ${p+1}/${pages}</div>
+  ${p==0?`<h2>Ils nous ont fait <em>confiance.</em></h2><p class="lead" style="margin-bottom:5mm">Immeubles, villas, commerces et finitions : des chantiers menés par nos équipes, de la maquette 3D à la livraison.</p>`:`<h2 style="font-size:20pt">Nos chantiers <em>de référence.</em></h2>`}
+  <div class="refs${p==0?' first':''}">${items.map(([c,t,l,d,img])=>`<div class="ref"><div class="ph" style="background-image:url(img/site/${img}.jpg)${img=='etude-plans-1'?';background-color:#fff;background-size:contain;background-repeat:no-repeat':''}"><i>${c}</i></div><div class="tx"><h3>${t}<span class="new">NOUVEAU</span></h3><div class="pl">${l||'Côte d\'Ivoire'}</div><p>${d}</p></div></div>`).join('')}</div>
+  <div class="foot"><span><img src="../logo/logo-gei-lisible.png">Nos chantiers de référence</span><span>${String(start+p).padStart(2,'0')}</span></div></section>`;
+}
+document.getElementById('refs').outerHTML=h;
+</script>
+</body>
+</html>

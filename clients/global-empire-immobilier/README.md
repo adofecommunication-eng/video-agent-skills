@@ -65,6 +65,7 @@
 | `presentation/img/affiche-rives-opulence-v2.png` | Affiche de vente à jour : 40 M vente directe / 45 M location-vente 5 ans, « Construction dès la souscription », e-mail et 3 numéros |
 | `visuels-recurrents/` | Bon début de semaine (3 variantes, dont v3 avec l'équipe), Bon mois de décembre, bannière 2000×762, panneau 12 m² (`impression/` : JPEG 8000×6000 + PDF), fond bleu rayé 4K (horizontal et vertical) |
 | `visuels-recurrents/` (suite) | « Bon week-end » (villa au crépuscule), « Maison à louer » 1080×1350 et 1080×1080 sur fond dégradé, fonds dégradés 4 formats |
+| `catalogue-2026/` | Catalogue GEI 2026-2027 à la charte (20 pages A4), avec 18 chantiers de référence, l'engagement social et 4 autres réalisations issus de geisarl.com/realisations.html (25/12/2026) |
 | `logo/` | Logo amélioré et lisible (fond blanc + transparent) |
 | `evenement-26-decembre/` | Kakémono A « Devenez propriétaire » (3 programmes) et kakémono B « Votre projet de A à Z » (BTP), 85×200 cm ; flyer A5 recto-verso (500 ex.) avec fond perdu 3 mm ; aperçus + fichiers d'impression |
 
