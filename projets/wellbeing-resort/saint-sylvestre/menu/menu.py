@@ -1,4 +1,4 @@
-"""Menu de la Saint Sylvestre (A5, 300 dpi) : ajout de la rubrique Garniture et du vin bouché offert.
+"""Menu de la Saint Sylvestre (A5, 300 dpi) : ajout de la rubrique Garniture.
 
 Le haut (« Menu », « St Sylvestre ») et le décor (boules, confettis, « Bon Appétit ! ») viennent du
 fichier d'origine. Le bloc des plats est réécrit avec les polices d'origine (Great Vibes pour les
@@ -37,8 +37,7 @@ MENU = [
     ("Garniture", [("Alloco · Pommes de terre rissolées", "b"),           # nouveau
                    ("Riz aux légumes · Attiéké", "b")]),
     ("Dessert", [("Fondant au chocolat", "b"), ("Salade de fruit aux yaourts", "b")]),
-    ("Boisson", [("Eau", "b"), ("Cocktail de bienvenue", "b"), ("(Alcoolisé ou non alcoolisé)", "i"),
-                 ("Vin bouché offert", "g")]),                              # nouveau
+    ("Boisson", [("Eau", "b"), ("Cocktail de bienvenue", "b"), ("(Alcoolisé ou non alcoolisé)", "i")]),
 ]
 
 
