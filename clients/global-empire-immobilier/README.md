@@ -28,7 +28,7 @@
 - CSS partagé : `plan-communication/gei.css`. Rendu PDF/PNG avec Playwright (voir les `build.py` / `render.js`).
 
 ## Positionnement
-- Signature : **« Achetez en toute sécurité. Devenez propriétaire en toute sérénité. »**
+- Signature : **« Achetez en toute sécurité. Devenez propriétaire en toute sérénité. »** C'est désormais **le seul slogan** à utiliser (25/12/2026) : il remplace « Votre confiance, notre engagement » partout.
 - Piliers : Sécurité · Accessibilité (paiement progressif) · Proximité. Ton rassurant, chaleureux, direct, vouvoiement, jamais de fausse urgence.
 - Personas : Awa (34 ans, cadre locataire à Abidjan) · Koffi (45 ans, diaspora à Paris) · M. Traoré (52 ans, investisseur).
 - Ne pas citer de concurrents dans les documents client.
