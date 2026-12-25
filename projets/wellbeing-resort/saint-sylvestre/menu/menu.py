@@ -37,7 +37,7 @@ MENU = [
     ("Garniture", [("Alloco · Pommes de terre rissolées", "b"),           # nouveau
                    ("Riz aux légumes · Attiéké", "b")]),
     ("Dessert", [("Fondant au chocolat", "b"), ("Salade de fruit aux yaourts", "b")]),
-    ("Boisson", [("Eau", "b"), ("Cocktail de bienvenue", "b"), ("(Alcoolisé ou non alcoolisé)", "i")]),
+    ("Boisson", [("Eau", "b"), ("Cocktail de bienvenue", "b"), ("(Non alcoolisé)", "i")]),
 ]
 
 
