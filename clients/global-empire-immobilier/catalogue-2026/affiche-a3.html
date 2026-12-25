@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Affiche A3 GEI</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1496;--blue:#1F5BE0;--green:#6B8E23;--lime:#D4E021;--ink:#141B3D;--muted:#55607A}
+@page{size:A3;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:Montserrat,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:297mm;height:420mm;position:relative;overflow:hidden;page-break-after:always}
+.page:last-child{page-break-after:auto}
+.ph{background-size:cover;background-position:center}
+.logo{background:#fff;border-radius:5mm;padding:4mm;display:inline-block;box-shadow:0 3mm 10mm rgba(0,0,0,.25)}
+.logo img{display:block}
+/* recto */
+.r-photo{position:absolute;left:0;right:0;top:0;height:290mm;background-image:url(img/couverture-villa.jpg);background-position:center 45%}
+.r-band{position:absolute;left:0;right:0;top:290mm;height:88mm;background:linear-gradient(180deg,var(--navy),#0B1FB0);color:#fff}
+.r-band:after{content:"";position:absolute;inset:0;opacity:.06;background:repeating-linear-gradient(135deg,#fff 0 1.5px,transparent 1.5px 11px)}
+.r-white{position:absolute;left:0;right:0;bottom:0;height:42mm;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 18mm;color:var(--navy)}
+.k{font-size:10pt;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--lime)}
+/* verso */
+.v{background:linear-gradient(180deg,var(--navy) 0%,#0B1FB0 60%,var(--blue) 100%);color:#fff;padding:16mm 16mm 0}
+.v:after{content:"";position:absolute;inset:0;opacity:.05;pointer-events:none;background:repeating-linear-gradient(135deg,#fff 0 1.5px,transparent 1.5px 11px)}
+.v > *{position:relative;z-index:2}
+h2{font-size:21pt;font-weight:900;text-transform:uppercase;line-height:1.05}
+h2 em{font-style:normal;color:var(--lime)}
+.cours{display:grid;grid-template-columns:repeat(5,1fr);gap:4mm;margin-top:5mm}
+.cc{background:#fff;color:var(--navy);border-radius:3mm;overflow:hidden}
+.cc .ph{height:46mm;position:relative}
+.cc .ph i{position:absolute;top:2mm;left:2mm;font-style:normal;font-size:6.4pt;font-weight:900;letter-spacing:.12em;background:var(--lime);color:var(--navy);padding:.8mm 2mm;border-radius:1mm;text-transform:uppercase}
+.cc .t{padding:3mm 3mm 3.5mm}
+.cc .pl{font-size:6.8pt;font-weight:800;letter-spacing:.12em;color:var(--green);text-transform:uppercase}
+.cc b{display:block;font-size:9.4pt;font-weight:900;line-height:1.15;margin:.6mm 0 1mm}
+.cc small{display:block;font-size:7.2pt;color:var(--muted);font-weight:600;line-height:1.35}
+.cc .px{margin-top:1.6mm;font-size:8.6pt;font-weight:900;color:var(--navy)}
+.cc .px span{color:var(--green)}
+.real{display:grid;grid-template-columns:repeat(6,1fr);gap:3mm;margin-top:5mm}
+.rc{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:2.5mm;overflow:hidden}
+.rc .ph{height:33mm}
+.rc .t{padding:2mm 2.4mm 2.4mm}
+.rc b{display:block;font-size:7.6pt;font-weight:800;line-height:1.2}
+.rc span{display:block;font-size:6.4pt;font-weight:800;letter-spacing:.1em;color:var(--lime);text-transform:uppercase;margin-top:.8mm}
+.foot{position:absolute;left:0;right:0;bottom:0;height:34mm;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 16mm;z-index:3}
+</style>
+</head>
+<body>
+
+<!-- RECTO -->
+<section class="page">
+  <div class="ph r-photo"></div>
+  <div style="position:absolute;left:18mm;top:16mm;z-index:3"><div class="logo"><img src="../logo/logo-gei-lisible.png" style="height:42mm"></div></div>
+  <div class="r-band">
+    <div style="position:absolute;left:18mm;right:18mm;top:11mm;z-index:2">
+      <div class="k">Promoteur &amp; constructeur depuis 2014</div>
+      <div style="font-size:48pt;font-weight:900;text-transform:uppercase;line-height:.98;margin-top:4mm">L'art de bâtir<br><span style="color:var(--lime)">votre avenir.</span></div>
+      <div style="margin-top:7mm;font-size:13pt;font-weight:700;line-height:1.4">Achetez en toute <span style="color:var(--lime)">sécurité</span>, devenez propriétaire en toute <span style="color:var(--lime)">sérénité</span>.</div>
+    </div>
+  </div>
+  <div class="r-white">
+    <div style="font-size:9.5pt;font-weight:900;letter-spacing:.16em;line-height:1.6">ADIAKÉ · DJOROBITÉ · BINGERVILLE · ABENGOUROU<br><span style="color:var(--green)">VILLAS · CITÉS RÉSIDENTIELLES · CONSTRUCTION</span></div>
+    <div style="text-align:right;line-height:1.35"><b style="font-size:15pt;font-weight:900">💬 (+225) 07 04 75 53 06</b><br><span style="font-size:10pt;font-weight:800">📞 07 09 71 85 30 · 07 08 62 30 38 · geisarl.com</span></div>
+  </div>
+</section>
+
+<!-- VERSO -->
+<section class="page v">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <div><div class="k">Global Empire Immobilier Sarl</div><h2 style="font-size:26pt;margin-top:2mm">Nos projets, <em>nos réalisations.</em></h2></div>
+    <div class="logo" style="padding:2.5mm"><img src="../logo/logo-gei-lisible.png" style="height:24mm"></div>
+  </div>
+
+  <div class="k" style="margin-top:8mm">Projets en cours · réservations ouvertes</div>
+  <div class="cours" id="cours"></div>
+
+  <div class="k" style="margin-top:8mm">Projets réalisés · des promesses tenues</div>
+  <div class="real" id="real"></div>
+
+  <div id="extra" style="margin-top:4mm;font-size:7.6pt;line-height:1.6;color:#DDE3F5"></div>
+
+  <div class="foot">
+    <div style="line-height:1.4"><b style="font-size:12pt;font-weight:900">Réservez votre visite</b><br><span style="font-size:8.6pt;font-weight:700">Cocody, Cité des Arts (derrière la banque NSIA) · globalempireimmobilier01@gmail.com · geisarl.com</span></div>
+    <div style="text-align:right;line-height:1.35"><b style="font-size:14pt;font-weight:900">💬 (+225) 07 04 75 53 06</b><br><span style="font-size:9.4pt;font-weight:800">📞 07 09 71 85 30 · 07 08 62 30 38</span></div>
+  </div>
+</section>
+
+<script>
+const C=[
+ ["pdf/p-007-010","Adiaké","Cité Les Rives de l'Opulence","Villas basses 4 pièces · 300 m²","Dès <span>40 M</span> FCFA","Disponible"],
+ ["pdf/p-010-015","Djorobité","Cité des Opulences 3","Duplex 5 pièces · 150 m²","<span>75 M</span> gros œuvre · <span>95 M</span> tout fini","En construction"],
+ ["pdf/p-011-018","Bingerville","Cité des Opulences 1","Duplex 6 pièces · 200 m²","<span>75 M</span> gros œuvre · <span>95 M</span> tout fini","En finitions"],
+ ["pdf/p-014-027","Abengourou","Villas économiques","Villas 3 ou 4 pièces","Dès <span>10 M</span> FCFA","Nouveau"],
+ ["site/villa-bingerville-1","Bingerville","Villa triplex « Opulence »","8 pièces, piscine, garage, salle de sport","Projet privé","En cours"],
+];
+document.getElementById('cours').innerHTML=C.map(([img,l,t,d,p,s])=>`<div class="cc"><div class="ph" style="background-image:url(img/${img}.jpg)"><i>${s}</i></div><div class="t"><div class="pl">📍 ${l}</div><b>${t}</b><small>${d}</small><div class="px">${p}</div></div></div>`).join('');
+const R=[
+ ["site/slide-korhogo","Villa duplex 25 pièces","Korhogo · 2026"],
+ ["site/remise-cles","Rives de l'Opulence · premières clés","Adiaké · 2026"],
+ ["site/djorobite-1","Cités des Opulences 1 et 2","Djorobité"],
+ ["pdf/p-016-032","Appartements Lucy","Abidjan · 2023"],
+ ["site/immeuble-yamoussoukro-1","Immeuble R+3","Yamoussoukro"],
+ ["site/immeuble-angre-1","Immeuble R+2 (finitions)","Angré, Abidjan"],
+ ["site/immeuble-8e-tranche-1","Immeuble R+2","8e Tranche, Abidjan"],
+ ["site/magasins-abidjan-mall-1","Magasins avec mezzanine","Abidjan Mall"],
+ ["site/residence-duplex-1","Résidence de villas duplex","Côte d'Ivoire"],
+ ["site/six-villas-duplex-1","Six villas duplex","Côte d'Ivoire"],
+ ["site/deux-villas-piscine-1","Deux villas duplex avec piscine","Côte d'Ivoire"],
+ ["site/villa-saint-viateur-1","Villa duplex","Saint-Viateur"],
+ ["site/villa-cnps-1","Villa duplex contemporaine","Côte d'Ivoire"],
+ ["site/villa-diaspora-1","Villa duplex (client diaspora)","Côte d'Ivoire"],
+ ["site/villa-ouragahio-1","Villa basse avec toit-terrasse","Ouragahio"],
+ ["site/villa-gagnoa-1","Villa basse","Gagnoa"],
+ ["site/immeuble-r1-1","Immeuble de logements R+1","Côte d'Ivoire"],
+ ["site/quatre-appartements-1","Quatre appartements 3 pièces","Côte d'Ivoire"],
+ ["site/logements-en-bande-1","Logements en bande","Mille Carreaux"],
+ ["site/finition-cite-cir-1","Finitions d'immeuble","Cité CIR"],
+ ["site/rehabilitation-villa-1","Réhabilitation et extension","Cité Oribat 2"],
+ ["site/social-villa-1","Villa sociale 4 pièces","Action sociale"],
+ ["site/social-eglise-1","Finition d'une église","Action sociale"],
+ ["site/etude-plans-1","Études d'une cité résidentielle","Bureau d'études"],
+];
+document.getElementById('real').innerHTML=R.map(([img,t,l])=>`<div class="rc"><div class="ph" style="background-image:url(img/${img}.jpg)${img.includes('etude')?';background-color:#fff;background-size:contain;background-repeat:no-repeat':''}"></div><div class="t"><b>${t}</b><span>${l}</span></div></div>`).join('');
+document.getElementById('extra').innerHTML='<b style="color:#fff">Également réalisés :</b> immeuble de 4 appartements (Bingerville) · villa duplex très haut standing (Cocody) · villa basse cubique (Gagnoa) · distribution de dons aux populations. Photos non contractuelles.';
+</script>
+</body>
+</html>
