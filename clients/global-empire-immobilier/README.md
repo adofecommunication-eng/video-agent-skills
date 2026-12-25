@@ -20,6 +20,7 @@
 - Les sites geisarl.com et la page Facebook ne sont pas accessibles depuis les sessions cloud (réseau).
 
 ## Charte graphique (d'après le logo et les affiches)
+- **Règle (25/12/2026)** : les rayures et les dégradés du fond bleu ne doivent jamais passer sur les photos ; la photo reste nette, le fondu se fait seulement à sa bordure. Cadrer les photos sur le sujet utile (pas sur les pieds).
 - Bleu Empire `#0A1496` (dominant) · Bleu Horizon `#1F5BE0` (dégradés) · Vert Terre `#6B8E23` (bandeaux, appels à l'action) · Jaune Lumière `#D4E021` (accents, prix, texte sur fond bleu) · Blanc.
 - Typo : Montserrat — titres Black en majuscules, textes Regular/SemiBold.
 - **Logo à utiliser : `logo/logo-gei-lisible.png`** (textes redessinés et nets, 2136×1600 ; version `logo-gei-lisible-transparent.png` pour fonds clairs). Le logo doit toujours être **bien lisible** (demande de l'utilisateur) : grand, sur fond blanc (carte ou cercle blanc sur fond foncé), jamais déformé. `presentation/img/logo-gei.png` = ancienne version agrandie ; `logo-gei-original.png` = source.
@@ -65,7 +66,7 @@
 | `presentation/img/affiche-rives-opulence-v2.png` | Affiche de vente à jour : 40 M vente directe / 45 M location-vente 5 ans, « Construction dès la souscription », e-mail et 3 numéros |
 | `visuels-recurrents/` | Bon début de semaine (3 variantes, dont v3 avec l'équipe), Bon mois de décembre, bannière 2000×762, panneau 12 m² (`impression/` : JPEG 8000×6000 + PDF), fond bleu rayé 4K (horizontal et vertical) |
 | `visuels-recurrents/` (suite) | « Bon week-end » (villa au crépuscule), « Maison à louer » 1080×1350 et 1080×1080 sur fond dégradé, fonds dégradés 4 formats |
-| `catalogue-2026/` | Catalogue GEI 2026-2027 à la charte (20 pages A4), avec 18 chantiers de référence, l'engagement social et 4 autres réalisations issus de geisarl.com/realisations.html (25/12/2026) |
+| `catalogue-2026/` | **Catalogue GEI validé (25/12/2026)**, 20 pages A4 : `Catalogue-GEI-2026-2027.pdf` (impression, 10,9 Mo) et `Catalogue-GEI-2026-2027-WhatsApp.pdf` (3,5 Mo). Source `catalogue.html` + `render.js` (la version WhatsApp se rend avec des copies des photos réduites à 720 px, qualité 60). Contenu : programmes Adiaké, Djorobité (Cité des Opulences 3), Bingerville (Cité des Opulences 1), Abengourou ; Korhogo ; 18 chantiers de référence, engagement social et 4 autres réalisations repris de geisarl.com/realisations.html. Choix validés : couverture = villa au crépuscule (`img/couverture-villa.jpg`), sans le mot « Catalogue » ni « 2026-2027 », slogan « Achetez en toute sécurité, devenez propriétaire en toute sérénité » ; aucune rayure ni dégradé sur les photos (couverture, p. 05) ; p. 10 cadrée sur les dons reçus ; e-mail Gmail. À confirmer : duplex Bingerville 6 pièces. |
 | `logo/` | Logo amélioré et lisible (fond blanc + transparent) |
 | `evenement-26-decembre/` | Kakémono A « Devenez propriétaire » (3 programmes) et kakémono B « Votre projet de A à Z » (BTP), 85×200 cm ; flyer A5 recto-verso (500 ex.) avec fond perdu 3 mm ; aperçus + fichiers d'impression |
 
