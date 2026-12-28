@@ -1,0 +1,962 @@
+[
+{
+"lead": "Il est avec",
+"ls": 8.4,
+"ks": 9.3,
+"ke": 9.54,
+"key": "nous",
+"end": 9.54
+},
+{
+"lead": "le",
+"ls": 9.54,
+"ks": 10.14,
+"ke": 11.0,
+"key": "Directeur Général",
+"end": 11.0
+},
+{
+"lead": "du",
+"ls": 11.0,
+"ks": 11.12,
+"ke": 11.68,
+"key": "Global Empire",
+"end": 11.68
+},
+{
+"lead": "",
+"ls": 11.68,
+"ks": 11.68,
+"ke": 12.3,
+"key": "Immobilier,",
+"end": 12.36
+},
+{
+"lead": "",
+"ls": 12.36,
+"ks": 12.36,
+"ke": 13.28,
+"key": "M.",
+"end": 13.42
+},
+{
+"lead": "le",
+"ls": 13.42,
+"ks": 13.56,
+"ke": 14.32,
+"key": "Directeur Général",
+"end": 14.32
+},
+{
+"lead": "",
+"ls": 14.32,
+"ks": 14.32,
+"ke": 15.5,
+"key": "Laurent Fabrice,",
+"end": 15.5
+},
+{
+"lead": "",
+"ls": 15.5,
+"ks": 15.5,
+"ke": 15.76,
+"key": "maintenant",
+"end": 15.76
+},
+{
+"lead": "on",
+"ls": 15.76,
+"ks": 16.06,
+"ke": 16.4,
+"key": "l'applaudit",
+"end": 16.4
+},
+{
+"lead": "bien",
+"ls": 16.4,
+"ks": 16.54,
+"ke": 16.8,
+"key": "fort,",
+"end": 16.94
+},
+{
+"lead": "s'il vous",
+"ls": 16.94,
+"ks": 17.32,
+"ke": 17.62,
+"key": "plaît.",
+"end": 18.220000000000002
+},
+{
+"lead": "Je suis à",
+"ls": 19.22,
+"ks": 20.24,
+"ke": 20.7,
+"key": "Bondoukou",
+"end": 20.7
+},
+{
+"lead": "",
+"ls": 20.7,
+"ks": 20.7,
+"ke": 21.32,
+"key": "présentement,",
+"end": 21.36
+},
+{
+"lead": "à",
+"ls": 21.36,
+"ks": 21.56,
+"ke": 21.92,
+"key": "l'occasion",
+"end": 21.92
+},
+{
+"lead": "du",
+"ls": 21.92,
+"ks": 22.12,
+"ke": 22.48,
+"key": "concert",
+"end": 22.48
+},
+{
+"lead": "de mon",
+"ls": 22.48,
+"ks": 22.94,
+"ke": 23.32,
+"key": "frère",
+"end": 23.32
+},
+{
+"lead": "",
+"ls": 23.32,
+"ks": 23.32,
+"ke": 23.86,
+"key": "Lamté",
+"end": 23.86
+},
+{
+"lead": "",
+"ls": 23.86,
+"ks": 23.86,
+"ke": 24.34,
+"key": "la Merveille,",
+"end": 24.4
+},
+{
+"lead": "nous sommes",
+"ls": 24.4,
+"ks": 24.48,
+"ke": 24.74,
+"key": "venus",
+"end": 24.74
+},
+{
+"lead": "pour",
+"ls": 24.74,
+"ks": 24.92,
+"ke": 25.64,
+"key": "l'accompagner,",
+"end": 25.66
+},
+{
+"lead": "",
+"ls": 25.66,
+"ks": 25.66,
+"ke": 26.58,
+"key": "sponsoriser",
+"end": 26.58
+},
+{
+"lead": "le",
+"ls": 26.58,
+"ks": 26.86,
+"ke": 27.2,
+"key": "concert.",
+"end": 27.2
+},
+{
+"lead": "Vous avez un",
+"ls": 27.2,
+"ks": 27.92,
+"ke": 28.2,
+"key": "projet",
+"end": 28.2
+},
+{
+"lead": "de",
+"ls": 28.2,
+"ks": 28.38,
+"ke": 28.78,
+"key": "construction,",
+"end": 28.92
+},
+{
+"lead": "vous avez les",
+"ls": 28.92,
+"ks": 29.38,
+"ke": 29.6,
+"key": "moyens,",
+"end": 29.68
+},
+{
+"lead": "vous avez un",
+"ls": 29.68,
+"ks": 29.88,
+"ke": 30.22,
+"key": "terrain,",
+"end": 30.32
+},
+{
+"lead": "vous voulez une",
+"ls": 30.32,
+"ks": 30.94,
+"ke": 31.48,
+"key": "entreprise",
+"end": 31.48
+},
+{
+"lead": "qui doit",
+"ls": 31.48,
+"ks": 31.86,
+"ke": 32.22,
+"key": "construire",
+"end": 32.22
+},
+{
+"lead": "votre",
+"ls": 32.22,
+"ks": 32.36,
+"ke": 32.6,
+"key": "maison",
+"end": 32.6
+},
+{
+"lead": "du",
+"ls": 32.6,
+"ks": 32.7,
+"ke": 32.88,
+"key": "début",
+"end": 32.88
+},
+{
+"lead": "à la",
+"ls": 32.88,
+"ks": 33.08,
+"ke": 33.3,
+"key": "fin.",
+"end": 33.42
+},
+{
+"lead": "Vous",
+"ls": 33.42,
+"ks": 33.58,
+"ke": 33.98,
+"key": "contactez",
+"end": 33.98
+},
+{
+"lead": "notre",
+"ls": 33.98,
+"ks": 34.1,
+"ke": 34.66,
+"key": "entreprise,",
+"end": 34.86
+},
+{
+"lead": "nous",
+"ls": 34.86,
+"ks": 35.06,
+"ke": 35.46,
+"key": "concevons",
+"end": 35.46
+},
+{
+"lead": "le",
+"ls": 35.46,
+"ks": 35.7,
+"ke": 36.02,
+"key": "plan,",
+"end": 36.12
+},
+{
+"lead": "nous",
+"ls": 36.12,
+"ks": 36.3,
+"ke": 37.16,
+"key": "réalisons",
+"end": 37.16
+},
+{
+"lead": "la",
+"ls": 37.16,
+"ks": 37.78,
+"ke": 38.12,
+"key": "maison",
+"end": 38.12
+},
+{
+"lead": "du",
+"ls": 38.12,
+"ks": 38.32,
+"ke": 38.54,
+"key": "début",
+"end": 38.54
+},
+{
+"lead": "",
+"ls": 38.54,
+"ks": 38.54,
+"ke": 38.76,
+"key": "jusqu'à",
+"end": 38.76
+},
+{
+"lead": "la",
+"ls": 38.76,
+"ks": 38.88,
+"ke": 39.14,
+"key": "fin",
+"end": 39.14
+},
+{
+"lead": "et nous vous",
+"ls": 39.14,
+"ks": 40.24,
+"ke": 40.72,
+"key": "remettons",
+"end": 40.72
+},
+{
+"lead": "les",
+"ls": 40.72,
+"ks": 40.98,
+"ke": 41.24,
+"key": "clés.",
+"end": 41.34
+},
+{
+"lead": "Je suis",
+"ls": 41.34,
+"ks": 41.42,
+"ke": 41.58,
+"key": "M.",
+"end": 41.78
+},
+{
+"lead": "",
+"ls": 41.78,
+"ks": 41.78,
+"ke": 42.18,
+"key": "Angaman",
+"end": 42.18
+},
+{
+"lead": "",
+"ls": 42.18,
+"ks": 42.18,
+"ke": 42.4,
+"key": "Laurent",
+"end": 42.4
+},
+{
+"lead": "",
+"ls": 42.4,
+"ks": 42.4,
+"ke": 42.96,
+"key": "Fabrice,",
+"end": 43.06
+},
+{
+"lead": "",
+"ls": 43.06,
+"ks": 43.06,
+"ke": 43.76,
+"key": "Directeur Général",
+"end": 43.76
+},
+{
+"lead": "du",
+"ls": 43.76,
+"ks": 43.9,
+"ke": 44.42,
+"key": "Global Empire",
+"end": 44.42
+},
+{
+"lead": "",
+"ls": 44.42,
+"ks": 44.42,
+"ke": 45.34,
+"key": "Immobilier SARL,",
+"end": 45.34
+},
+{
+"lead": "qui a",
+"ls": 45.34,
+"ks": 45.48,
+"ke": 46.18,
+"key": "12 ans",
+"end": 46.18
+},
+{
+"lead": "",
+"ls": 46.18,
+"ks": 46.18,
+"ke": 46.74,
+"key": "d'existence.",
+"end": 46.84
+},
+{
+"lead": "En ce qui",
+"ls": 46.84,
+"ks": 47.14,
+"ke": 47.44,
+"key": "concerne",
+"end": 47.44
+},
+{
+"lead": "le",
+"ls": 47.44,
+"ks": 47.5,
+"ke": 47.68,
+"key": "programme",
+"end": 47.68
+},
+{
+"lead": "",
+"ls": 47.68,
+"ks": 47.68,
+"ke": 48.12,
+"key": "immobilier,",
+"end": 48.18
+},
+{
+"lead": "nous avons à",
+"ls": 48.18,
+"ks": 48.82,
+"ke": 49.26,
+"key": "Abidjan,",
+"end": 49.34
+},
+{
+"lead": "",
+"ls": 49.34,
+"ks": 49.34,
+"ke": 49.76,
+"key": "4 villas",
+"end": 49.76
+},
+{
+"lead": "",
+"ls": 49.76,
+"ks": 49.76,
+"ke": 50.06,
+"key": "duplex",
+"end": 50.06
+},
+{
+"lead": "en",
+"ls": 50.06,
+"ks": 50.24,
+"ke": 50.5,
+"key": "vente,",
+"end": 50.56
+},
+{
+"lead": "à",
+"ls": 50.56,
+"ks": 50.6,
+"ke": 51.26,
+"key": "Djorobité,",
+"end": 51.46
+},
+{
+"lead": "à",
+"ls": 51.46,
+"ks": 51.62,
+"ke": 52.14,
+"key": "Bingerville,",
+"end": 52.16
+},
+{
+"lead": "",
+"ls": 52.16,
+"ks": 52.16,
+"ke": 52.86,
+"key": "12 villas",
+"end": 52.86
+},
+{
+"lead": "",
+"ls": 52.86,
+"ks": 52.86,
+"ke": 53.2,
+"key": "duplex",
+"end": 53.2
+},
+{
+"lead": "et à",
+"ls": 53.2,
+"ks": 53.5,
+"ke": 53.8,
+"key": "Adiaké,",
+"end": 54.04
+},
+{
+"lead": "nous avons",
+"ls": 54.04,
+"ks": 54.24,
+"ke": 54.98,
+"key": "11 villas",
+"end": 54.98
+},
+{
+"lead": "",
+"ls": 54.98,
+"ks": 54.98,
+"ke": 55.28,
+"key": "basses",
+"end": 55.28
+},
+{
+"lead": "en",
+"ls": 55.28,
+"ks": 55.4,
+"ke": 55.68,
+"key": "vente.",
+"end": 55.68
+},
+{
+"lead": "Le",
+"ls": 55.68,
+"ks": 56.04,
+"ke": 56.24,
+"key": "même",
+"end": 56.24
+},
+{
+"lead": "",
+"ls": 56.24,
+"ks": 56.24,
+"ke": 56.6,
+"key": "projet",
+"end": 56.6
+},
+{
+"lead": "à",
+"ls": 56.6,
+"ks": 56.96,
+"ke": 57.6,
+"key": "Abengourou,",
+"end": 57.62
+},
+{
+"lead": "à",
+"ls": 57.62,
+"ks": 57.76,
+"ke": 58.22,
+"key": "Mélékia",
+"end": 58.22
+},
+{
+"lead": "",
+"ls": 58.22,
+"ks": 58.22,
+"ke": 58.82,
+"key": "précisément,",
+"end": 58.88
+},
+{
+"lead": "à",
+"ls": 58.88,
+"ks": 59.0,
+"ke": 59.54,
+"key": "Botro,",
+"end": 59.56
+},
+{
+"lead": "nous avons la",
+"ls": 59.56,
+"ks": 60.26,
+"ke": 60.98,
+"key": "technicité,",
+"end": 60.98
+},
+{
+"lead": "nous avons une",
+"ls": 60.98,
+"ks": 61.42,
+"ke": 61.58,
+"key": "bonne",
+"end": 61.58
+},
+{
+"lead": "",
+"ls": 61.58,
+"ks": 61.58,
+"ke": 61.88,
+"key": "surface",
+"end": 61.88
+},
+{
+"lead": "",
+"ls": 61.88,
+"ks": 61.88,
+"ke": 62.72,
+"key": "financière.",
+"end": 62.76
+},
+{
+"lead": "",
+"ls": 62.76,
+"ks": 62.76,
+"ke": 62.98,
+"key": "Durant",
+"end": 62.98
+},
+{
+"lead": "les",
+"ls": 62.98,
+"ks": 63.06,
+"ke": 63.6,
+"key": "12 ans,",
+"end": 63.68
+},
+{
+"lead": "c'est des",
+"ls": 63.68,
+"ks": 64.08,
+"ke": 64.98,
+"key": "centaines",
+"end": 64.98
+},
+{
+"lead": "de",
+"ls": 64.98,
+"ks": 65.14,
+"ke": 65.54,
+"key": "maisons",
+"end": 65.54
+},
+{
+"lead": "",
+"ls": 65.54,
+"ks": 65.54,
+"ke": 66.2,
+"key": "réalisées,",
+"end": 66.3
+},
+{
+"lead": "plus de",
+"ls": 66.3,
+"ks": 66.68,
+"ke": 67.68,
+"key": "500 ouvriers",
+"end": 67.68
+},
+{
+"lead": "",
+"ls": 67.68,
+"ks": 67.68,
+"ke": 68.4,
+"key": "actifs",
+"end": 68.4
+},
+{
+"lead": "pour notre",
+"ls": 68.4,
+"ks": 68.76,
+"ke": 69.28,
+"key": "entreprise.",
+"end": 69.54
+},
+{
+"lead": "Donc",
+"ls": 69.54,
+"ks": 69.9,
+"ke": 70.32,
+"key": "Global Empire",
+"end": 70.32
+},
+{
+"lead": "",
+"ls": 70.32,
+"ks": 70.32,
+"ke": 71.32,
+"key": "Immobilier SARL",
+"end": 71.32
+},
+{
+"lead": "veut",
+"ls": 71.32,
+"ks": 71.38,
+"ke": 71.82,
+"key": "s'implanter",
+"end": 71.82
+},
+{
+"lead": "à",
+"ls": 71.82,
+"ks": 71.98,
+"ke": 72.38,
+"key": "Bondoukou",
+"end": 72.38
+},
+{
+"lead": "",
+"ls": 72.38,
+"ks": 72.38,
+"ke": 73.06,
+"key": "aujourd'hui,",
+"end": 73.08
+},
+{
+"lead": "nous voulons",
+"ls": 73.08,
+"ks": 73.44,
+"ke": 73.72,
+"key": "vraiment",
+"end": 73.72
+},
+{
+"lead": "",
+"ls": 73.72,
+"ks": 73.72,
+"ke": 73.98,
+"key": "avoir",
+"end": 73.98
+},
+{
+"lead": "un",
+"ls": 73.98,
+"ks": 74.36,
+"ke": 74.72,
+"key": "terrain",
+"end": 74.72
+},
+{
+"lead": "et",
+"ls": 74.72,
+"ks": 74.96,
+"ke": 75.42,
+"key": "permettre",
+"end": 75.42
+},
+{
+"lead": "à cette",
+"ls": 75.42,
+"ks": 75.96,
+"ke": 76.16,
+"key": "population",
+"end": 76.16
+},
+{
+"lead": "",
+"ls": 76.16,
+"ks": 76.16,
+"ke": 76.68,
+"key": "d'avoir",
+"end": 76.68
+},
+{
+"lead": "une",
+"ls": 76.68,
+"ks": 77.24,
+"ke": 77.56,
+"key": "maison",
+"end": 77.56
+},
+{
+"lead": "à",
+"ls": 77.56,
+"ks": 77.78,
+"ke": 78.08,
+"key": "moindre",
+"end": 78.08
+},
+{
+"lead": "",
+"ls": 78.08,
+"ks": 78.08,
+"ke": 78.26,
+"key": "coût.",
+"end": 78.36
+},
+{
+"lead": "",
+"ls": 78.36,
+"ks": 78.36,
+"ke": 78.64,
+"key": "Alors,",
+"end": 78.76
+},
+{
+"lead": "",
+"ls": 78.76,
+"ks": 78.76,
+"ke": 79.16,
+"key": "contactez",
+"end": 79.16
+},
+{
+"lead": "notre",
+"ls": 79.16,
+"ks": 79.28,
+"ke": 79.76,
+"key": "entreprise",
+"end": 79.76
+},
+{
+"lead": "pour vos",
+"ls": 79.76,
+"ks": 80.28,
+"ke": 80.62,
+"key": "maisons",
+"end": 80.62
+},
+{
+"lead": "de",
+"ls": 80.62,
+"ks": 80.72,
+"ke": 81.04,
+"key": "construction",
+"end": 81.04
+},
+{
+"lead": "et pour vos",
+"ls": 81.04,
+"ks": 81.92,
+"ke": 82.4,
+"key": "achats",
+"end": 82.4
+},
+{
+"lead": "de",
+"ls": 82.4,
+"ks": 82.52,
+"ke": 82.84,
+"key": "maisons.",
+"end": 83.0
+},
+{
+"lead": "Pour nous",
+"ls": 83.0,
+"ks": 83.24,
+"ke": 83.64,
+"key": "joindre,",
+"end": 83.78
+},
+{
+"lead": "vous pouvez",
+"ls": 83.78,
+"ks": 84.02,
+"ke": 84.34,
+"key": "contacter",
+"end": 84.34
+},
+{
+"lead": "",
+"ls": 84.34,
+"ks": 84.34,
+"ke": 84.76,
+"key": "simplement",
+"end": 84.76
+},
+{
+"lead": "le",
+"ls": 84.76,
+"ks": 85.16,
+"ke": 85.44,
+"key": "numéro :",
+"end": 86.03999999999999
+},
+{
+"lead": "",
+"ls": 86.1,
+"ks": 86.1,
+"ke": 88.32,
+"key": "07 09 71 85 30.",
+"end": 88.58
+},
+{
+"lead": "",
+"ls": 88.58,
+"ks": 88.58,
+"ke": 88.84,
+"key": "Nous sommes",
+"end": 88.84
+},
+{
+"lead": "à",
+"ls": 88.84,
+"ks": 89.2,
+"ke": 89.42,
+"key": "Cocody,",
+"end": 89.42
+},
+{
+"lead": "",
+"ls": 89.42,
+"ks": 89.42,
+"ke": 90.16,
+"key": "Cité des Arts.",
+"end": 90.32
+},
+{
+"lead": "",
+"ls": 90.32,
+"ks": 90.32,
+"ke": 90.7,
+"key": "Alors,",
+"end": 90.76
+},
+{
+"lead": "",
+"ls": 90.76,
+"ks": 90.76,
+"ke": 91.48,
+"key": "contactez-nous",
+"end": 91.48
+},
+{
+"lead": "du",
+"ls": 91.48,
+"ks": 91.66,
+"ke": 92.06,
+"key": "lundi",
+"end": 92.06
+},
+{
+"lead": "au",
+"ls": 92.06,
+"ks": 92.08,
+"ke": 92.58,
+"key": "samedi",
+"end": 92.58
+},
+{
+"lead": "pour les",
+"ls": 92.58,
+"ks": 92.86,
+"ke": 93.24,
+"key": "visites.",
+"end": 93.24
+},
+{
+"lead": "",
+"ls": 93.24,
+"ks": 93.24,
+"ke": 93.46,
+"key": "Merci",
+"end": 93.46
+},
+{
+"lead": "",
+"ls": 93.46,
+"ks": 93.46,
+"ke": 93.72,
+"key": "beaucoup.",
+"end": 94.32
+}
+]
