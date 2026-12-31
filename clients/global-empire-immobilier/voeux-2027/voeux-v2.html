@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Vœux 2027 — Global Empire Immobilier (v2)</title>
+<style>
+  :root{--navy:#0A1496;--blue:#2B44E0;--lime:#D4E021;--gold:#F2C94C;--green:#6B8E23}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:#000;font-family:'Inter Display',Inter,sans-serif}
+  #s{position:relative;width:1920px;height:1080px;overflow:hidden}
+  .bg{position:absolute;inset:0;opacity:0}
+  #bgd{background:radial-gradient(120% 90% at 50% 110%,#1B2FD6 0%,#0B1690 38%,#060B4E 70%,#03062A 100%)}
+  #bgd .st{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+  #bgd .arc{position:absolute;left:-20%;right:-20%;top:760px;height:900px;border-radius:50%;border-top:3px solid rgba(160,180,255,.55);box-shadow:0 -30px 90px rgba(90,120,255,.45),inset 0 40px 120px rgba(80,110,255,.35)}
+  #bgl{background:linear-gradient(160deg,#F7F8FF 0%,#E9EDFF 55%,#DCE2FF 100%)}
+  #sphere{position:absolute;width:980px;height:980px;border-radius:50%;left:1180px;top:420px;background:radial-gradient(circle at 32% 30%,#B9C5FF 0%,#5B74FF 30%,#2B44E0 62%,#1A2AC8 100%);box-shadow:0 60px 160px rgba(43,68,224,.35)}
+  #bgl .glare{position:absolute;width:1400px;height:700px;left:-300px;top:-300px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,0));}
+  #bgp i{position:absolute;inset:-40px;background:url(img/villa-rives-hd-nette.jpg) center 45%/cover}
+  #bgp:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,6,42,.94) 0%,rgba(3,6,42,.72) 42%,rgba(3,6,42,.15) 100%)}
+  #bgk{background:#03062A}
+  #bgk i{position:absolute;inset:-30px;background:url(img/feux-2027.png) 100% 50%/auto 140%;filter:blur(6px) saturate(1.3);opacity:.55}
+  canvas{position:absolute;inset:0;z-index:5;pointer-events:none}
+  .lay{position:absolute;inset:0;z-index:6}
+  .glass{position:absolute;border-radius:30px;padding:12px;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.55);box-shadow:0 30px 80px rgba(3,6,42,.35),inset 0 1px 0 rgba(255,255,255,.6);backdrop-filter:blur(16px);opacity:0}
+  .lite .glass,.glass.lite{background:rgba(255,255,255,.55);border-color:rgba(255,255,255,.9);box-shadow:0 30px 70px rgba(30,45,160,.22)}
+  .glass .ph{position:relative;width:100%;height:100%;border-radius:20px;overflow:hidden}
+  .glass .ph i{position:absolute;inset:0;background-size:cover;background-position:center}
+  .tag{position:absolute;left:24px;bottom:24px;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--navy);font-weight:700;font-size:24px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+  .tag b{color:var(--blue)}
+  .txt{position:absolute;z-index:8;font-weight:600;letter-spacing:-.02em;line-height:1.18}
+  .txt .ln{display:block;white-space:nowrap}
+  .w{display:inline-block;opacity:0;margin-right:.26em}
+  .w.k{position:relative;font-weight:700}
+  .w.k .pill{position:absolute;left:-.3em;right:-.3em;top:-.06em;bottom:-.1em;border-radius:999px;opacity:0}
+  .dark .txt{color:#fff} .dark .w.k{color:#fff}
+  .dark .w.k .pill{border:3px solid rgba(212,224,33,.95);box-shadow:0 0 22px rgba(212,224,33,.55),inset 0 0 14px rgba(212,224,33,.35)}
+  .light .txt{color:#0B1260} .light .w.k{color:var(--blue)}
+  .light .w.k .pill{border:3px solid rgba(43,68,224,.9);box-shadow:0 0 22px rgba(43,68,224,.35),inset 0 0 12px rgba(43,68,224,.2)}
+  .ln.big{font-size:1.9em;font-weight:800}
+  .ln.huge{font-size:3.6em;font-weight:800;letter-spacing:-.04em}
+  .ln.year{font-size:5.2em;font-weight:900;letter-spacing:-.04em;line-height:1}
+  .ln.year .w:not(.k){background:linear-gradient(180deg,#FFFFFF 0%,#F4E9FF 45%,#E7B6F2 70%,#BFD0FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 30px rgba(255,180,240,.45))}
+  .ln.year .w .pill{display:none}
+  .ln.year .w.k{color:transparent}
+  .logo{position:absolute;background:#fff;border-radius:22px;padding:10px;box-shadow:0 14px 40px rgba(0,0,0,.3);z-index:9}
+  .logo img{width:100%;display:block}
+  #biglogo{opacity:0;box-shadow:0 0 80px rgba(120,150,255,.55),0 20px 60px rgba(0,0,0,.4)}
+  .contact{position:absolute;left:0;right:0;bottom:0;height:92px;background:var(--green);display:flex;align-items:center;justify-content:center;gap:56px;color:#fff;font-weight:700;font-size:29px;z-index:9;font-family:Montserrat,'Inter Display',sans-serif;transform:translateY(100%)}
+  .contact b{font-weight:900}
+  .spec{position:absolute;left:0;right:0;bottom:-78px;text-align:center;color:#0B1260;font-weight:700;font-size:30px}
+  .spec b{color:var(--blue)}
+</style>
+</head>
+<body>
+<div id="s">
+  <div class="bg" id="bgd">
+    <div class="st" id="st1" style="width:1100px;height:420px;left:-200px;top:520px;background:#3B5BFF"></div>
+    <div class="st" id="st2" style="width:900px;height:360px;left:900px;top:600px;background:#7A5CFF"></div>
+    <div class="st" id="st3" style="width:700px;height:300px;left:400px;top:120px;background:#2338C8;opacity:.4"></div>
+    <div class="arc" id="arc"></div>
+  </div>
+  <div class="bg" id="bgl"><div class="glare"></div><div id="sphere"></div></div>
+  <div class="bg" id="bgp"><i id="bgpi"></i></div>
+  <div class="bg" id="bgk"><i id="bgki"></i></div>
+  <canvas id="fx" width="1920" height="1080"></canvas>
+
+  <div class="logo" id="minilogo" style="left:56px;top:40px;width:150px;opacity:0"><img src="../logo/logo-gei-lisible.png" alt=""></div>
+
+  <!-- Cartes par scène -->
+  <div class="lay lite" id="LB">
+    <div class="glass" id="b1" style="left:1080px;top:150px;width:470px;height:560px"><div class="ph"><i style="background-image:url(img/remise-cles-rives.jpg)"></i><span class="tag">Nos <b>clients</b></span></div></div>
+    <div class="glass" id="b2" style="left:1290px;top:300px;width:470px;height:560px"><div class="ph"><i style="background-image:url(img/korhogo-remise.jpg);background-position:center 20%"></i><span class="tag">Nos <b>partenaires</b></span></div></div>
+    <div class="glass" id="b3" style="left:1180px;top:470px;width:560px;height:470px"><div class="ph"><i style="background-image:url(img/equipe-villa-livree.jpg);background-position:center 35%"></i><span class="tag">Nos <b>équipes</b></span></div></div>
+  </div>
+  <div class="lay" id="LC1">
+    <div class="glass" id="c11" style="left:1060px;top:140px;width:520px;height:640px"><div class="ph"><i style="background-image:url(img/etude-plans-1.jpg)"></i><span class="tag">Les <b>études</b></span></div></div>
+    <div class="glass" id="c12" style="left:1340px;top:380px;width:470px;height:560px"><div class="ph"><i style="background-image:url(img/immeuble-yamoussoukro-3.jpg)"></i><span class="tag">Les <b>chantiers</b></span></div></div>
+  </div>
+  <div class="lay" id="LC2">
+    <div class="glass" id="c21" style="left:1000px;top:170px;width:820px;height:600px"><div class="ph"><i style="background-image:url(img/slide-korhogo.jpg)"></i></div></div>
+    <div class="glass" id="c22" style="left:1240px;top:640px;width:340px;height:300px;padding:22px;background:rgba(255,255,255,.92)"><div class="ph" style="border-radius:12px"><i style="background:url(../logo/logo-gei-lisible.png) center/contain no-repeat"></i></div></div>
+  </div>
+  <div class="lay lite" id="LD">
+    <div class="glass" id="d1" style="left:150px;top:470px;width:500px;height:500px"><div class="ph"><i style="background-image:url(img/etude-plans-1.jpg)"></i><span class="tag">L'<b>étude</b></span></div></div>
+    <div class="glass" id="d3" style="left:710px;top:470px;width:500px;height:500px"><div class="ph"><i style="background-image:url(img/villa-gagnoa-1.jpg)"></i><span class="tag">La <b>construction</b></span></div></div>
+    <div class="glass" id="d2" style="left:1270px;top:470px;width:500px;height:500px"><div class="ph"><i style="background-image:url(img/villa-cnps-1.jpg)"></i><span class="tag">La <b>réalité</b></span></div></div>
+  </div>
+  <div class="lay" id="LE">
+    <div class="glass e" id="e1" style="left:90px;top:380px;width:420px;height:300px"><div class="ph"><i style="background-image:url(img/slide-korhogo.jpg)"></i></div></div>
+    <div class="glass e" id="e2" style="left:540px;top:330px;width:300px;height:400px"><div class="ph"><i style="background-image:url(img/korhogo-salon.jpg)"></i></div></div>
+    <div class="glass e" id="e3" style="left:870px;top:360px;width:420px;height:300px"><div class="ph"><i style="background-image:url(img/villa-cnps-1.jpg)"></i></div></div>
+    <div class="glass e" id="e4" style="left:1320px;top:330px;width:300px;height:400px"><div class="ph"><i style="background-image:url(img/immeuble-angre-1.jpg)"></i></div></div>
+    <div class="glass e" id="e5" style="left:1650px;top:380px;width:420px;height:300px"><div class="ph"><i style="background-image:url(img/immeuble-r1-1.jpg)"></i></div></div>
+    <div class="glass e" id="e6" style="left:250px;top:720px;width:420px;height:300px"><div class="ph"><i style="background-image:url(img/immeuble-8e-tranche-1.jpg)"></i></div></div>
+    <div class="glass e" id="e7" style="left:700px;top:700px;width:300px;height:380px"><div class="ph"><i style="background-image:url(img/villa-bingerville-1.jpg)"></i></div></div>
+    <div class="glass e" id="e8" style="left:1030px;top:720px;width:420px;height:300px"><div class="ph"><i style="background-image:url(img/logements-en-bande-1.jpg)"></i></div></div>
+    <div class="glass e" id="e9" style="left:1480px;top:720px;width:420px;height:300px"><div class="ph"><i style="background-image:url(img/korhogo-remise.jpg);background-position:center 25%"></i></div></div>
+  </div>
+  <div class="lay lite" id="LG">
+    <div class="glass" id="g1" style="left:170px;top:300px;width:470px;height:600px"><div class="ph"><i style="background-image:url(img/bingerville-chantier.jpg)"></i><span class="tag"><b>Bingerville</b></span></div><div class="spec"><b>12</b> duplex · <b>6</b> pièces</div></div>
+    <div class="glass" id="g2" style="left:725px;top:300px;width:470px;height:600px"><div class="ph"><i style="background-image:url(img/djorobite-1.jpg)"></i><span class="tag"><b>Djorobité</b></span></div><div class="spec"><b>4</b> duplex · <b>5</b> pièces</div></div>
+    <div class="glass" id="g3" style="left:1280px;top:300px;width:470px;height:600px"><div class="ph"><i style="background-image:url(img/adiake-villa.jpg)"></i><span class="tag"><b>Adiaké</b></span></div><div class="spec"><b>11</b> villas basses · <b>4</b> pièces</div></div>
+  </div>
+  <div class="lay" id="LH">
+    <div class="glass" id="h1" style="left:1180px;top:110px;width:520px;height:360px"><div class="ph"><i style="background-image:url(img/equipe-villa-joie.jpg)"></i><span class="tag">Une <b>famille</b></span></div></div>
+    <div class="glass" id="h2" style="left:1420px;top:400px;width:440px;height:330px"><div class="ph"><i style="background-image:url(img/remise-cles-rives.jpg)"></i><span class="tag">Des <b>souvenirs</b></span></div></div>
+    <div class="glass" id="h3" style="left:1130px;top:640px;width:480px;height:340px"><div class="ph"><i style="background-image:url(img/duplex-crepuscule.jpg)"></i><span class="tag">Un <b>avenir</b></span></div></div>
+  </div>
+  <div class="logo" id="biglogo" style="left:810px;top:150px;width:300px"><img src="../logo/logo-gei-lisible.png" alt=""></div>
+  <div class="contact" id="contact"><span>💬 WhatsApp : <b>(+225) 07 04 75 53 06</b></span><span>📞 <b>07 09 71 85 30 · 07 08 62 30 38</b></span><span><b>geisarl.com</b></span></div>
+  <div id="texts"></div>
+</div>
+<script src="data.js"></script>
+<script>
+const D=window.DATA, $=id=>document.getElementById(id);
+const E='cubic-bezier(.2,.8,.2,1)', B='cubic-bezier(.34,1.56,.64,1)';
+const anims=[];const A=(el,kf,t,d,easing=E,fill='both')=>{const a=(typeof el=='string'?$(el):el).animate(kf,{delay:t*1000,duration:d*1000,easing,fill});anims.push(a);return a};
+// ---------- Texte mot à mot ----------
+const typeOf=sc=>{for(const [k,a,b] of D.scenes){}};
+const sceneType=t=>{let r='d';for(const [k,a,b] of D.scenes){if(t>=a-0.001&&t<b)r=k}return r};
+const POS={center:'left:0;right:0;top:50%;text-align:center;transform:translateY(-50%)',left:'left:150px;top:50%;transform:translateY(-50%)',
+  top:'left:0;right:0;top:120px;text-align:center',low:'left:0;right:0;top:640px;text-align:center'};
+for(const b of D.blocks){
+  const typ=sceneType(b.a+0.05);const wrap=document.createElement('div');wrap.className=(typ=='l'?'light':'dark');wrap.id='blk'+b.id;
+  const tx=document.createElement('div');tx.className='txt';tx.style.cssText=POS[b.pos]+';font-size:'+(b.pos=='top'?62:70)+'px';
+  if(b.sc=='J')tx.style.fontSize='58px';
+  wrap.appendChild(tx);$('texts').appendChild(wrap);
+  for(const l of b.lines){const ln=document.createElement('span');ln.className='ln '+l.cls;tx.appendChild(ln);
+    let grp=null;
+    l.w.forEach(([t,word,key],j)=>{
+      const sp=document.createElement('span');sp.className='w'+(key?' k':'');sp.textContent=word;
+      if(key){const nxtKey=j+1<l.w.length&&l.w[j+1][2];const prvKey=j>0&&l.w[j-1][2];
+        if(!prvKey){grp=document.createElement('span');grp.className='w k';grp.style.opacity=1;grp.style.marginRight='.26em';const p=document.createElement('span');p.className='pill';grp.appendChild(p);ln.appendChild(grp);
+          // la bulle s'allume quand le dernier mot du groupe est dit
+          let last=j;while(last+1<l.w.length&&l.w[last+1][2])last++;A(p,[{opacity:0,transform:'scale(.82)'},{opacity:1,transform:'scale(1)'}],l.w[last][0]+0.12,0.38,B);}
+        sp.className='w';sp.style.marginRight=nxtKey?'.26em':'0';grp.appendChild(sp);
+      } else ln.appendChild(sp);
+      A(sp,[{opacity:0,filter:'blur(14px)',transform:'translateX(22px)'},{opacity:1,filter:'blur(0)',transform:'none'}],Math.max(b.a,t-0.06),0.38);
+    });}
+  // sortie « filée » floue (comme la référence)
+  A(tx,[{opacity:1,filter:'blur(0)',transform:tx.style.transform||'none'},{opacity:0,filter:'blur(22px)',transform:(tx.style.transform||'')+' translateX(-240px)'}],b.b-0.32,0.34,'cubic-bezier(.6,0,.9,.4)','forwards');
+}
+// ---------- Fonds (fondu enchaîné avec léger zoom) ----------
+const bgs={d:'bgd',l:'bgl',p:'bgp'};
+D.scenes.forEach(([k,a,b],i)=>{const id=(i==D.scenes.length-1)?'bgk':bgs[k];
+  A(id,[{opacity:0,transform:'scale(1.06)',filter:'blur(10px)',offset:0},{opacity:1,transform:'scale(1)',filter:'blur(0)',offset:Math.min(.4,0.35/(b-a))},{opacity:1,transform:'scale(1)',filter:'blur(0)',offset:1}],a,b-a,'linear','none');
+  // pendant le fondu suivant, on garde le fond précédent visible dessous
+  A(id,[{opacity:1},{opacity:0}],b,0.36,'linear','none');});
+// mouvement des traînées lumineuses et du soleil bleu
+A('st1',[{transform:'translateX(0)'},{transform:'translateX(500px)'}],0,64,'linear');A('st2',[{transform:'translateX(0)'},{transform:'translateX(-600px)'}],0,64,'linear');
+A('st3',[{transform:'translate(0,0)'},{transform:'translate(300px,80px)'}],0,64,'linear');A('arc',[{transform:'translateY(0) scaleX(1)'},{transform:'translateY(-60px) scaleX(1.1)'}],0,64,'ease-in-out');
+A('sphere',[{transform:'translate(0,0) scale(1)'},{transform:'translate(-140px,-40px) scale(1.08)'}],0,64,'linear');
+A('bgpi',[{transform:'scale(1.02)'},{transform:'scale(1.14) translate(-30px,10px)'}],40.4,5.2,'linear');A('bgki',[{transform:'scale(1)'},{transform:'scale(1.1)'}],58.2,5.4,'linear');
+// ---------- Cartes en verre ----------
+const pop=(id,t,dx=0,dy=90,rot=0)=>A(id,[{opacity:0,transform:`translate(${dx}px,${dy}px) scale(.86) rotate(${rot}deg)`,filter:'blur(12px)'},{opacity:1,transform:`translate(0,0) scale(1) rotate(${rot*.3}deg)`,filter:'blur(0)'}],t,.7,B);
+const drift=(id,a,b,dx,dy)=>A(id+'d'?id:id,[],0,0);
+const out=(ids,t)=>ids.forEach(id=>A(id,[{opacity:1,filter:'blur(0)'},{opacity:0,filter:'blur(18px)',transform:'translateX(-260px) scale(.96)'}],t-0.3,0.33,'cubic-bezier(.6,0,.9,.4)','forwards'));
+const float=(id,a,b,dx,dy)=>A($(id).querySelector('.ph'),[{transform:'translate(0,0)'},{transform:`translate(${dx}px,${dy}px)`}],a,b-a,'linear');
+const kb=(id,a,b)=>A($(id).querySelector('i'),[{transform:'scale(1)'},{transform:'scale(1.1)'}],a,b-a,'linear');
+// B
+pop('b1',3.45,0,90,-4);pop('b2',4.35,0,90,3);pop('b3',5.3,0,90,-2);['b1','b2','b3'].forEach((c,i)=>kb(c,3.4+i,8.95));out(['b1','b2','b3'],8.95);
+// C1
+pop('c11',9.5,120,40,-3);pop('c12',10.6,120,40,3);kb('c11',9.5,13);kb('c12',10.6,13);out(['c11','c12'],13.0);
+// C2
+pop('c21',13.6,140,30,0);kb('c21',13.6,17.25);pop('c22',15.6,0,80,-3);out(['c21','c22'],17.25);
+// D
+pop('d1',20.2,0,100);pop('d2',20.85,0,100);pop('d3',22.85,0,100);['d1','d2','d3'].forEach(c=>kb(c,20,23.65));out(['d1','d2','d3'],23.65);
+// E : une constellation de réalisations
+['e1','e2','e3','e4','e5','e6','e7','e8','e9'].forEach((c,i)=>{pop(c,24.0+i*0.32,(i%2?1:-1)*60,120,(i%3-1)*3);kb(c,24,28.2);});
+A('LE',[{transform:'translateX(0) scale(1)'},{transform:'translateX(-120px) scale(1.04)'}],24,4.2,'linear');out(['e1','e2','e3','e4','e5','e6','e7','e8','e9'],28.2);
+// G : les trois programmes, le programme cité passe devant
+const G=[['g1',31.75,34.25],['g2',34.65,37.25],['g3',37.7,40.4]];
+G.forEach(([c,t,e],i)=>{pop(c,t,0,110);kb(c,t,40.4);
+  A(c,[{transform:'scale(1)'},{transform:'scale(1.06)',offset:.15},{transform:'scale(1.06)',offset:.85},{transform:'scale(.94)'}],t+0.7,e-t-0.6,'ease-in-out','none');});
+A('LG',[{transform:'translateY(0)'},{transform:'translateY(-30px)'}],31.3,9.1,'linear');out(['g1','g2','g3'],40.4);
+// H
+pop('h1',42.45,80,60,3);pop('h2',43.35,80,60,-3);pop('h3',44.4,80,60,2);['h1','h2','h3'].forEach(c=>kb(c,42.4,45.25));out(['h1','h2','h3'],45.25);
+// petits logos et grand logo
+A('minilogo',[{opacity:0},{opacity:1}],3.0,.5,'linear','both');A('minilogo',[{opacity:1},{opacity:0}],52.5,.4,'linear','forwards');
+A('biglogo',[{opacity:0,transform:'scale(.6)',filter:'blur(16px)'},{opacity:1,transform:'scale(1)',filter:'blur(0)'}],53.0,1.0,B);
+A('biglogo',[{transform:'translateY(0) scale(1)'},{transform:'translateY(-60px) scale(.62)'}],58.1,.7,E,'forwards');
+A('contact',[{transform:'translateY(100%)'},{transform:'none'}],60.9,.6,E,'forwards');
+A('s',[{opacity:1},{opacity:0}],63.0,.5,'linear','forwards');
+
+// ---------- Feux d'artifice, étincelles (dessinés selon le temps) ----------
+const cv=$('fx'),cx=cv.getContext('2d');
+let seed=11;const R=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const bursts=D.fw.map(([t0,x,y,h,sz])=>{const n=Math.round(110*sz),ps=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2+R()*.08,v=(260+R()*260)*sz;ps.push({a,v,h:h+(R()-.5)*40,w:1.6+R()*1.8,tw:R()})}return{t0,x,y,sz,ps,lx:x+(R()-.5)*120}});
+const gold=[];for(let i=0;i<90;i++)gold.push({x:R()*1920,y:R()*1080,r:2+R()*6,v:12+R()*30,p:R()*6.28,f:.6+R()*1.6});
+const WIN=[[0,2.85],[28.2,31.3],[45.25,52.8],[52.8,58.2],[58.2,63.5]];
+function pos(p,b,dt){const k=1.9,f=(1-Math.exp(-k*dt))/k;return[b.x+Math.cos(p.a)*p.v*f,b.y+Math.sin(p.a)*p.v*f+95*dt*dt]}
+function draw(t){cx.clearRect(0,0,1920,1080);cx.globalCompositeOperation='lighter';
+  for(const b of bursts){const dt=t-b.t0;
+    if(dt>-0.7&&dt<0){const q=1+dt/0.7,e=1-Math.pow(1-q,3),yy=1120+(b.y-1120)*e,xx=b.lx+(b.x-b.lx)*e;
+      const g=cx.createLinearGradient(xx,yy,xx,yy+140);g.addColorStop(0,'rgba(255,235,200,.95)');g.addColorStop(1,'rgba(255,200,120,0)');cx.strokeStyle=g;cx.lineWidth=3;cx.beginPath();cx.moveTo(xx,yy);cx.lineTo(xx-(b.x-b.lx)*.1,yy+140);cx.stroke();
+      cx.fillStyle='rgba(255,245,220,1)';cx.beginPath();cx.arc(xx,yy,3.5,0,7);cx.fill();}
+    if(dt>=0&&dt<2.6){
+      if(dt<0.35){const r=180*b.sz*(1-dt/0.35)+40,g=cx.createRadialGradient(b.x,b.y,0,b.x,b.y,r);g.addColorStop(0,`rgba(255,250,235,${.9*(1-dt/.35)})`);g.addColorStop(1,'rgba(255,240,220,0)');cx.fillStyle=g;cx.beginPath();cx.arc(b.x,b.y,r,0,7);cx.fill();}
+      const al=Math.pow(Math.max(0,1-dt/2.6),1.4);
+      for(const p of b.ps){const [x1,y1]=pos(p,b,dt),[x0,y0]=pos(p,b,Math.max(0,dt-0.12));
+        const tw=dt>1.2?(.5+.5*Math.sin(dt*30+p.tw*20)):1;
+        cx.strokeStyle=`hsla(${p.h},100%,${68+20*(1-al)}%,${al*tw})`;cx.lineWidth=p.w;cx.beginPath();cx.moveTo(x0,y0);cx.lineTo(x1,y1);cx.stroke();
+        cx.fillStyle=`hsla(${p.h},100%,88%,${al*tw})`;cx.beginPath();cx.arc(x1,y1,p.w*.9,0,7);cx.fill();}}}
+  let on=0;for(const [a,b] of WIN){if(t>=a&&t<b){on=Math.min(1,(t-a)/.6,(b-t)/.4);break}}
+  if(on>0)for(const g of gold){const y=(g.y-g.v*t)%1100,yy=y<-20?y+1100:y,al=on*(.35+.35*Math.sin(t*g.f*3+g.p));
+    const gr=cx.createRadialGradient(g.x,yy,0,g.x,yy,g.r*3);gr.addColorStop(0,`rgba(255,226,140,${al})`);gr.addColorStop(1,'rgba(255,200,90,0)');cx.fillStyle=gr;cx.beginPath();cx.arc(g.x,yy,g.r*3,0,7);cx.fill();}
+  cx.globalCompositeOperation='source-over';}
+anims.forEach(a=>a.pause());
+window.seek=t=>{anims.forEach(a=>a.currentTime=t*1000);draw(t)};
+window.seek(0);
+</script>
+</body>
+</html>
