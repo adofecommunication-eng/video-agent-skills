@@ -93,3 +93,9 @@ Même image que la version 3. Chaque whoosh est calé sur son **pic** (pas sur s
 | 19,85 s | whoosh end | sortie |
 
 Mixage final : −15,7 LUFS, crête −1,9 dBFS.
+
+## Variante « contacts seuls » (31/12/2026)
+
+- `contacts.html` + `render-contacts.js` : même fond bleu à rayures et même logo que le générique, **seulement les contacts** (WhatsApp 07 04 75 53 06, appel 07 09 71 85 30 et 07 08 62 30 38).
+- Voix off du client « voix_off_contact_gei.mp3 » placée à 0,4 s ; chaque numéro apparaît quand il est prononcé (1,4 s · 6,4 s · 11,6 s), puis pulse pendant qu'il est dit.
+- Sortie : `Generique-contacts-GEI-2160x3840.mp4`, 2160 × 3840 (4K vertical, comme le fichier du client), 16,8 s.
