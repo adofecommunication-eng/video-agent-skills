@@ -16,9 +16,8 @@ GE="eq=gamma=1.32:contrast=1.14:saturation=1.32:brightness=0.035,colorbalance=rs
 CL=[('cloture',RAW,0.0,0.5,0.25,CF,1),
     ('approche',RAW,2.9,4.0,0.6,CA,1),
     ('portail',RAW,5.0,7.0,0.7,CA,0),
-    ('entree',RAW,10.6,12.6,0.8,'',0),
-    ('terrasse',RAW,18.0,22.0,0.6,'',0),
-    ('terrasse2',RAW,24.0,27.5,0.7,'',0),
+    ('terrasse',RAW,18.0,22.0,0.6,"crop=iw*0.48:ih*0.48:(iw-ow)/2:0,",0),
+    ('terrasse2',RAW,24.0,27.5,0.7,"crop=iw*0.55:ih*0.55:(iw-ow)/2:0,",0),
     ('salon',A,0.0,2.4,0.6,'',1),
     ('couloir',A,6.25,8.0,0.7,'',0),
     ('chambre1',A,8.1,10.3,0.7,'',1),
@@ -31,17 +30,14 @@ CL=[('cloture',RAW,0.0,0.5,0.25,CF,1),
     ('evo_annexe',EVO,10.0,10.95,0.5,'',1),
     ('evo_couloir',EVO,11.0,12.1,0.5,'',1),
     ('evo_dependance',EVO,15.25,16.2,0.5,'',1),
-    ('espace',RAW,34.0,39.0,0.8,'',0),
-    ('clim',RAW,27.6,30.4,0.7,'',0),
-    ('final',RAW,39.0,41.3,0.5,'',0),
-    ('final2',RAW,19.6,22.4,0.45,'',1)]
+    ('espace',RAW,34.0,39.0,0.8,'',0)]
 T=0.6
 os.makedirs('cf',exist_ok=True); D=[]
 for k,(n,src,a,b,sp,cr,push) in enumerate(CL):
     d=(b-a)/sp; D.append(d)
     base=f"{cr}scale=1080:1920,{GE},minterpolate=fps=60:mi_mode=blend" if src==EVO else f"{cr}{TM},{G}" if src==RAW else (f"{cr}scale=1080:1920,{GA}" if src==PUB else f"{GA},scale=1080:1920")
     mv=f",scale=w='trunc(1080*(1.0+0.06*t/{d:.3f})/2)*2':h=-2:eval=frame,crop=1080:1920" if push else ""
-    fade=f",fade=t=out:st={d-1.8:.2f}:d=1.8" if k==len(CL)-1 else ""
+    fade=f",fade=t=out:st={d-2.0:.2f}:d=2.0" if k==len(CL)-1 else ""
     vf=f"{base},setpts={1/sp:.4f}*PTS{mv},fps=30,setsar=1{fade}"
     subprocess.run(['nice','ffmpeg','-loglevel','error','-y','-ss',str(a),'-t',f'{b-a:.3f}','-i',src,'-vf',vf,'-an','-c:v','libx264','-preset','medium','-crf','16','-pix_fmt','yuv420p','-r','30',f'cf/{k:02d}.mp4'],check=True)
     print(n,round(d,2),flush=True)
