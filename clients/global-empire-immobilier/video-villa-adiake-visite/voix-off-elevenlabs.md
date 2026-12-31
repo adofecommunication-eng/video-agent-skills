@@ -1,6 +1,6 @@
 # Villa basse 4 pièces d'Adiaké — visite guidée — texte de la voix off (ElevenLabs)
 
-Montage : `Villa-basse-Adiake-visite.mp4`, 1080 × 1920, 56 s, sans texte ni son, tout de jour (30/12/2026).
+Montage final : `Villa-basse-Adiake-visite-complete.mp4` (fusion avec « vid evolution », `build-fusion.py`), 1080 × 1920, 62 s, sans texte ni son, tout de jour (30/12/2026).
 Demande du client : **aucun prix ni contact** dans la vidéo ni dans la voix off (vidéo vierge).
 Ordre de visite demandé par le client : clôture → portail → terrasse → salon → chambres → salles d'eau → cuisine → arrière-cour → espace extérieur → climatisation.
 Rythme posé : plans de 2,5 à 7 s, ralentis légers, fondus enchaînés.
@@ -21,6 +21,7 @@ Des chambres spacieuses… et des salles d'eau aux finitions soignées.
 Une cuisine carrelée et bien éclairée.
 
 À l'arrière, une cour couverte pour vos moments en famille…
+une annexe climatisée, et une dépendance indépendante.
 et un grand espace extérieur, à aménager en jardin selon vos envies.
 
 La climatisation est déjà installée.
@@ -37,13 +38,14 @@ Avec Global Empire Immobilier, achetez en toute sécurité, devenez propriétair
 | 17,3 – 21,3 s | Salon | « Entrez dans le salon… plafond lumineux. » |
 | 20,7 – 32 s | Couloir, chambres, douche, salle de bain | « Des chambres spacieuses… finitions soignées. » |
 | 31,4 – 33,8 s | Cuisine | « Une cuisine carrelée et bien éclairée. » |
-| 33,2 – 42,5 s | Cour couverte, espace extérieur | « À l'arrière, une cour couverte… selon vos envies. » |
-| 41,9 – 45,9 s | Climatiseurs en façade | « La climatisation est déjà installée. » |
-| 45,3 – 55,6 s | Vue d'ensemble, avancée de toit, fondu | « Une maison où il fait bon vivre… » + slogan |
+| 33,2 – 42,9 s | Cour couverte, arrière, annexe, couloir, dépendance | « À l'arrière, une cour couverte… une dépendance indépendante. » |
+| 42,3 – 48,5 s | Espace extérieur | « et un grand espace extérieur… selon vos envies. » |
+| 47,9 – 51,9 s | Climatiseurs en façade | « La climatisation est déjà installée. » |
+| 51,3 – 61,6 s | Vue d'ensemble, avancée de toit, fondu | « Une maison où il fait bon vivre… » + slogan |
 
 ## Réglages conseillés
 
 - Voix chaleureuse et posée, française, débit calme (visite guidée, pas publicité rapide).
 - Modèle multilingue ; Stabilité ≈ 50 %, Similarité ≈ 75 %, Style ≈ 15 %.
 - Les « … » créent les pauses ; les chiffres sont écrits en lettres.
-- Durée attendue : 45 à 55 s. Envoyer l'audio pour le calage final (les plans seront ajustés à la voix).
+- Durée attendue : 52 à 60 s. Envoyer l'audio pour le calage final (les plans seront ajustés à la voix).
