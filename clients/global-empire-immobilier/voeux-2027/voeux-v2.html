@@ -3,38 +3,40 @@
 <head>
 <meta charset="utf-8">
 <title>Vœux 2027 — Global Empire Immobilier (v2)</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
   :root{--navy:#0A1496;--blue:#2B44E0;--lime:#D4E021;--gold:#F2C94C;--green:#6B8E23}
   *{box-sizing:border-box;margin:0;padding:0}
-  html,body{width:1920px;height:1080px;overflow:hidden;background:#000;font-family:'Inter Display',Inter,sans-serif}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:#000;font-family:Montserrat,sans-serif}
   #s{position:relative;width:1920px;height:1080px;overflow:hidden}
   .bg{position:absolute;inset:0;opacity:0}
-  #bgd{background:radial-gradient(120% 90% at 50% 110%,#1B2FD6 0%,#0B1690 38%,#060B4E 70%,#03062A 100%)}
-  #bgd .st{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
-  #bgd .arc{position:absolute;left:-20%;right:-20%;top:760px;height:900px;border-radius:50%;border-top:3px solid rgba(160,180,255,.55);box-shadow:0 -30px 90px rgba(90,120,255,.45),inset 0 40px 120px rgba(80,110,255,.35)}
+  #bgd{background:linear-gradient(160deg,#120FA8 0%,#0A1496 45%,#1A2AC8 100%)}
+  #bgd:after,#bgk:before{content:"";position:absolute;inset:0;opacity:.05;background:repeating-linear-gradient(135deg,#fff 0 3px,transparent 3px 24px)}
+  #bgd .st{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35}
+  #bgd .arc{display:none;position:absolute;left:-20%;right:-20%;top:760px;height:900px;border-radius:50%;border-top:3px solid rgba(160,180,255,.55);box-shadow:0 -30px 90px rgba(90,120,255,.45),inset 0 40px 120px rgba(80,110,255,.35)}
   #bgl{background:linear-gradient(160deg,#F7F8FF 0%,#E9EDFF 55%,#DCE2FF 100%)}
   #sphere{position:absolute;width:980px;height:980px;border-radius:50%;left:1180px;top:420px;background:radial-gradient(circle at 32% 30%,#B9C5FF 0%,#5B74FF 30%,#2B44E0 62%,#1A2AC8 100%);box-shadow:0 60px 160px rgba(43,68,224,.35)}
   #bgl .glare{position:absolute;width:1400px;height:700px;left:-300px;top:-300px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,0));}
   #bgp i{position:absolute;inset:-40px;background:url(img/villa-rives-hd-nette.jpg) center 45%/cover}
-  #bgp:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,6,42,.94) 0%,rgba(3,6,42,.72) 42%,rgba(3,6,42,.15) 100%)}
-  #bgk{background:#03062A}
+  #bgp:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,12,94,.92) 0%,rgba(6,12,94,.65) 45%,rgba(6,12,94,.1) 100%)}
+  #bgk{background:linear-gradient(160deg,#120FA8 0%,#0A1496 45%,#1A2AC8 100%)}
   #bgk i{position:absolute;inset:-30px;background:url(img/feux-2027.png) 100% 50%/auto 140%;filter:blur(6px) grayscale(1) brightness(.9);opacity:.5}
   #bgk:after{content:"";position:absolute;inset:0;background:#2B44E0;mix-blend-mode:color}
-  #bgk b{position:absolute;inset:0;background:radial-gradient(120% 90% at 30% 50%,rgba(6,11,78,.75),rgba(3,6,42,.35))}
+  #bgk b{position:absolute;inset:0;background:radial-gradient(120% 90% at 30% 50%,rgba(10,20,150,.7),rgba(10,20,150,.25))}
   canvas{position:absolute;inset:0;z-index:5;pointer-events:none}
   .lay{position:absolute;inset:0;z-index:6}
-  .glass{position:absolute;border-radius:30px;padding:12px;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.55);box-shadow:0 30px 80px rgba(3,6,42,.35),inset 0 1px 0 rgba(255,255,255,.6);backdrop-filter:blur(16px);opacity:0}
-  .lite .glass,.glass.lite{background:rgba(255,255,255,.55);border-color:rgba(255,255,255,.9);box-shadow:0 30px 70px rgba(30,45,160,.22)}
-  .glass .ph{position:relative;width:100%;height:100%;border-radius:20px;overflow:hidden}
+  .glass{position:absolute;border-radius:22px;padding:0;background:#223;border:6px solid #fff;box-shadow:0 30px 70px rgba(0,0,0,.45);opacity:0}
+  
+  .glass .ph{position:relative;width:100%;height:100%;border-radius:16px;overflow:hidden}
   .glass .ph i{position:absolute;inset:0;background-size:cover;background-position:center}
-  .tag{position:absolute;left:24px;bottom:24px;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--navy);font-weight:700;font-size:24px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
-  .tag b{color:var(--blue)}
-  .txt{position:absolute;z-index:8;font-weight:600;letter-spacing:-.02em;line-height:1.18}
+  .tag{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 16px;background:linear-gradient(0deg,rgba(6,12,94,.92),rgba(6,12,94,0));color:#fff;font-weight:800;font-size:26px;text-transform:uppercase;letter-spacing:.02em}
+  .tag b{color:var(--lime)}
+  .txt{position:absolute;z-index:8;font-weight:700;letter-spacing:-.02em;line-height:1.18}
   .txt .ln{display:block;white-space:nowrap}
   .w{display:inline-block;opacity:0;margin-right:.26em}
-  .w.k{position:relative;font-weight:700}
+  .w.k{position:relative;font-weight:800}
   .w.k .pill{position:absolute;left:-.3em;right:-.3em;top:-.06em;bottom:-.1em;border-radius:999px;opacity:0}
-  .dark .txt{color:#fff} .dark .w.k{color:#fff}
+  .dark .txt{color:#fff} .dark .w.k{color:var(--lime)}
   .dark .w.k .pill{border:3px solid rgba(212,224,33,.95);box-shadow:0 0 22px rgba(212,224,33,.55),inset 0 0 14px rgba(212,224,33,.35)}
   .light .txt{color:#0B1260} .light .w.k{color:var(--blue)}
   .light .w.k .pill{border:3px solid rgba(43,68,224,.9);box-shadow:0 0 22px rgba(43,68,224,.35),inset 0 0 12px rgba(43,68,224,.2)}
@@ -49,8 +51,8 @@
   #biglogo{opacity:0;box-shadow:0 0 80px rgba(120,150,255,.55),0 20px 60px rgba(0,0,0,.4)}
   .contact{position:absolute;left:0;right:0;bottom:0;height:92px;background:var(--green);display:flex;align-items:center;justify-content:center;gap:56px;color:#fff;font-weight:700;font-size:29px;z-index:9;font-family:Montserrat,'Inter Display',sans-serif;transform:translateY(100%)}
   .contact b{font-weight:900}
-  .spec{position:absolute;left:0;right:0;bottom:-78px;text-align:center;color:#0B1260;font-weight:700;font-size:30px}
-  .spec b{color:var(--blue)}
+  .spec{position:absolute;left:0;right:0;bottom:-74px;text-align:center;color:#fff;font-weight:800;font-size:30px}
+  .spec b{color:var(--lime)}
 </style>
 </head>
 <body>
@@ -61,7 +63,7 @@
     <div class="st" id="st3" style="width:700px;height:300px;left:400px;top:120px;background:#2338C8;opacity:.4"></div>
     <div class="arc" id="arc"></div>
   </div>
-  <div class="bg" id="bgl"><div class="glare"></div><div id="sphere"></div></div>
+  <div class="bg" id="bgl"></div>
   <div class="bg" id="bgp"><i id="bgpi"></i></div>
   <div class="bg" id="bgk"><i id="bgki"></i><b></b></div>
   <canvas id="fx" width="1920" height="1080"></canvas>
@@ -75,8 +77,8 @@
     <div class="glass" id="b3" style="left:1180px;top:470px;width:560px;height:470px"><div class="ph"><i style="background-image:url(img/equipe-villa-livree.jpg);background-position:center 35%"></i><span class="tag">Nos <b>équipes</b></span></div></div>
   </div>
   <div class="lay" id="LC1">
-    <div class="glass" id="c11" style="left:1060px;top:140px;width:520px;height:640px"><div class="ph"><i style="background-image:url(img/etude-plans-1.jpg)"></i><span class="tag">Les <b>études</b></span></div></div>
-    <div class="glass" id="c12" style="left:1340px;top:380px;width:470px;height:560px"><div class="ph"><i style="background-image:url(img/immeuble-yamoussoukro-3.jpg)"></i><span class="tag">Les <b>chantiers</b></span></div></div>
+    <div class="glass" id="c11" style="left:1180px;top:140px;width:460px;height:600px"><div class="ph"><i style="background-image:url(img/etude-plans-1.jpg)"></i><span class="tag">Les <b>études</b></span></div></div>
+    <div class="glass" id="c12" style="left:1440px;top:400px;width:420px;height:520px"><div class="ph"><i style="background-image:url(img/immeuble-yamoussoukro-3.jpg)"></i><span class="tag">Les <b>chantiers</b></span></div></div>
   </div>
   <div class="lay" id="LC2">
     <div class="glass" id="c21" style="left:1000px;top:170px;width:820px;height:600px"><div class="ph"><i style="background-image:url(img/slide-korhogo.jpg)"></i></div></div>
@@ -124,7 +126,7 @@ const POS={center:'left:0;right:0;top:50%;text-align:center;transform:translateY
   top:'left:0;right:0;top:120px;text-align:center',low:'left:0;right:0;top:640px;text-align:center'};
 for(const b of D.blocks){
   const typ=sceneType(b.a+0.05);const wrap=document.createElement('div');wrap.className=(typ=='l'?'light':'dark');wrap.id='blk'+b.id;
-  const tx=document.createElement('div');tx.className='txt';tx.style.cssText=POS[b.pos]+';font-size:'+(b.pos=='top'?62:70)+'px';
+  const tx=document.createElement('div');tx.className='txt';tx.style.cssText=POS[b.pos]+';font-size:'+(b.pos=='top'?60:b.pos=='left'?60:68)+'px';
   if(b.sc=='J')tx.style.fontSize='58px';
   wrap.appendChild(tx);$('texts').appendChild(wrap);
   for(const l of b.lines){const ln=document.createElement('span');ln.className='ln '+l.cls;tx.appendChild(ln);
@@ -144,14 +146,15 @@ for(const b of D.blocks){
 }
 // ---------- Fonds (fondu enchaîné avec léger zoom) ----------
 const bgs={d:'bgd',l:'bgl',p:'bgp'};
-D.scenes.forEach(([k,a,b],i)=>{const id=(i==D.scenes.length-1)?'bgk':bgs[k];
+A('bgd',[{opacity:1},{opacity:1}],0,64,'linear','both');
+D.scenes.forEach(([k,a,b],i)=>{const id=(i==D.scenes.length-1)?'bgk':bgs[k];if(id=='bgd')return;
   A(id,[{opacity:0,transform:'scale(1.06)',filter:'blur(10px)',offset:0},{opacity:1,transform:'scale(1)',filter:'blur(0)',offset:Math.min(.4,0.35/(b-a))},{opacity:1,transform:'scale(1)',filter:'blur(0)',offset:1}],a,b-a,'linear','none');
   // pendant le fondu suivant, on garde le fond précédent visible dessous
   A(id,[{opacity:1},{opacity:0}],b,0.36,'linear','none');});
 // mouvement des traînées lumineuses et du soleil bleu
 A('st1',[{transform:'translateX(0)'},{transform:'translateX(500px)'}],0,64,'linear');A('st2',[{transform:'translateX(0)'},{transform:'translateX(-600px)'}],0,64,'linear');
 A('st3',[{transform:'translate(0,0)'},{transform:'translate(300px,80px)'}],0,64,'linear');A('arc',[{transform:'translateY(0) scaleX(1)'},{transform:'translateY(-60px) scaleX(1.1)'}],0,64,'ease-in-out');
-A('sphere',[{transform:'translate(0,0) scale(1)'},{transform:'translate(-140px,-40px) scale(1.08)'}],0,64,'linear');
+
 A('bgpi',[{transform:'scale(1.02)'},{transform:'scale(1.14) translate(-30px,10px)'}],40.4,5.2,'linear');A('bgki',[{transform:'scale(1)'},{transform:'scale(1.1)'}],58.2,5.4,'linear');
 // ---------- Cartes en verre ----------
 const pop=(id,t,dx=0,dy=90,rot=0)=>A(id,[{opacity:0,transform:`translate(${dx}px,${dy}px) scale(.86) rotate(${rot}deg)`,filter:'blur(12px)'},{opacity:1,transform:`translate(0,0) scale(1) rotate(${rot*.3}deg)`,filter:'blur(0)'}],t,.7,B);
