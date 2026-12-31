@@ -1,9 +1,9 @@
 # Villa basse 4 pièces d'Adiaké — visite guidée — texte de la voix off (ElevenLabs)
 
-Montage final : `Villa-basse-Adiake-visite-complete.mp4` (`build-fusion.py`), 1080 × 1920, 47 s, tout de jour, sans texte ni son (31/12/2026).
+Montage final : `Villa-basse-Adiake-visite-complete.mp4` (`build-fusion.py`), 1080 × 1920, 41 s, tout de jour, sans texte ni son (31/12/2026).
 Demande du client : **aucun prix ni contact** dans la vidéo ni dans la voix off.
 Ordre de visite : clôture → portail → terrasse et façade climatisée → salon → chambres → salles d'eau → cuisine → cour couverte → arrière, annexe, couloir, dépendance → espace extérieur.
-Retirés : plans de nuit, ouvrier, gravats, boîtier vert, regards, tuyau, cartons, balai et serpillière sur la marche (plan de l'entrée supprimé, terrasse recadrée sur la façade), plans répétés (façade climatisée en double, deux plans de fin).
+Retirés : plans de nuit, ouvrier, gravats, boîtier vert, regards, tuyau, cartons, balai et serpillière sur la marche (plans de la terrasse repris de « vid evolution », où le client les a déjà retirés), plans répétés (façade climatisée en double, deux plans de fin).
 
 ## Texte à coller dans ElevenLabs (tel quel)
 
@@ -30,16 +30,16 @@ Avec Global Empire Immobilier, achetez en toute sécurité, devenez propriétair
 | Temps | À l'image | Voix off |
 |---|---|---|
 | 0 – 5,5 s | Clôture, portail | « Bienvenue à Adiaké… votre future maison. » |
-| 4,9 – 16 s | Façade, climatiseurs, avancée de toit | « Une villa basse de quatre pièces… déjà installée. » |
-| 15,4 – 19,4 s | Salon | « Entrez dans le salon… plafond lumineux. » |
-| 18,8 – 30,1 s | Couloir, chambres, douche, salle de bain | « Des chambres spacieuses… finitions soignées. » |
-| 29,5 – 31,9 s | Cuisine | « Une cuisine carrelée et bien éclairée. » |
-| 31,3 – 41 s | Cour couverte, arrière, annexe, couloir, dépendance | « À l'arrière… une dépendance indépendante. » |
-| 40,4 – 46,6 s | Espace extérieur, fondu | « Et tout autour… » + slogan |
+| 4,9 – 10,4 s | Façade, climatiseurs, avancée de toit | « Une villa basse de quatre pièces… déjà installée. » |
+| 9,8 – 13,8 s | Salon | « Entrez dans le salon… plafond lumineux. » |
+| 13,2 – 24,6 s | Couloir, chambres, douche, salle de bain | « Des chambres spacieuses… finitions soignées. » |
+| 24 – 26,3 s | Cuisine | « Une cuisine carrelée et bien éclairée. » |
+| 25,7 – 35,5 s | Cour couverte, arrière, annexe, couloir, dépendance | « À l'arrière… une dépendance indépendante. » |
+| 34,9 – 41,1 s | Espace extérieur, fondu | « Et tout autour… » + slogan |
 
 ## Réglages conseillés
 
 - Voix chaleureuse et posée, française, débit calme (visite guidée).
 - Modèle multilingue ; Stabilité ≈ 50 %, Similarité ≈ 75 %, Style ≈ 15 %.
 - Les « … » créent les pauses.
-- Durée attendue : 42 à 47 s. Envoyer l'audio pour le calage final.
+- Durée attendue : 37 à 41 s. Envoyer l'audio pour le calage final.
